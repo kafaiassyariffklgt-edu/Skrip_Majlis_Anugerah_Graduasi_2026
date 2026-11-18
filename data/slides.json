@@ -1,1070 +1,551 @@
 {
-  "meta": {
-    "badgeLabel": "Dijadual"
-  },
+  "sessions": [
+    { "id": "pembukaan", "no": 1, "title": "Pembukaan", "masa": "2.30 petang" },
+    { "id": "majlis", "no": 2, "title": "Aturcara", "masa": "2.30 petang" },
+    { "id": "anugerah", "no": 3, "title": "Anugerah", "masa": "2.30 petang" },
+    { "id": "graduasi", "no": 4, "title": "Graduasi & Penutup", "masa": "2.30 petang" }
+  ],
   "slides": [
     {
+      "id": "muka-depan",
       "type": "hero",
-      "masa": "2.30",
-      "sesi": "tadabbur",
-      "label": "Pembukaan",
-      "title": "Tadabbur Surah Az-Zalzalah",
-      "subtitle": "Majlis Khatam Al-Quran Perdana Murid Tahun 6 · Peringkat Negeri Selangor Kali Ke-11",
-      "meta": [
-        "Selasa, 17 November 2026",
-        "2.30 – 4.00 petang · rehat 4.00",
-        "KAFA Integrasi As-Syariff, Telok Datok"
+      "sesi": "pembukaan",
+      "label": "Muka depan",
+      "tag": "2026",
+      "kicker": "KAFA Integrasi As-Syarif · Dewan Imtiyaz",
+      "title": "Majlis Anugerah Kecemerlangan & Graduasi Tahun 2026",
+      "subtitle": "Meraikan kecemerlangan, kepimpinan dan dedikasi murid Tahun 6.",
+      "meta": ["2 Disember 2026", "2.30 petang", "Dewan Imtiyaz", "22 graduan"],
+      "nota": "Dirasmikan oleh Encik Hilmi Ali bin Daus",
+      "butiran": [
+        {
+          "h": "Tentang majlis",
+          "p": [
+            "Majlis Anugerah Kecemerlangan & Graduasi Tahun 2026 diadakan di Dewan Imtiyaz, KAFA Integrasi As-Syarif.",
+            "Seramai 22 murid Tahun 6 diraikan: 11 murid lelaki dan 11 murid perempuan.",
+            "Sumber kandungan: Rujukan Majlis Anugerah Graduasi 2026."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maklumat",
+      "type": "facts",
+      "sesi": "pembukaan",
+      "label": "Maklumat majlis",
+      "tag": "Maklumat",
+      "title": "Maklumat majlis",
+      "items": [
+        { "h": "Tarikh", "b": "2 Disember 2026" },
+        { "h": "Masa", "b": "2.30 petang" },
+        { "h": "Tempat", "b": "Dewan Imtiyaz" },
+        { "h": "Institusi", "b": "KAFA Integrasi As-Syarif" },
+        { "h": "Dirasmikan oleh", "b": "Encik Hilmi Ali bin Daus" },
+        { "h": "Graduan", "b": "22 murid Tahun 6 · 11 lelaki · 11 perempuan" }
       ],
-      "butiran": [
-        {
-          "h": "Butiran majlis",
-          "p": [
-            "Tarikh: Selasa, 17 November 2026M / 07 Jamadilakhir 1448H.",
-            "Masa majlis: 2.30 – 4.00 petang, kemudian rehat pada 4.00 petang.",
-            "Tempat: Dewan Sekolah, KAFA Integrasi As-Syariff, Telok Datok.",
-            "Hadirin: murid Tahun 1 hingga 6 (176 murid). Murid Tahun 6 (22 murid) ialah yang berkhatam. Semua guru ialah tetamu kehormat."
-          ]
-        },
-        {
-          "h": "Pembahagian slot",
-          "p": [
-            "2.30 – 2.40: pembukaan dan Al-Fatihah.",
-            "2.40 – 3.00: tadabbur Az-Zalzalah.",
-            "3.00 – 3.20: tazkirah, ikrar dan doa penutup.",
-            "3.20 – 3.50: Majlis Khatam oleh pengacara; anda membaca doa khatam apabila dijemput.",
-            "3.50 – 4.00: ucapan guru. 4.00: rehat."
-          ]
-        },
-        {
-          "h": "Skrip salam",
-          "p": [
-            "Assalamualaikum warahmatullahi wabarakatuh. Alhamdulillah, kita dipertemukan pada petang yang penuh berkat ini. Selawat dan salam ke atas Nabi Muhammad ﷺ.",
-            "Yang dihormati Guru Besar, Ustazah Mufidah binti Masroni, para guru sekalian sebagai tetamu kehormat kami, ibu bapa dan penjaga, dan adik-adik murid KAFA, terutama murid Tahun 6 yang berkhatam hari ini.",
-            "Nama saya Muhammad Aiman bin Mohamad Rafee. Petang ini saya memimpin sesi tadabbur dan tazkirah sebelum Majlis Khatam Al-Quran Perdana."
-          ]
-        }
-      ]
+      "nota": "Sumber: Rujukan Majlis Anugerah Graduasi 2026."
     },
     {
-      "type": "jadual",
-      "masa": "2.30",
-      "sesi": "tadabbur",
-      "label": "Aturcara",
-      "title": "Aturcara petang ini",
-      "butiran": [
-        {
-          "h": "Kawalan masa",
-          "p": [
-            "Titik semak: 2.40 mula tadabbur, 3.00 mula tazkirah, 3.20 serah kepada pengacara, 3.50 ucapan guru, 4.00 rehat.",
-            "Jika lewat, kurangkan soal jawab dan contoh, bukan pembukaan dan penutup.",
-            "Jangan melebihi 3.20 kerana Majlis Khatam mesti bermula tepat."
-          ]
-        },
-        {
-          "h": "Senarai semak teknikal",
-          "p": [
-            "Sahkan projektor, laptop, skrin putih portable dan laman slaid berfungsi sebelum 2.30.",
-            "Cuba mikrofon dan sediakan air minuman.",
-            "Pastikan murid duduk tersusun dan senyap, saf lelaki dan perempuan berasingan.",
-            "Semak hadis dan doa dengan ustaz atau ustazah sebelum majlis.",
-            "Tazkirah dan doa khatam disampaikan oleh anda sendiri."
-          ]
-        }
-      ]
-    },
-    {
+      "id": "ucapan-ketua-guru",
       "type": "quote",
-      "masa": "2.33",
-      "sesi": "tadabbur",
-      "label": "Khatam bukan penamat",
-      "text": "Khatam bukan penamat.",
-      "sub": "Sesudah khatam, apa seterusnya?",
-      "nota": "Tahniah kepada adik-adik. Itu pencapaian besar.",
+      "sesi": "pembukaan",
+      "label": "Ucapan Ketua Guru",
+      "tag": "Ucapan",
+      "title": "Kata aluan Ketua Guru",
+      "text": "Kejayaan yang diraih hari ini bukan sahaja hasil ketekunan pelajar, tetapi juga berkat bimbingan guru-guru yang berdedikasi serta sokongan padu daripada ibu bapa dan pihak sekolah.",
+      "speaker": "Ustazah Mufidah binti Masroni",
+      "role": "Ketua Guru, KAFA Integrasi As-Syarif",
       "butiran": [
         {
-          "h": "Skrip",
+          "h": "Ucapan penuh",
           "p": [
-            "Hari ini hari bersejarah buat adik-adik. Bertahun-tahun belajar mengenal huruf, menyebut makhraj, membaca dengan tajwid, dan akhirnya sampai ke penghujung Al-Quran. Tahniah!",
-            "Tetapi sebelum kita meraikan khatam, mari kita bertanya: sesudah khatam, apa seterusnya? Itulah yang kita renungi petang ini melalui Surah Az-Zalzalah.",
-            "Khatam ialah tanda kita sudah sampai ke hujung mushaf. Ia bukan tanda kita sudah selesai dengan Al-Quran."
+            "Assalamualaikum warahmatullahi wabarakatuh.",
+            "Syukur ke hadrat Allah SWT kerana dengan limpah kurnia dan izin-Nya, kita dapat bersama-sama menjayakan Majlis Graduasi & Apresiasi Kecemerlangan KAFA Integrasi As-Syarif Tahun 2026 yang penuh bermakna ini.",
+            "Majlis ini merupakan wadah untuk kita meraikan kejayaan murid yang telah berusaha gigih sepanjang tempoh persekolahan. Kejayaan yang diraih hari ini bukan sahaja hasil ketekunan pelajar, tetapi juga berkat bimbingan guru-guru yang berdedikasi serta sokongan padu daripada ibu bapa dan pihak sekolah.",
+            "Saya berharap agar para pelajar menjadikan kejayaan ini sebagai pembakar semangat untuk terus melangkah lebih jauh dalam mengejar cita-cita. Jadilah insan yang berilmu, berakhlak mulia dan mampu memberi sumbangan kepada agama, bangsa dan negara.",
+            "Akhir kata, tahniah diucapkan kepada semua graduan dan jutaan terima kasih kepada seluruh warga sekolah yang telah bertungkus-lumus menjayakan majlis ini. Semoga Allah SWT terus memberkati segala usaha murni kita bersama.",
+            "Sekian, terima kasih."
           ]
         }
       ]
     },
     {
-      "type": "ayat",
-      "masa": "2.36",
-      "sesi": "tadabbur",
-      "label": "Doa pembuka",
-      "title": "Doa sebelum bermula",
-      "items": [
-        {
-          "n": "Taha 25–26",
-          "ar": "رَبِّ ٱشْرَحْ لِى صَدْرِى وَيَسِّرْ لِىٓ أَمْرِى",
-          "ms": "Wahai Tuhanku, lapangkanlah dadaku dan mudahkanlah urusanku."
-        }
-      ],
-      "dalil": [
-        "q-20-25"
-      ],
-      "butiran": [
-        {
-          "h": "Skrip",
-          "p": [
-            "Marilah kita memulakan majlis dengan bacaan Al-Fatihah, dan doa agar Allah membuka hati kita untuk memahami kalam-Nya. Pimpin bacaan Al-Fatihah.",
-            "Doa: Allahummaftah lana abwaba rahmatik, wanshur alaina khaza-ina ulumik, birahmatika ya arhamar rahimin. Aamiin."
-          ]
-        },
-        {
-          "h": "Adab sebelum mula",
-          "p": [
-            "Duduk dengan tenang, letak telefon dalam mod senyap, dan hadirkan niat kerana Allah.",
-            "Murid Tahun 6 buka mushaf di rehal masing-masing. Murid Tahun 1 hingga 5 mendengar dengan tertib."
-          ]
-        }
-      ]
-    },
-    {
-      "type": "list",
-      "masa": "2.40",
-      "sesi": "tadabbur",
-      "label": "Apa itu tadabbur",
-      "title": "Apa itu tadabbur?",
-      "items": [
-        "Membaca dengan hati, bukan sekadar mulut.",
-        "Merenung makna dan bertanya: apa mesej untuk aku?",
-        "Surah ini 8 ayat, Juzuk 30, dan adik-adik sudah kenal."
-      ],
-      "nota": "Muhammad 47:24 — tidakkah mereka memikirkan isi Al-Quran?",
-      "dalil": [
-        "q-47-24"
-      ],
-      "butiran": [
-        {
-          "h": "Skrip",
-          "p": [
-            "Surah yang kita pilih ialah Surah Az-Zalzalah. Zalzalah bermaksud gegaran yang sangat kuat. Surah ini lapan ayat sahaja, tetapi mesejnya besar.",
-            "Ia terletak dalam Juzuk 30, juzuk yang paling banyak adik-adik baca dan hafal. Petang ini kita bukan sekadar membaca, tetapi memahami dan menghayati. Itulah maksud tadabbur.",
-            "Allah berfirman dalam Surah Muhammad ayat 24, yang bermaksud: tidakkah mereka mahu memikirkan isi Al-Quran, atau adakah hati mereka sudah terkunci? Mari kita buka hati dan telinga."
-          ]
-        },
-        {
-          "h": "Tindakan",
-          "p": [
-            "Murid Tahun 6: buka mushaf di rehal masing-masing, Juzuk 30, Surah Az-Zalzalah.",
-            "Murid Tahun 1 hingga 5 mendengar dan mengikut bacaan secara lisan."
-          ]
-        },
-        {
-          "h": "Penyesuaian untuk Tahun 1 hingga 5",
-          "p": [
-            "Guna ayat pendek dan contoh harian. Terangkan perkataan sukar seperti zarah dengan contoh benda kecil.",
-            "Libatkan semua peringkat: soalan mudah untuk murid kecil, soalan renungan untuk Tahun 6.",
-            "Bergerak sedikit dan pegang mikrofon dekat kerana khalayak sehingga 176 murid."
-          ]
-        }
-      ]
-    },
-    {
-      "type": "ayat",
-      "masa": "2.42",
-      "sesi": "tadabbur",
-      "label": "Ayat 1–4",
-      "title": "Bacaan ayat 1 – 4",
-      "items": [
-        {
-          "n": "1",
-          "ar": "إِذَا زُلْزِلَتِ ٱلْأَرْضُ زِلْزَالَهَا",
-          "ms": "Apabila bumi digegarkan dengan gegaran yang dahsyat."
-        },
-        {
-          "n": "2",
-          "ar": "وَأَخْرَجَتِ ٱلْأَرْضُ أَثْقَالَهَا",
-          "ms": "Dan bumi mengeluarkan segala isi perutnya."
-        },
-        {
-          "n": "3",
-          "ar": "وَقَالَ ٱلْإِنسَـٰنُ مَا لَهَا",
-          "ms": "Dan manusia bertanya: apakah yang berlaku kepada bumi?"
-        },
-        {
-          "n": "4",
-          "ar": "يَوْمَئِذٍ تُحَدِّثُ أَخْبَارَهَا",
-          "ms": "Pada hari itu bumi menceritakan khabar beritanya."
-        }
-      ],
-      "butiran": [
-        {
-          "h": "Cara bacaan",
-          "p": [
-            "Baca satu ayat, murid ikut selepas anda. Kemudian baca makna dalam bahasa Melayu.",
-            "Beri jeda supaya murid kecil dapat mengikut. Ulang ayat 1 sekali lagi bersama-sama."
-          ]
-        },
-        {
-          "h": "Ayat 1",
-          "p": [
-            "Bayangkan tempat paling kukuh, iaitu bumi. Pada Hari Kiamat Allah menggoncangnya dengan gegaran yang tidak pernah kita alami. Bangunan, harta dan jawatan boleh goyah dengan satu perintah. Yang kekal ialah amalan."
-          ]
-        },
-        {
-          "h": "Ayat 2 dan 3",
-          "p": [
-            "Bumi mengeluarkan segala beban yang tersimpan. Tiada yang tersembunyi di sisi Allah. Manusia terkejut dan bertanya apa yang berlaku. Jangan sampai kita sahaja yang terkejut nanti."
-          ]
-        }
-      ]
-    },
-    {
-      "type": "ayat",
-      "masa": "2.45",
-      "sesi": "tadabbur",
-      "label": "Ayat 5–8",
-      "title": "Bacaan ayat 5 – 8",
-      "items": [
-        {
-          "n": "5",
-          "ar": "بِأَنَّ رَبَّكَ أَوْحَىٰ لَهَا",
-          "ms": "Kerana Tuhanmu telah memerintahkannya."
-        },
-        {
-          "n": "6",
-          "ar": "يَوْمَئِذٍ يَصْدُرُ ٱلنَّاسُ أَشْتَاتًا لِّيُرَوْا۟ أَعْمَـٰلَهُمْ",
-          "ms": "Pada hari itu manusia keluar berpuak-puak untuk diperlihatkan amalan mereka."
-        },
-        {
-          "n": "7",
-          "ar": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُۥ",
-          "ms": "Maka sesiapa mengerjakan kebaikan seberat zarah, dia akan melihatnya."
-        },
-        {
-          "n": "8",
-          "ar": "وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُۥ",
-          "ms": "Dan sesiapa mengerjakan kejahatan seberat zarah, dia akan melihatnya."
-        }
-      ],
-      "butiran": [
-        {
-          "h": "Cara bacaan",
-          "p": [
-            "Ulang cara yang sama: satu ayat, murid ikut, kemudian makna.",
-            "Ayat 7 dan 8 dibaca dua kali kerana ia menjadi inti tadabbur petang ini."
-          ]
-        },
-        {
-          "h": "Ayat 5 dan 6",
-          "p": [
-            "Bumi bercakap bukan dengan kuasa sendiri, tetapi dengan perintah Allah. Manusia keluar berpuak-puak untuk melihat amalan sendiri. Pada hari itu kita tidak dapat meminjam amalan orang lain."
-          ]
-        }
-      ]
-    },
-    {
-      "type": "cards",
-      "masa": "2.48",
-      "sesi": "tadabbur",
-      "label": "Renungan ayat 1–3",
-      "title": "Ayat 1 – 3: bumi bergoncang",
-      "items": [
-        {
-          "h": "Bumi pun bergoncang",
-          "b": "Bangunan, harta dan jawatan boleh goyah. Yang kekal ialah amalan."
-        },
-        {
-          "h": "Tiada yang tersembunyi",
-          "b": "Apa yang kita sangka sudah dilupakan, tidak hilang di sisi Allah."
-        },
-        {
-          "h": "Jangan terkejut kemudian",
-          "b": "Surah ini mengingatkan kita sebelum terlambat."
-        }
-      ],
-      "dalil": [
-        "t-saadi-99-1-3"
-      ],
-      "butiran": [
-        {
-          "h": "Soalan ringkas",
-          "p": [
-            "Apakah benda paling kukuh yang adik-adik tahu? Adakah ia akan kekal selama-lamanya?",
-            "Jemput seorang murid Tahun 1 atau 2 menjawab, kemudian seorang murid Tahun 5 atau 6."
-          ]
-        },
-        {
-          "h": "Rumusan",
-          "p": [
-            "Dunia ini sementara. Jangan terlalu terpaut kepadanya. Yang dibawa pulang ialah iman dan amal."
-          ]
-        }
-      ]
-    },
-    {
+      "id": "ucapan-wakil-murid",
       "type": "quote",
-      "masa": "2.51",
-      "sesi": "tadabbur",
-      "label": "Bumi menjadi saksi",
-      "text": "Bumi akan menjadi saksi.",
-      "sub": "Ayat 4 – 5 · dengan perintah Allah",
-      "nota": "Tanya murid: kalau bumi boleh bercerita, apa yang dia ceritakan tentang kita? Beri 3 saat senyap.",
-      "dalil": [
-        "q-99-4",
-        "q-99-5",
-        "t-ibn-kathir-99"
-      ],
+      "sesi": "pembukaan",
+      "label": "Ucapan wakil murid",
+      "tag": "Ucapan",
+      "title": "Kata aluan wakil murid",
+      "text": "Majlis ini bukanlah penamat kepada perjuangan kami, tetapi satu permulaan kepada langkah yang lebih besar di masa hadapan.",
+      "speaker": "Muhammad Adam Hakimie",
+      "role": "Ketua Murid, KAFA Integrasi As-Syarif",
       "butiran": [
         {
-          "h": "Skrip",
+          "h": "Ucapan penuh",
           "p": [
-            "Ini ayat yang sangat menarik. Bumi akan bercakap! Bumi menceritakan apa yang manusia lakukan di atasnya, dengan izin dan perintah Allah.",
-            "Ibn Kathir menjelaskan bahawa bumi menjadi saksi dengan perintah Allah pada Hari Kiamat. Ia bukan sekadar kiasan dalam fikiran kita."
-          ]
-        },
-        {
-          "h": "Hadis sokongan",
-          "p": [
-            "Dalam Jami' at-Tirmidhi 3353, Rasulullah ﷺ menerangkan bahawa bumi menjadi saksi terhadap setiap hamba tentang apa yang dilakukan di atasnya.",
-            "Tarafnya: at-Tirmizi menilai hasan sahih, tetapi Darussalam dan al-Albani menilai sanadnya daif. Oleh itu, jadikan ia sokongan sahaja. Dalil utama tetap ayat 99:4-5."
-          ]
-        },
-        {
-          "h": "Soalan interaksi",
-          "p": [
-            "Adik-adik, kalau bumi yang adik pijak ini boleh bercerita, apakah yang dia ceritakan tentang adik? Tentang solat di atas sejadah, atau tentang bohong dan sikap kasar? Senyap 3–4 saat, jemput 2–3 murid."
-          ]
-        },
-        {
-          "h": "Renungan",
-          "p": [
-            "Setiap tempat menjadi saksi. Biasakan berbuat baik walaupun tiada siapa melihat, kerana Allah melihat."
+            "Assalamualaikum warahmatullahi wabarakatuh.",
+            "Yang dihormati Ketua Guru, guru-guru yang dikasihi, ibu bapa yang dihormati serta rakan-rakan sekalian.",
+            "Alhamdulillah, syukur ke hadrat Allah SWT kerana dengan limpah kurnia-Nya, kita dapat berkumpul dalam Majlis Apresiasi Kecemerlangan & Graduasi Tahun 6 KAFA Integrasi As-Syarif Tahun 2026 yang penuh bermakna ini.",
+            "Sebagai wakil murid, saya ingin merakamkan setinggi-tinggi penghargaan dan terima kasih kepada guru-guru yang telah banyak berkorban masa dan tenaga dalam mendidik serta membimbing kami dengan penuh kesabaran dan kasih sayang. Tidak dilupakan juga kepada ibu bapa yang sentiasa memberikan dorongan dan sokongan tanpa henti dalam perjalanan kami menuntut ilmu.",
+            "Majlis ini bukanlah penamat kepada perjuangan kami, tetapi satu permulaan kepada langkah yang lebih besar di masa hadapan. Kami berjanji akan terus berusaha menjadi insan yang berjaya dan berbakti kepada agama, bangsa dan negara.",
+            "Akhir kata, tahniah kepada semua rakan seperjuangan. Semoga kejayaan hari ini menjadi kenangan indah yang akan terus terpahat dalam ingatan kita semua."
           ]
         }
       ]
     },
     {
-      "type": "cards",
-      "masa": "2.54",
-      "sesi": "tadabbur",
-      "label": "Sebesar zarah",
-      "title": "Ayat 7 – 8: sebesar zarah",
+      "id": "barisan",
+      "type": "table",
+      "sesi": "majlis",
+      "label": "Pentadbir & guru",
+      "tag": "Barisan",
+      "title": "Barisan pentadbir & guru",
+      "head": ["Jawatan", "Nama"],
+      "rows": [
+        ["Ketua Guru", "Ustazah Mufidah binti Masroni"],
+        ["GPK Pentadbiran", "Ustazah Siti Hasma binti Sahrudin"],
+        ["GPK HEM & Guru Kelas 4 Imtiyaz", "Ustazah Nurul Ashikin binti Sa'doon"],
+        ["Guru Kelas 1 Mumtaz", "Ustazah Siti Nor Afiqah binti Molyana"],
+        ["Guru Kelas 2 Mumtaz", "Ustazah Khairun Nisa binti Sahlan"],
+        ["Guru Kelas 3 Mumtaz", "Ustaz Muhamad Taqiyuddin bin Aminuddin"],
+        ["GPK Kokurikulum & Guru Kelas 5 Imtiyaz", "Ustaz Tholhah bin Agung Biyadi"],
+        ["Guru Kelas 6 Imtiyaz", "Ustazah Murshidah binti Tahrrir"]
+      ],
+      "nota": "8 pentadbir dan guru."
+    },
+    {
+      "id": "aturcara-1",
+      "type": "steps",
+      "sesi": "majlis",
+      "label": "Aturcara 1–9",
+      "tag": "Aturcara",
+      "title": "Aturcara majlis · 1–9",
       "items": [
-        {
-          "h": "Kebaikan kecil",
-          "b": "Senyum, memberi salam, mengutip sampah, membantu ibu."
-        },
-        {
-          "h": "Kejahatan kecil",
-          "b": "Mengejek nama kawan, berbohong sedikit, mengumpat."
-        },
-        {
-          "h": "Soalan",
-          "b": "Siapa boleh kongsi satu kebaikan kecil minggu ini?"
-        }
+        { "no": 1, "text": "Ketibaan tetamu jemputan khas" },
+        { "no": 2, "text": "Majlis bermula" },
+        { "no": 3, "text": "Alunan Selawat Nabi" },
+        { "no": 4, "text": "Alunan Asmaulhusna" },
+        { "no": 5, "text": "Nyanyian lagu Negeri Selangor" },
+        { "no": 6, "text": "Nyanyian lagu Negaraku" },
+        { "no": 7, "text": "Ucapan aluan pengerusi majlis & bacaan doa" },
+        { "no": 8, "text": "Bacaan ayat suci Al-Quran", "who": "Adik Muhammad Sharill bin Saparang" },
+        { "no": 9, "text": "Ucapan Ketua Guru", "who": "Ustazah Mufidah binti Masroni" }
       ],
-      "dalil": [
-        "q-99-7",
-        "q-99-8",
-        "h-muslim-2626",
-        "t-saadi-99"
-      ],
-      "butiran": [
-        {
-          "h": "Skrip",
-          "p": [
-            "Zarah ialah sesuatu yang sangat kecil. Tiada kebaikan yang terlalu kecil untuk dikira, dan tiada kejahatan yang terlalu kecil untuk diabaikan.",
-            "Rasulullah ﷺ bersabda: janganlah kamu memandang remeh sebarang kebaikan, walaupun sekadar bertemu saudaramu dengan wajah yang manis. Riwayat Muslim 2626."
-          ]
-        },
-        {
-          "h": "Contoh kebaikan",
-          "p": [
-            "Senyum dan memberi salam, mengutip sampah di kelas, membantu ibu mengangkat pinggan, membaca satu ayat dengan ikhlas, berterima kasih kepada guru."
-          ]
-        },
-        {
-          "h": "Contoh kejahatan",
-          "p": [
-            "Mengejek nama kawan, berbohong sedikit kepada ibu bapa, mengumpat, melengah-lengahkan solat."
-          ]
-        },
-        {
-          "h": "Soalan interaksi",
-          "p": [
-            "Siapa boleh kongsi satu kebaikan kecil yang sudah dilakukan minggu ini? Puji: MasyaAllah, semoga Allah terima."
-          ]
-        }
-      ]
+      "nota": "Masa mula: 2.30 petang. Sumber tidak menyatakan anggaran masa bagi setiap item."
     },
     {
-      "type": "cards",
-      "masa": "2.56",
-      "sesi": "tadabbur",
-      "label": "Soal jawab ikut umur",
-      "title": "Soal jawab mengikut umur",
+      "id": "aturcara-2",
+      "type": "steps",
+      "sesi": "majlis",
+      "label": "Aturcara 10–18",
+      "tag": "Aturcara",
+      "title": "Aturcara majlis · 10–18",
       "items": [
-        {
-          "h": "Tahun 1 – 2",
-          "b": "Siapa yang mencipta bumi? Apa yang berlaku kepada bumi pada Hari Kiamat? Sebut satu kebaikan kecil yang kamu boleh buat hari ini."
-        },
-        {
-          "h": "Tahun 3 – 4",
-          "b": "Mengapa bumi boleh menceritakan amalan kita? Apakah maksud seberat zarah? Beri satu contoh amanah di dalam kelas."
-        },
-        {
-          "h": "Tahun 5 – 6",
-          "b": "Jika semua amalan dilihat, bagaimana kita menjaga niat? Mengapa khatam belum cukup jika akhlak tidak berubah? Apa satu amalan yang akan kamu istiqamahkan selepas hari ini?"
-        }
+        { "no": 10, "text": "Ucapan Pengerusi JPS", "who": "Encik Shahrulrazi bin Hj. Omar" },
+        { "no": 11, "text": "Ucapan perasmian", "who": "Tuan Kamarul Ariffin Abdul Samad" },
+        { "no": 12, "text": "Tayangan video" },
+        { "no": 13, "text": "Penyampaian hadiah Anugerah Khidmat Bakti", "who": "Pengawas · Ketua Kelas · Ketua Kebersihan" },
+        { "no": 14, "text": "Penyampaian hadiah Anugerah Inspirasi Kecemerlangan", "who": "Akademik · Kehadiran · PBD · UPKK · PSRA · Kokurikulum" },
+        { "no": 15, "text": "Persembahan murid" },
+        { "no": 16, "text": "Anugerah Khas Tokoh", "who": "Tokoh Akademik · Kokurikulum · Kepimpinan · Sahsiah" },
+        { "no": 17, "text": "Penyampaian sijil graduasi Tahun 6", "who": "Graduan Tahun 6" },
+        { "no": 18, "text": "Jamuan & bersurai" }
       ],
-      "butiran": [
+      "nota": "Masa mula: 2.30 petang. Sumber tidak menyatakan anggaran masa bagi setiap item."
+    },
+    {
+      "id": "jawatankuasa-induk",
+      "type": "table",
+      "sesi": "majlis",
+      "label": "Jawatankuasa induk",
+      "tag": "Jawatankuasa",
+      "title": "Jawatankuasa induk",
+      "head": ["Jawatan", "Nama"],
+      "rows": [
+        ["Penasihat", "Encik Shahrulrazi bin Hj. Omar"],
+        ["Timbalan Penasihat", "Encik Mohd Muslim bin Ab Hadi"],
+        ["Setiausaha", "Ustaz Tholhah bin Agung Biyadi"],
+        ["Bendahari", "Ustazah Mufidah binti Masroni"],
+        ["Penyelaras Program", "Ustazah Siti Hasma binti Sahrudin"]
+      ],
+      "nota": "5 jawatankuasa induk."
+    },
+    {
+      "id": "jawatankuasa-pelaksana",
+      "type": "table",
+      "sesi": "majlis",
+      "label": "Jawatankuasa pelaksana",
+      "tag": "Jawatankuasa",
+      "title": "Jawatankuasa pelaksana",
+      "compact": true,
+      "head": ["Unit", "Nama"],
+      "rows": [
+        ["Juruacara", ["Ustaz Muhamad Taqiyuddin bin Aminuddin", "Ustaz Muhammad Aiman bin Mohamad Rafee"]],
+        ["Unit Pendaftaran", ["Ustazah Nurul Ashikin binti Sa'doon", "Puan Nurul Nadia binti Yahaya"]],
+        ["Jamuan", ["Ustazah Murshidah binti Tahrrir", "Puan Siti Hawa binti Mohamed Sohor", "Puan Rifatulinah binti Abd Majid"]],
+        ["Buku Program & Banner", ["Ustazah Siti Hasma binti Sahrudin", "Ustaz Tholhah bin Agung Biyadi"]],
+        ["Siaraya & Multimedia", ["Ustaz Tholhah bin Agung Biyadi"]],
+        ["Pengelola Peserta", ["Ustazah Murshidah binti Tahrrir", "Ustazah Siti Nor Afiqah binti Molyana", "Ustazah Khairun Nisa binti Sahlan"]],
+        ["Persembahan Murid", ["Ustazah Murshidah binti Tahrrir"]],
+        ["Pengurusan Jubah", ["Ustazah Siti Hasma binti Sahrudin", "Ustazah Murshidah binti Tahrrir"]],
+        ["Persiapan Pentas & Dewan", ["Ustazah Murshidah binti Tahrrir", "Ustazah Siti Nor Afiqah binti Molyana", "Ustazah Khairun Nisa binti Sahlan"]],
+        ["Hadiah dan Sijil", ["Ustazah Siti Hasma binti Sahrudin", "Ustazah Nurul Ashikin binti Sa'doon"]],
+        ["Penyambut Tetamu", ["Semua AJK JPS dan guru"]],
+        ["Bacaan Doa", ["Ustaz Muhammad Aiman bin Mohamad Rafee"]],
+        ["Jurugambar", ["Ustaz Muhamad Taqiyuddin bin Aminuddin"]],
+        ["Unit Kebersihan", ["Encik Muslim bin Ab Hadi"]]
+      ],
+      "nota": "14 unit pelaksana."
+    },
+    {
+      "id": "khidmat-bakti",
+      "type": "section",
+      "sesi": "anugerah",
+      "label": "Khidmat Bakti",
+      "tag": "Anugerah",
+      "no": "01",
+      "kicker": "Anugerah",
+      "title": "Khidmat Bakti Kepimpinan",
+      "subtitle": "Pengawas, ketua kelas dan ketua kebersihan yang berkhidmat sepanjang tahun.",
+      "chips": ["Pengawas", "Ketua Kelas & Penolong", "Ketua Kebersihan & Penolong"]
+    },
+    {
+      "id": "pengawas-3-4",
+      "type": "groups",
+      "sesi": "anugerah",
+      "label": "Pengawas 3 & 4",
+      "tag": "Khidmat Bakti",
+      "title": "Pengawas · 3 Mumtaz & 4 Imtiyaz",
+      "groups": [
         {
-          "h": "Cara mengendalikan",
-          "p": [
-            "Mulakan dengan soalan mudah untuk murid kecil supaya semua berani menjawab.",
-            "Naikkan tahap soalan untuk Tahun 6. Beri masa berfikir, jangan terus jawab sendiri.",
-            "Terima jawapan dengan hormat. Betulkan dengan lembut dan puji usaha, bukan hanya jawapan betul."
+          "h": "3 Mumtaz",
+          "sub": "Ustaz Muhamad Taqiyuddin bin Aminuddin",
+          "items": [
+            "Alif Rizqi bin Abdul Hadi",
+            "Muhammad Ziqri bin Muhammad Arif",
+            "Muhammad Yazid bin Mohd Sabri",
+            "Khayla binti Muhammad Nor Azmil",
+            "Dyna Aisyah binti Saeman"
           ]
         },
         {
-          "h": "Had masa",
-          "p": [
-            "Kawal kepada 3 hingga 4 soalan sahaja. Jika masa singkat, pilih satu soalan untuk setiap peringkat."
+          "h": "4 Imtiyaz",
+          "sub": "Ustazah Nurul Ashikin binti Sa'doon",
+          "items": [
+            "Muhammad Dzakwaan Muhaimin bin Muhammad Muzzafar Ikwan",
+            "Ain Nur Hawa binti Nurul Fitri",
+            "Muhammad Aish Rayyan Mirza bin Mohd Muslim",
+            "Rashidatul Raisya binti Rashidi",
+            "Muhammad Danial Rayyan bin Mohd Nazim"
           ]
         }
       ]
     },
     {
+      "id": "pengawas-5-6",
+      "type": "groups",
+      "sesi": "anugerah",
+      "label": "Pengawas 5 & 6",
+      "tag": "Khidmat Bakti",
+      "title": "Pengawas · 5 Imtiyaz & 6 Imtiyaz",
+      "groups": [
+        {
+          "h": "5 Imtiyaz",
+          "sub": "Ustaz Tholhah bin Agung Biyadi",
+          "items": [
+            "Muhammad Taufiqul Isyraq bin Kairulazzri",
+            "Firas Irsyad bin Mohd Faizol",
+            "Uwais Al Qarani bin Mohd Khairi Naim",
+            "Nurul Auni Afrina binti Muhd Saifulnazri"
+          ]
+        },
+        {
+          "h": "6 Imtiyaz",
+          "sub": "Ustazah Murshidah binti Tahrrir",
+          "items": [
+            "Muhammad Adam Hakimie bin Muhd Saifulnazri",
+            "Ariqa Fatina binti Muhd Sabri",
+            "Auni Nadhirah binti Mohd Nazim",
+            "Nur Syazwani binti Rusman",
+            "Nurul Ain Nadzirah binti Mohd Basyirun",
+            "Noor Hanieza Nadhira binti Noor Hazlyin",
+            "Ahmad Zaquan Haziq bin Ahmad Zabar",
+            "Muhammad Thaqif Soleh bin Muhammad Hafizi",
+            "Akram Ihsan bin Mohammad Suffian"
+          ]
+        }
+      ],
+      "nota": "Sumber tidak menyenaraikan pengawas bagi 1 Mumtaz dan 2 Mumtaz."
+    },
+    {
+      "id": "ketua-kelas",
+      "type": "table",
+      "sesi": "anugerah",
+      "label": "Ketua kelas",
+      "tag": "Khidmat Bakti",
+      "title": "Ketua kelas & penolong",
+      "head": ["Kelas", "Ketua Kelas", "Penolong Ketua Kelas"],
+      "rows": [
+        ["1 Mumtaz", "Muhammad bin Rosman", "Aleesya Zahra binti Ahmad Nazirul"],
+        ["2 Mumtaz", "Muhammad Faqqihuddin bin Mohammad Fakhrulrazi", "Nur Aaira Raysha Maisarah binti Mohd Muslim"],
+        ["3 Mumtaz", "Irzam Imran bin Ladarita", "Nur Rabiatul Adawiyah binti Yusdie"],
+        ["4 Imtiyaz", "Izzul Uwais bin Muhamad Izzuddin", "Arisha Medinna binti Azlan"],
+        ["5 Imtiyaz", "Raja Ibrahim Luqman bin Raja Zahiruddin", "Nur Laila Najla binti Muhamad Fazel"],
+        ["6 Imtiyaz", "Zulhakimi bin Zulfikri", "Raja Nur Zahira binti Raja Zahiruddin"]
+      ]
+    },
+    {
+      "id": "ketua-kebersihan",
+      "type": "table",
+      "sesi": "anugerah",
+      "label": "Ketua kebersihan",
+      "tag": "Khidmat Bakti",
+      "title": "Ketua kebersihan & penolong",
+      "head": ["Kelas", "Ketua Kebersihan", "Penolong Ketua Kebersihan"],
+      "rows": [
+        ["1 Mumtaz", "Muhammad Dzakwaan Mikael bin Muhammad Muzaffar Ikhwan", "Siti Nur Aisyah binti Basri"],
+        ["2 Mumtaz", "Muhammad Nuaim bin Muhammad Nubli", "Naina Mikayla binti Hairul"],
+        ["3 Mumtaz", "Nurul Qalesya Adriana binti Muhd Saifulnazri", "Syazwan bin Syahrul"],
+        ["4 Imtiyaz", "Mahdi Ahmad bin Mohd Faiz", "Amirah Insyirah binti Muhd Amirul Iman"],
+        ["5 Imtiyaz", "Hanash Zamir bin Muhammad Fidzril Ezwan", "Hanna Nurzara binti Ahmad Muzamir"],
+        ["6 Imtiyaz", "Muhammad Sharill bin Saparang", "Nur Azizah Humayraa binti Azizul"]
+      ]
+    },
+    {
+      "id": "inspirasi",
+      "type": "section",
+      "sesi": "anugerah",
+      "label": "Inspirasi Kecemerlangan",
+      "tag": "Anugerah",
+      "no": "02",
+      "kicker": "Anugerah",
+      "title": "Anugerah Inspirasi Kecemerlangan",
+      "subtitle": "Kecemerlangan akademik, kehadiran, PBD, UPKK, PSRA dan kokurikulum.",
+      "chips": ["Akademik", "Kehadiran", "PBD", "UPKK 2025", "PSRA 2026", "Kokurikulum"]
+    },
+    {
+      "id": "akademik-1-3",
+      "type": "table",
+      "sesi": "anugerah",
+      "label": "Akademik 1–3",
+      "tag": "Akademik",
+      "title": "Cemerlang akademik · 1–3 Mumtaz",
+      "head": ["Kelas", "No. 1", "No. 2", "No. 3"],
+      "rows": [
+        ["1 Mumtaz", "Muhammad Al-Fateh bin Ahmad Adib (94%)", "Aleesya Zahra binti Ahmad Nazirul (93.6%)", "Yashmi Syaamili binti Yuzrin Nizam (92%)"],
+        ["2 Mumtaz", "Nur Aaira Raysha Maisarah binti Mohd Muslim (98.2%)", "Muhammad Izzul Fahmi bin Mohamad Asri (95.6%)", "Muhammad Faqqihuddin bin Mohammad Fakhrulrazi (93.3%)"],
+        ["3 Mumtaz", "Muhammad Sayf Iskandar bin Muhammad Saiful (98%)", "Khayla binti Muhammad Nor Azmil (97%)", "Razeefah binti Mohammed Naim (94%)"]
+      ],
+      "nota": "Cemerlang No. 1, No. 2 dan No. 3 bagi 1–3 Mumtaz."
+    },
+    {
+      "id": "akademik-4-6",
+      "type": "table",
+      "sesi": "anugerah",
+      "label": "Akademik 4–6",
+      "tag": "Akademik",
+      "title": "Cemerlang akademik · 4–6 Imtiyaz",
+      "head": ["Kelas", "No. 1", "No. 2", "No. 3"],
+      "rows": [
+        ["4 Imtiyaz", "Muhammad Aish Rayyan Mirza bin Mohd Muslim (83.2%)", "Raudhah Humaira binti Azudin (82.8%)", "Eryna Safiyya binti Ery Shahreel (82.6%)"],
+        ["5 Imtiyaz", "Muhammad Zafran Daniyal bin Mohd Ismaildi (92%)", "Muhammad Ammar Ukasyah bin Ahmad Mahyuddin (89%)", "Muhammad Hafiz Rayyan bin Malek Sohaimi (81%)"],
+        ["6 Imtiyaz", "Muhammad Thaqif Soleh bin Muhammad Hafizi (98.6%)", "Muhammad Adam Hakimie bin Muhd Saifulnazri (91.4%)", "Nurul Ain Nadzirah binti Mohd Basyirun (85.3%)"]
+      ],
+      "nota": "Cemerlang No. 1, No. 2 dan No. 3 bagi 4–6 Imtiyaz."
+    },
+    {
+      "id": "kehadiran",
+      "type": "table",
+      "sesi": "anugerah",
+      "label": "Kehadiran terbaik",
+      "tag": "Anugerah",
+      "title": "Anugerah Dedikasi Kehadiran Terbaik",
+      "head": ["Kelas", "Penerima"],
+      "rows": [
+        ["1 Mumtaz", "Zara Sofia binti Mohamad Azim"],
+        ["2 Mumtaz", "Muhammad Faqqihuddin bin Mohammad Fakhrulrazi"],
+        ["3 Mumtaz", "Muhammad Sayf Iskandar bin Muhammad Saiful"],
+        ["4 Imtiyaz", "Muhammad Aish Rayyan Mirza bin Mohd Muslim"],
+        ["5 Imtiyaz", "Hanna Nurzara binti Ahmad Muzamir"],
+        ["6 Imtiyaz", "Zulhakimi bin Zulfikri"]
+      ]
+    },
+    {
+      "id": "pbd",
+      "type": "table",
+      "sesi": "anugerah",
+      "label": "PBD terbaik",
+      "tag": "Anugerah",
+      "title": "Anugerah Cemerlang Inspirasi PBD Terbaik",
+      "head": ["Kelas", "Penerima"],
+      "rows": [
+        ["1 Mumtaz", "Raisha binti Muhammad Nor Azmil"],
+        ["2 Mumtaz", "Durrani Sofea binti Muhammad Izzuddin"],
+        ["3 Mumtaz", "Khayla binti Muhammad Nor Azmil"],
+        ["4 Imtiyaz", "Suri Nur Aaira binti Mohd Efandy"],
+        ["5 Imtiyaz", "Muhammad Zafran Daniyal bin Mohd Ismaildi"],
+        ["6 Imtiyaz", "Muhammad Thaqif Soleh bin Muhammad Hafizi"]
+      ]
+    },
+    {
+      "id": "upkk",
+      "type": "table",
+      "sesi": "anugerah",
+      "label": "UPKK 2025",
+      "tag": "UPKK",
+      "title": "Anugerah Cemerlang UPKK 2025",
+      "head": ["Keputusan", "Penerima"],
+      "rows": [
+        ["9A", "Muhammad Thaqif Soleh bin Muhammad Hafizi"],
+        ["8A", ["Muhammad Adam Hakimie bin Muhd Saifulnazri", "Nurul Ain Nadzirah binti Mohd Basyirun"]],
+        ["7A", "Ariqa Fatina binti Muhd Sabri"]
+      ]
+    },
+    {
+      "id": "psra",
+      "type": "groups",
+      "sesi": "anugerah",
+      "label": "PSRA 2026",
+      "tag": "PSRA",
+      "title": "Anugerah Cemerlang PSRA 2026",
+      "groups": [
+        {
+          "h": "Mumtaz PSRA",
+          "sub": "Keputusan 9A · 8A · 7A",
+          "items": [
+            "9A — Muhammad Thaqif Soleh bin Muhammad Hafizi",
+            "8A — Muhammad Adam Hakimie bin Muhd Saifulnazri",
+            "8A — Nurul Ain Nadzirah binti Mohd Basyirun",
+            "7A — Ariqa Fatina binti Muhd Sabri"
+          ]
+        },
+        {
+          "h": "Jayyid Jiddan PSRA",
+          "sub": "Keputusan 9A · 8A · 7A",
+          "items": [
+            "9A — Muhammad Thaqif Soleh bin Muhammad Hafizi",
+            "8A — Muhammad Adam Hakimie bin Muhd Saifulnazri",
+            "8A — Nurul Ain Nadzirah binti Mohd Basyirun",
+            "7A — Ariqa Fatina binti Muhd Sabri"
+          ]
+        }
+      ],
+      "nota": "Senarai Mumtaz dan Jayyid Jiddan adalah sama dalam sumber; perlu pengesahan."
+    },
+    {
+      "id": "kokurikulum",
+      "type": "table",
+      "sesi": "anugerah",
+      "label": "Bintang kokurikulum",
+      "tag": "Kokurikulum",
+      "title": "Bintang Kokurikulum 2026",
+      "head": ["Penerima", "Pencapaian", "Peringkat"],
+      "rows": [
+        ["Ariqa Fatina binti Muhd Sabri", "Naib Johan Khat (MIISRA)", "Daerah"],
+        ["Muhammad Zafran Daniyal bin Mohd Ismaildi", "Johan Syarahan Bahasa Melayu (Kamil San)", "Zon 2"]
+      ]
+    },
+    {
+      "id": "tokoh",
+      "type": "section",
+      "sesi": "anugerah",
+      "label": "Anugerah Khas Tokoh",
+      "tag": "Anugerah",
+      "no": "03",
+      "kicker": "Anugerah",
+      "title": "Anugerah Khas Tokoh",
+      "subtitle": "Pengiktirafan tertinggi bagi akademik, kokurikulum, kepimpinan dan sahsiah.",
+      "chips": ["Tokoh Akademik", "Tokoh Kokurikulum", "Tokoh Kepimpinan", "Tokoh Sahsiah"]
+    },
+    {
+      "id": "tokoh-penerima",
+      "type": "table",
+      "sesi": "anugerah",
+      "label": "Penerima Tokoh",
+      "tag": "Tokoh",
+      "title": "Penerima Anugerah Khas Tokoh",
+      "head": ["Anugerah", "Penerima", "Catatan"],
+      "rows": [
+        ["Tokoh Akademik", "Muhammad Thaqif Soleh bin Muhammad Hafizi", "—"],
+        ["Tokoh Kokurikulum", "Muhammad Thaqif Soleh bin Muhammad Hafizi", "Wakil Selangor ke peringkat MIISRA Kebangsaan"],
+        ["Tokoh Kepimpinan", "Ariqa Fatina binti Muhd Sabri", "—"],
+        ["Tokoh Sahsiah", "Muhammad Adam Hakimie bin Muhd Saifulnazri", "—"]
+      ]
+    },
+    {
+      "id": "graduasi",
+      "type": "section",
+      "sesi": "graduasi",
+      "label": "Graduasi Tahun 6",
+      "tag": "Graduasi",
+      "no": "04",
+      "kicker": "Graduasi",
+      "title": "Graduan Tahun 6",
+      "subtitle": "22 murid menamatkan persekolahan di KAFA Integrasi As-Syarif.",
+      "chips": ["11 lelaki", "11 perempuan", "Sijil graduasi"]
+    },
+    {
+      "id": "graduan-lelaki",
       "type": "list",
-      "masa": "2.58",
-      "sesi": "tadabbur",
-      "label": "Tiga pengajaran",
-      "title": "Tiga pengajaran",
+      "sesi": "graduasi",
+      "label": "Graduan lelaki",
+      "tag": "Graduan",
+      "title": "Graduan · Murid Lelaki",
+      "subtitle": "11 graduan",
+      "stat": "11",
+      "statLabel": "lelaki",
+      "numbered": true,
+      "columns": 2,
       "items": [
-        "Dunia ini sementara; yang kekal ialah iman dan amal.",
-        "Setiap amalan dicatat dan akan diperlihatkan.",
-        "Yang kecil pun dikira, sama ada kebaikan atau kejahatan."
-      ],
-      "butiran": [
-        {
-          "h": "Skrip rumusan",
-          "p": [
-            "Tiga pengajaran Surah Az-Zalzalah: pertama, dunia ini sementara; kedua, segala amalan dicatat dan diperlihatkan; ketiga, yang kecil pun dikira.",
-            "Minta murid mengulang tiga pengajaran bersama-sama."
-          ]
-        },
-        {
-          "h": "Jambatan ke tazkirah",
-          "p": [
-            "Jika amalan sekecil zarah pun dikira, maka khatam Al-Quran hari ini juga dikira. Persoalannya, apa yang kita buat selepas khatam?"
-          ]
-        }
+        "Ahmad Muqri Fahimi bin Ahmad Mukhtar",
+        "Ahmad Zaquan Haziq bin Ahmad Zabar",
+        "Akram Ihsan bin Mohammad Suffian",
+        "Ammar Mukhriz bin Munir",
+        "Muhammad Adam Hakimie bin Muhd Saifulnazri",
+        "Muhammad Hasif Irsyad bin Issam Shah",
+        "Muhammad Isaac Nabih bin Najib Andika",
+        "Muhammad Shah Hafiszan bin Shahriman",
+        "Muhammad Sharill bin Saparang",
+        "Muhammad Thaqif Soleh bin Muhammad Hafizi",
+        "Zulhakimi bin Zulfikri"
       ]
     },
     {
-      "type": "cards",
-      "masa": "3.00",
-      "sesi": "tazkirah",
-      "label": "Tazkirah: khatam ialah permulaan",
-      "title": "Tazkirah: khatam ialah permulaan",
-      "items": [
-        {
-          "h": "Hidupkan Al-Quran",
-          "b": "Bukan hanya dibaca, tetapi diamalkan dalam akhlak."
-        },
-        {
-          "h": "Istiqamah",
-          "b": "Amalan yang berterusan, walaupun sedikit, paling disukai Allah."
-        },
-        {
-          "h": "Jaga adab",
-          "b": "Baca selepas solat, ulang hafazan, fahami makna, hormati mushaf."
-        },
-        {
-          "h": "Berterima kasih",
-          "b": "Doakan ibu bapa dan guru yang bersabar mengajar dari alif ba ta."
-        }
-      ],
-      "dalil": [
-        "h-muslim-746a",
-        "h-bukhari-6464"
-      ],
-      "butiran": [
-        {
-          "h": "Pembukaan tazkirah",
-          "p": [
-            "Anda sendiri yang menyampaikan tazkirah, jadi tiada ayat jemputan.",
-            "Sapa dua kumpulan: murid Tahun 6 yang berkhatam hari ini, dan adik-adik Tahun 1 hingga 5 yang hadir meraikan."
-          ]
-        },
-        {
-          "h": "Skrip tazkirah",
-          "p": [
-            "Hari ini adik-adik khatam Al-Quran. Tetapi khatam bukan penamat, khatam ialah permulaan.",
-            "Pertama, Al-Quran untuk dihidupkan. Sayyidatina Aisyah RA menggambarkan akhlak Rasulullah ﷺ sebagai Al-Quran. Maksudnya, Al-Quran bukan hanya di dalam mushaf, tetapi tercermin dalam cara kita bercakap, berjalan dan melayan orang.",
-            "Kedua, istiqamah. Amalan paling disukai Allah ialah yang berterusan walaupun sedikit. Satu muka surat sehari pun jadi, asalkan tidak berhenti.",
-            "Ketiga, adab: baca selepas solat, ulang hafazan, fahami makna, hormati mushaf.",
-            "Keempat, berterima kasih kepada ibu bapa dan guru, dan doakan mereka. Kebaikan sebesar zarah pun Allah tidak lupa.",
-            "Penutup: jadikan Al-Quran sahabat dan panduan hidup. Bila kita menjaga Al-Quran, Allah akan menjaga kita."
-          ]
-        }
-      ]
-    },
-    {
-      "type": "cards",
-      "masa": "3.04",
-      "sesi": "tazkirah",
-      "label": "Identiti murid soleh",
-      "title": "Identiti murid soleh",
-      "items": [
-        {
-          "h": "Khalifah",
-          "b": "Allah menjadikan manusia khalifah di bumi: menjaga agama, diri, ilmu dan alam."
-        },
-        {
-          "h": "Hamba Allah",
-          "b": "Tujuan hidup ialah beribadah kepada Allah, bukan mengejar pujian manusia."
-        },
-        {
-          "h": "Bertanggungjawab",
-          "b": "Setiap murid ialah pemimpin atas dirinya dan akan ditanya tentang amanahnya."
-        },
-        {
-          "h": "Berdisiplin",
-          "b": "Tepat masa, solat di awal waktu, tugasan siap tanpa disuruh."
-        },
-        {
-          "h": "Berakhlak dan beradab",
-          "b": "Senyum, salam, hormat guru, jaga lidah dan tangan."
-        },
-        {
-          "h": "Amanah",
-          "b": "Simpan rahsia, jaga barang, sampaikan pesanan dengan benar."
-        },
-        {
-          "h": "Jujur",
-          "b": "Bercakap benar walaupun susah; tidak menipu dalam ujian dan permainan."
-        },
-        {
-          "h": "Bijaksana",
-          "b": "Fikir sebelum bertindak; pilih kawan, kata dan masa dengan hikmah."
-        }
-      ],
-      "dalil": [
-        "q-2-30",
-        "q-51-56",
-        "h-bukhari-893",
-        "q-4-58"
-      ],
-      "butiran": [
-        {
-          "h": "Cara menyampaikan",
-          "p": [
-            "Sebut lapan identiti ini satu demi satu. Selepas setiap satu, beri satu contoh konkrit yang dekat dengan murid.",
-            "Tahun 1–2: tumpu kepada adab, salam, hormat dan kebersihan.",
-            "Tahun 3–4: tumpu kepada disiplin, tugasan dan jujur dalam permainan.",
-            "Tahun 5–6: tumpu kepada amanah kepimpinan, contoh kepada adik-adik dan menjaga masa."
-          ]
-        },
-        {
-          "h": "Amaran aqidah",
-          "p": [
-            "Khalifah dan hamba Allah bukan gelaran untuk berbangga. Kedudukannya diukur dengan takwa dan amal soleh, bukan dengan keturunan, harta atau kepandaian semata-mata.",
-            "Segala kemampuan untuk beramal datang daripada Allah. Jangan bergantung pada tangkal, azimat atau kuasa ghaib selain Allah."
-          ]
-        }
-      ]
-    },
-    {
-      "type": "tahap",
-      "masa": "3.08",
-      "sesi": "tazkirah",
-      "label": "Tahap umur Tahun 1–6",
-      "title": "Tahap umur: satu mesej, tiga cara",
-      "items": [
-        {
-          "h": "Tahun 1 – 2",
-          "umur": "7 – 8 tahun",
-          "b": "Khalifah kecil dan hamba Allah. Belajar kenal Allah, hormat ibu bapa dan guru, serta jaga adab di kelas.",
-          "fokus": [
-            "Kenal Allah sebagai Pencipta dan Pemberi rezeki.",
-            "Sebut dan hafal ayat pendek dengan betul.",
-            "Adab asas: salam, minta izin, jaga kebersihan."
-          ],
-          "amalan": [
-            "Baca Al-Fatihah sebelum belajar.",
-            "Angkat tangan sebelum bercakap.",
-            "Ucap terima kasih dan minta maaf."
-          ],
-          "dalil": "Hadis Bukhari 893 — setiap kamu pemimpin."
-        },
-        {
-          "h": "Tahun 3 – 4",
-          "umur": "9 – 10 tahun",
-          "b": "Murid yang bertanggungjawab dan berdisiplin. Mula memikul amanah kecil: solat, tugasan kelas, jaga lidah dan tangan.",
-          "fokus": [
-            "Solat lima waktu dan membaca Al-Quran setiap hari.",
-            "Amanah: siapkan tugasan tanpa disuruh.",
-            "Jujur dalam ujian, permainan dan percakapan."
-          ],
-          "amalan": [
-            "Catat amalan baik harian.",
-            "Jaga waktu solat dan waktu tidur.",
-            "Bercakap benar walaupun susah."
-          ],
-          "dalil": "Al-Quran 49:13 — yang paling mulia ialah yang paling bertakwa."
-        },
-        {
-          "h": "Tahun 5 – 6",
-          "umur": "11 – 12 tahun",
-          "b": "Remaja awal: amanah, jujur dan bijaksana. Bersedia menjadi contoh kepada adik-adik. Khatam bukan penghujung, tetapi tanggungjawab menghidupkan isi Al-Quran.",
-          "fokus": [
-            "Memahami makna ayat dan mengamalkannya.",
-            "Amanah kepimpinan: ketua kelas, saf dan aktiviti.",
-            "Bijaksana memilih kawan, kata dan masa."
-          ],
-          "amalan": [
-            "Jadi contoh dalam solat dan adab.",
-            "Bantu adik-adik membaca Al-Quran.",
-            "Semak amalan sendiri setiap malam."
-          ],
-          "dalil": "Al-Quran 33:21 dan 68:4 — contoh ikutan dan akhlak yang agung."
-        }
-      ],
-      "dalil": [
-        "q-49-13",
-        "h-bukhari-893"
-      ],
-      "butiran": [
-        {
-          "h": "Nota penyampaian",
-          "p": [
-            "Satu mesej yang sama untuk semua: menjadi khalifah dan hamba Allah yang bertanggungjawab, berdisiplin, berakhlak, amanah, jujur dan bijaksana.",
-            "Cara penyampaian berbeza mengikut umur. Murid kecil perlukan contoh konkrit dan ayat pendek. Murid besar perlukan sebab dan tanggungjawab.",
-            "Elakkan membandingkan murid antara satu sama lain. Bandingkan murid dengan dirinya semalam."
-          ]
-        },
-        {
-          "h": "Ayat rujukan dalam slaid",
-          "p": [
-            "Al-Quran 2:30 menegaskan manusia dijadikan khalifah di bumi.",
-            "Al-Quran 51:56 menegaskan tujuan penciptaan ialah beribadah kepada Allah.",
-            "Hadis Bukhari 893 menegaskan setiap orang ialah pemimpin dan akan ditanya tentang amanahnya."
-          ]
-        }
-      ]
-    },
-    {
-      "type": "cards",
-      "masa": "3.12",
-      "sesi": "tazkirah",
-      "label": "Keberkatan hanya daripada Allah",
-      "title": "Tidak ada keberkatan melainkan daripada Allah",
-      "items": [
-        {
-          "h": "Barakah milik Allah",
-          "b": "Iman dan takwa membuka pintu keberkatan dari langit dan bumi. Barakah bukan hasil tangkal atau nasib."
-        },
-        {
-          "h": "Taufik daripada Allah",
-          "b": "Keinginan dan kemampuan untuk berbuat baik datang daripada taufik Allah, bukan kekuatan diri."
-        },
-        {
-          "h": "Pertolongan daripada Allah",
-          "b": "Jika Allah menolong, tiada yang dapat mengalahkan. Jika Dia membiarkan, siapa yang dapat menolong?"
-        },
-        {
-          "h": "Ibadah dan permohonan",
-          "b": "Hanya kepada Allah kita menyembah dan hanya kepada-Nya kita memohon pertolongan."
-        },
-        {
-          "h": "Kejayaan dunia dan akhirat",
-          "b": "Kebaikan dunia dan akhirat diminta daripada Allah. Usaha kita hanyalah sebab; hasilnya milik Allah."
-        }
-      ],
-      "dalil": [
-        "q-7-96",
-        "q-11-88",
-        "q-3-160",
-        "q-1-5",
-        "q-2-201"
-      ],
-      "butiran": [
-        {
-          "h": "Huraian",
-          "p": [
-            "Adik-adik, kita berusaha belajar, membaca, menghafal dan berbuat baik. Tetapi jangan sekali-kali percaya bahawa kejayaan datang daripada usaha kita semata-mata.",
-            "Allah yang memberi kesihatan, masa, guru, ibu bapa, fikiran dan kemampuan. Dia yang membuka pintu keberkatan. Dia yang menolong dan memberi taufik.",
-            "Kerana itu, selepas berusaha, kita berdoa dan bertawakal. Kita tidak sombong apabila berjaya, dan tidak putus asa apabila gagal."
-          ]
-        },
-        {
-          "h": "Amaran aqidah",
-          "p": [
-            "Jangan percaya kepada tangkal, azimat, bomoh, ramalan nasib atau kuasa ghaib selain Allah. Semua itu tidak mendatangkan barakah dan boleh merosakkan akidah.",
-            "Barakah bukan benda yang boleh dibeli atau diwarisi. Ia datang daripada Allah kepada orang yang beriman, bertakwa dan ikhlas."
-          ]
-        },
-        {
-          "h": "Skrip ringkas",
-          "p": [
-            "Maka jangan kita bangga dengan kepandaian sendiri. Jangan kita rasa kejayaan ini milik kita sepenuhnya. Kita berusaha, tetapi Allah yang memberi kejayaan.",
-            "Marilah kita minta kepada Allah: Ya Allah, berilah kami kebaikan di dunia dan kebaikan di akhirat, dan peliharalah kami daripada azab neraka."
-          ]
-        }
-      ]
-    },
-    {
+      "id": "graduan-perempuan",
       "type": "list",
-      "masa": "3.15",
-      "sesi": "tazkirah",
-      "label": "Ikrar kita",
-      "title": "Ikrar kita",
+      "sesi": "graduasi",
+      "label": "Graduan perempuan",
+      "tag": "Graduan",
+      "title": "Graduan · Murid Perempuan",
+      "subtitle": "11 graduan",
+      "stat": "11",
+      "statLabel": "perempuan",
+      "numbered": true,
+      "columns": 2,
       "items": [
-        "Saya akan terus membaca Al-Quran setiap hari.",
-        "Saya akan melakukan kebaikan walaupun sebesar zarah.",
-        "Saya akan menjauhi kejahatan walaupun sekecil zarah.",
-        "Saya akan menjaga amanah, jujur dan beradab.",
-        "Saya yakin kejayaan dunia dan akhirat hanya daripada Allah."
-      ],
-      "dalil": [
-        "q-6-162"
-      ],
-      "butiran": [
-        {
-          "h": "Skrip",
-          "p": [
-            "Sebelum saya tamatkan sesi ini, mari kita buat satu ikrar kecil. Adik-adik ikut selepas saya, dengan suara yang jelas.",
-            "Beri jeda selepas setiap baris supaya murid mengulang."
-          ]
-        },
-        {
-          "h": "Peringatan",
-          "p": [
-            "Ikrar ini bukan janji kosong. Ia peringatan supaya kita berusaha, dan apabila gagal, kita bertaubat dan kembali kepada Allah."
-          ]
-        }
+        "Ariqa Fatina binti Muhd Sabri",
+        "Auni Nadhirah binti Mohd Nazim",
+        "Noor Hanieza Nadhira binti Noor Hazlyin",
+        "Nur Azizah Humayraa binti Azizul",
+        "Nur Nadia Husna binti Jusman",
+        "Nur Raisha Daaniya binti Asmadi",
+        "Nur Syazwani binti Rusman",
+        "Nurul Aimy Amirah Firdaus binti Abdul Fattah",
+        "Nurul Ain Nadzirah binti Mohd Basyirun",
+        "Raina Natasha Mohamad Jefri",
+        "Raja Nur Zahira binti Raja Zahiruddin"
       ]
     },
     {
-      "type": "ayat",
-      "masa": "3.17",
-      "sesi": "tazkirah",
-      "label": "Doa penutup",
-      "title": "Doa penutup",
-      "items": [
-        {
-          "n": "Doa",
-          "ar": "اللَّهُمَّ ارْحَمْنَا بِالْقُرْآنِ، وَاجْعَلْهُ لَنَا إِمَامًا وَنُورًا وَهُدًى وَرَحْمَةً",
-          "ms": "Ya Allah, rahmatilah kami dengan Al-Quran. Jadikanlah ia pemimpin, cahaya, petunjuk dan rahmat bagi kami."
-        }
-      ],
-      "butiran": [
-        {
-          "h": "Doa penutup",
-          "p": [
-            "Ya Allah, rahmatilah kami dengan Al-Quran. Jadikanlah ia pemimpin, cahaya, petunjuk dan rahmat bagi kami. Ingatkanlah kami apa yang kami lupa, ajarlah kami apa yang kami tidak tahu, dan kurniakanlah kami untuk membacanya sepanjang malam dan siang. Aamiin."
-          ]
-        },
-        {
-          "h": "Ucapan penutup",
-          "p": [
-            "Jazakumullahu khairan kepada semua yang sudi mendengar. Jika ada kekurangan dalam penyampaian saya, saya mohon maaf. Saya menjemput pengacara majlis untuk meneruskan Majlis Khatam Al-Quran Perdana Murid Tahun 6."
-          ]
-        }
-      ]
-    },
-    {
-      "type": "quote",
-      "masa": "3.19",
-      "sesi": "tazkirah",
-      "label": "Serahan kepada pengacara",
-      "text": "Saya serahkan majlis kepada pengacara.",
-      "sub": "3.20 petang · Majlis Khatam bermula",
-      "nota": "Jazakumullahu khairan. Serah tepat pada masanya.",
-      "butiran": [
-        {
-          "h": "Skrip serahan",
-          "p": [
-            "Dengan itu, sesi tadabbur dan tazkirah ditamatkan. Saya menjemput pengacara majlis untuk meneruskan aturcara utama kita. Wassalamualaikum warahmatullahi wabarakatuh."
-          ]
-        },
-        {
-          "h": "Peringatan",
-          "p": [
-            "Serah tepat 3.20 petang. Tidak boleh lewat kerana Majlis Khatam bermula 3.20 hingga 3.50.",
-            "Selepas serah, duduk di tempat yang ditetapkan dan bersedia membaca doa khatam apabila dijemput."
-          ]
-        }
-      ]
-    },
-    {
-      "type": "cards",
-      "masa": "3.20",
-      "sesi": "khatam",
-      "label": "Majlis Khatam 3.20–3.50",
-      "title": "Majlis Khatam · 3.20 – 3.50",
-      "items": [
-        {
-          "h": "Tempat",
-          "b": "Dewan Sekolah, KAFA Integrasi As-Syariff, Telok Datok"
-        },
-        {
-          "h": "Hadirin",
-          "b": "Murid Tahun 1 – 6 (176). Tahun 6 (22 murid) berkhatam"
-        },
-        {
-          "h": "Peringkat",
-          "b": "Negeri Selangor, kali ke-11, 2026M / 1448H"
-        },
-        {
-          "h": "Tetamu kehormat",
-          "b": "Semua guru KAFA, ibu bapa dan penjaga"
-        }
-      ],
-      "butiran": [
-        {
-          "h": "Catatan",
-          "p": [
-            "Aturcara terperinci Majlis Khatam diurus pengacara. Maklumat ini diambil daripada poster majlis; sahkan butiran lain dengan pengacara.",
-            "Ucapan guru pada 3.50 – 4.00, kemudian rehat pada 4.00."
-          ]
-        }
-      ]
-    },
-    {
-      "type": "khatam",
-      "masa": "3.20",
-      "sesi": "khatam",
-      "label": "Urutan bacaan khatam",
-      "title": "Urutan bacaan khatam",
-      "butiran": [
-        {
-          "h": "Adab bacaan",
-          "p": [
-            "Baca dengan tartil dan makhraj yang betul; jangan berlumba sehingga makna hilang.",
-            "Bawa hati: fahami bahawa kita sedang membaca kalam Allah, bukan teks biasa.",
-            "Hormati mushaf: pegang dengan bersih, letak di tempat yang tinggi dan elok.",
-            "Selepas khatam, jangan berhenti. Tetapkan satu bahagian kecil untuk dibaca setiap hari."
-          ]
-        },
-        {
-          "h": "Nota amalan",
-          "p": [
-            "Urutan ini ialah amalan majlis khatam yang biasa di Malaysia. Ia bukan ibadah wajib dan bukan syarat sah khatam.",
-            "Yang dituntut ialah membaca dengan betul, memahami makna dan berdoa dengan ikhlas kepada Allah.",
-            "Sahkan urutan dan lafaz doa dengan guru atau ustaz sebelum majlis."
-          ]
-        }
-      ]
-    },
-    {
-      "type": "doa",
-      "masa": "3.20",
-      "sesi": "khatam",
-      "label": "Doa khatam dan makna",
-      "title": "Doa khatam dan maknanya",
-      "butiran": [
-        {
-          "h": "Makna doa",
-          "p": [
-            "Ya Allah, rahmatilah aku dengan Al-Quran. Jadikanlah ia bagiku imam, cahaya, petunjuk dan rahmat.",
-            "Ya Allah, ingatkanlah aku apa yang aku lupa daripadanya, ajarkanlah aku apa yang aku tidak tahu.",
-            "Kurniakanlah aku membaca dan melafazkannya sepanjang malam dan hujung siang, dan jadikanlah ia hujah bagiku, wahai Tuhan sekalian alam."
-          ]
-        },
-        {
-          "h": "Nota",
-          "p": [
-            "Doa ini masyhur dibaca selepas khatam. Ia dibaca sebagai doa, bukan sebagai hadis marfu' yang sabit daripada Nabi ﷺ.",
-            "Sahkan lafaz dengan guru atau ustaz sebelum majlis. Jika anda mempunyai lafaz doa khatam yang biasa digunakan di sekolah, gunakan lafaz itu."
-          ]
-        },
-        {
-          "h": "Selepas doa",
-          "p": [
-            "Akhiri dengan selawat ke atas Nabi ﷺ, doa untuk ibu bapa dan guru, serta bacaan Al-Fatihah.",
-            "Serahkan semula kepada pengacara mengikut aturcara."
-          ]
-        }
-      ]
-    },
-    {
-      "type": "cards",
-      "masa": "3.20",
-      "sesi": "khatam",
-      "label": "Peranan anda",
-      "title": "Peranan anda selepas serahan",
-      "items": [
-        {
-          "h": "Serah dengan lancar",
-          "b": "Pastikan dewan tenang dan murid bersedia"
-        },
-        {
-          "h": "Ikut arahan pengacara",
-          "b": "Duduk dan bantu jika diminta"
-        },
-        {
-          "h": "Doa khatam",
-          "b": "Anda yang membacanya apabila dijemput"
-        }
-      ],
-      "butiran": [
-        {
-          "h": "Selepas serahan",
-          "p": [
-            "Duduk di tempat yang ditetapkan dan elakkan mengganggu aturcara.",
-            "Bersedia membaca doa khatam apabila dijemput pengacara.",
-            "Jika pengacara belum bersedia pada 3.20, mulakan satu bacaan Al-Fatihah beramai-ramai sementara menunggu."
-          ]
-        }
-      ]
-    },
-    {
-      "type": "cards",
-      "masa": "3.50",
-      "sesi": "khatam",
-      "label": "Ucapan guru dan rehat",
-      "title": "Ucapan guru dan rehat",
-      "items": [
-        {
-          "h": "3.50 – 4.00",
-          "b": "Ucapan guru selama 10 minit. Anda boleh duduk dan mengikut aturcara."
-        },
-        {
-          "h": "4.00",
-          "b": "Rehat. Ikut arahan pengacara selepas rehat."
-        },
-        {
-          "h": "Selepas rehat",
-          "b": "Bersedia jika pengacara memanggil untuk doa penutup atau urusan lain."
-        }
-      ],
-      "butiran": [
-        {
-          "h": "Peringatan",
-          "p": [
-            "Jangan tinggalkan dewan tanpa memberitahu pengacara.",
-            "Pastikan mikrofon dan slaid ditutup dengan kemas selepas majlis.",
-            "Ucap terima kasih kepada guru dan pengacara sebelum bersurai."
-          ]
-        }
-      ]
-    },
-    {
-      "type": "rujukan",
-      "masa": "–",
-      "sesi": "khatam",
-      "label": "Rujukan dan dalil",
-      "title": "Rujukan dan dalil",
-      "kumpulan": [
-        {
-          "h": "Al-Quran",
-          "ids": [
-            "q-99-1",
-            "q-99-4",
-            "q-99-7",
-            "q-99-8",
-            "q-1-5",
-            "q-2-30",
-            "q-2-201",
-            "q-3-160",
-            "q-4-58",
-            "q-7-96",
-            "q-11-88",
-            "q-33-21",
-            "q-47-24",
-            "q-49-13",
-            "q-51-56",
-            "q-68-4"
-          ]
-        },
-        {
-          "h": "Hadis",
-          "ids": [
-            "h-bukhari-893",
-            "h-bukhari-6464",
-            "h-muslim-746a",
-            "h-muslim-2626",
-            "h-tirmidhi-2516",
-            "h-tirmidhi-3353"
-          ]
-        },
-        {
-          "h": "Tafsir dan nota",
-          "ids": [
-            "t-ibn-kathir-99",
-            "t-saadi-99-1-3",
-            "t-saadi-99",
-            "t-saadi-11-88",
-            "n-aqidah",
-            "n-doa-khatam"
-          ]
-        }
-      ],
-      "butiran": [
-        {
-          "h": "Kaedah",
-          "p": [
-            "Teks ayat dinukil daripada teks Uthmani (Hafs 'an 'Asim). Hadis disertakan kitab, nombor dan status periwayatan. Tafsir diringkaskan daripada sumber muktabar dan dipautkan.",
-            "Kandungan disusun mengikut manhaj Ahlus Sunnah wal Jamaah: Al-Quran, Sunnah yang sabit dan kefahaman para ulama."
-          ]
-        },
-        {
-          "h": "Semakan",
-          "p": [
-            "Sahkan lafaz, taraf hadis dan tafsir dengan ustaz atau ustazah bertauliah sebelum menyampaikan di majlis.",
-            "Hadis Tirmidhi 3353: at-Tirmizi menilai hasan sahih, tetapi Darussalam dan al-Albani menilai daif. Ia digunakan sebagai sokongan sahaja."
-          ]
-        }
-      ]
-    },
-    {
-      "type": "list",
-      "masa": "–",
-      "sesi": "khatam",
-      "label": "Pengesahan penyelaras",
-      "title": "Pengesahan penyelaras",
-      "items": [
-        "Semua guru ialah tetamu kehormat.",
-        "Anda menyampaikan tazkirah dan membaca doa khatam.",
-        "Murid Tahun 1 hingga 5 turut hadir (176 murid).",
-        "Bacaan khatam: Ad-Dhuha (93) hingga An-Nas (114), kemudian Al-Fatihah dan Al-Baqarah 1–5, diakhiri doa khatam.",
-        "Skrin putih portable dan projektor dipasang oleh Ustaz Tholhah dan Ustaz Taqi."
-      ],
-      "butiran": [
-        {
-          "h": "Masih perlu",
-          "p": [
-            "Aturcara terperinci Majlis Khatam daripada pengacara.",
-            "Lafaz doa khatam yang biasa digunakan di sekolah, jika berbeza."
-          ]
-        },
-        {
-          "h": "Kesan",
-          "p": [
-            "Khalayak sehingga 176 murid: soalan lebih ringkas, guna mikrofon, beri peluang murid kecil menjawab.",
-            "Masa tazkirah hanya 20 minit: pilih 3 pengajaran utama dan jangan tambah cerita panjang."
-          ]
-        }
-      ]
-    }
-  ],
-  "sessions": [
-    {
-      "id": "tadabbur",
-      "no": 1,
-      "title": "Tadabbur Az-Zalzalah",
-      "masa": "2.30 – 3.00"
-    },
-    {
-      "id": "tazkirah",
-      "no": 2,
-      "title": "Tazkirah dan penutup",
-      "masa": "3.00 – 3.20"
-    },
-    {
-      "id": "khatam",
-      "no": 3,
-      "title": "Khatam, ucapan dan rehat",
-      "masa": "3.20 – 4.00"
+      "id": "penutup",
+      "type": "closing",
+      "sesi": "graduasi",
+      "label": "Penutup",
+      "tag": "Penutup",
+      "kicker": "Penutup",
+      "title": "Sekalung Penghargaan",
+      "text": "Setinggi-tinggi penghargaan dan terima kasih diucapkan kepada semua pihak yang telah memberi sumbangan, kerjasama dan sokongan padu dalam menjayakan Majlis Apresiasi Kecemerlangan dan Graduasi Tahun 6 pada tahun ini.",
+      "sub": "Terima kasih"
     }
   ]
 }

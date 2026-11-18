@@ -1,23 +1,91 @@
 import { esc } from './render.js';
 
-/* Menu sisi: dijana daripada `sessions`, `slides` dan pangkalan dalil. */
-export function initSidebar({ sessions, slides, ui, db, onAll }) {
+/* Menu sisi: menu bernombor 01–07, panel tetapan buka/tutup, carian dan senarai slaid. */
+export function initSidebar({ sessions, slides, ui, onAll, onJump, onDokumen }) {
   const side = document.getElementById('side'), menuBtn = document.getElementById('menu'), L = ui.labels;
-  const dalilTitle = id => (db?.dalil?.dalil || []).find(d => d.id === id)?.tajuk || '';
-  const cari = s => [s.label, s.title, s.text, s.sub, ...(s.butiran || []).flatMap(b => [b.h, ...(b.p || [])]), ...(s.dalil || []).map(dalilTitle)]
+  const cari = s => [s.label, s.title, s.subtitle, s.text, s.tag, s.nota, JSON.stringify(s.butiran || ''), JSON.stringify(s.groups || ''), JSON.stringify(s.items || ''), JSON.stringify(s.rows || '')]
     .filter(Boolean).join(' ').toLowerCase();
 
-  side.innerHTML = `<div class="side-h"><b>Sesi majlis</b><button class="btn-sm" data-side="close" aria-label="Tutup menu">×</button></div>
-  <div class="side-search"><input type="search" data-side="search" placeholder="Cari slaid atau dalil…" aria-label="Cari slaid atau dalil"></div>
-  <button class="btn-all" data-side="all" aria-pressed="false">${esc(L.allOff)}</button>` + sessions.map(se => {
+  const menu = [
+    ['pembukaan', 'Pembukaan', 'Muka depan & ucapan'],
+    ['majlis', 'Aturcara', 'Aturcara & jawatankuasa'],
+    ['anugerah', 'Anugerah', 'Khidmat bakti, akademik & tokoh'],
+    ['graduasi', 'Graduasi & Penutup', '22 graduan Tahun 6']
+  ].map(([id, nama, nota], i) => `<button class="menu-item" type="button" data-jump="${id}">
+    <span class="no">${String(i + 1).padStart(2, '0')}</span>
+    <span class="menu-txt"><b>${esc(nama)}</b><small>${esc(nota)}</small></span>
+  </button>`).join('');
+
+  const semua = sessions.map(se => {
     const items = slides.map((s, i) => [s, i]).filter(([s]) => s.sesi === se.id);
-    return `<section class="grp" data-sesi="${esc(se.id)}"><button class="grp-h" aria-expanded="true"><span class="no">${se.no}</span><span><b>${esc(se.title)}</b><small>${esc(se.masa)} · ${items.length} slaid</small></span></button>
-    <ol>${items.map(([s, i]) => `<li><button class="nav-item" data-go="${i}" data-cari="${esc(cari(s))}"><span>${esc(s.label || s.title || s.text)}</span><small>${esc(s.masa || '')}</small></button></li>`).join('')}</ol></section>`;
-  }).join('') + `<section class="grp doc-grp"><button class="grp-h" aria-expanded="true"><span class="no">i</span><span><b>Dokumentasi</b><small>Laporan, PDF dan Word</small></span></button><ol>
-    <li><a class="nav-item" href="majlis-khatam-2026.html">Halaman dokumentasi</a></li>
-    <li><a class="nav-item" href="dokumen/Majlis-Khatam-2026-Dokumentasi.pdf" download>Muat turun PDF</a></li>
-    <li><a class="nav-item" href="dokumen/Majlis-Khatam-2026-Dokumentasi.docx" download>Muat turun Word</a></li>
-  </ol></section><p class="side-empty" hidden>Tiada slaid sepadan.</p>`;
+    return `<section class="grp" data-sesi="${esc(se.id)}"><button class="grp-h" type="button" aria-expanded="true"><span class="no">${se.no}</span><span><b>${esc(se.title)}</b><small>${esc(se.masa)} · ${items.length} slaid</small></span></button>
+    <ol>${items.map(([s, i]) => `<li><button class="nav-item" type="button" data-go="${i}" data-cari="${esc(cari(s))}"><span>${esc(s.label || s.title || s.text)}</span><small>${esc(s.tag || '')}</small></button></li>`).join('')}</ol></section>`;
+  }).join('');
+
+  side.innerHTML = `<div class="side-h">
+    <button class="side-h-btn" type="button" data-side="menu" aria-expanded="false" aria-controls="menu-majlis">
+      <span class="side-h-txt"><b>Menu majlis</b><small>01–07 · pilih bahagian</small></span>
+      <span class="chev-bulat" aria-hidden="true"><svg viewBox="0 0 10 10"><path d="M5 7.4 1 3.1h8z"/></svg></span>
+    </button>
+    <button class="btn-sm" type="button" data-side="close" aria-label="Tutup menu">×</button>
+  </div>
+  <nav id="menu-majlis" class="menu-utama" aria-label="Menu utama" hidden>
+    ${menu}
+    <a class="menu-item" href="checklist.html"><span class="no">05</span><span class="menu-txt"><b>Check-list penuh</b><small>Senarai semak persiapan & majlis</small></span></a>
+    <button class="menu-item" type="button" data-open-doc aria-haspopup="dialog"><span class="no">06</span><span class="menu-txt"><b>Dokumentasi</b><small>PDF, Word & halaman penuh</small></span></button>
+    <button class="menu-item menu-set" type="button" data-settings aria-expanded="false" aria-controls="panel-tetapan">
+      <span class="no">07</span><span class="menu-txt"><b>Tetapan</b><small>Tema paparan</small></span><span class="chev" aria-hidden="true">⌄</span>
+    </button>
+    <section id="panel-tetapan" class="panel-tetapan" data-tema-picker aria-label="Tema paparan" hidden>
+      <h3>Tema paparan</h3>
+      <p>Pilih warna slaid. Tema disimpan dalam pelayar ini.</p>
+      <div id="tema-grid" class="tema-grid" data-tema-list></div>
+      <button class="tema-baru" type="button" data-tema-buka aria-expanded="false">＋ Tema baharu</button>
+      <div class="tema-form-slot" data-tema-form-slot></div>
+      <p class="tema-nota">9 tema sedia · tema adat bermula sebagai tema ke-10.</p>
+    </section>
+  </nav>
+  <div class="side-tools">
+    <button class="side-toggle" type="button" data-side="senarai" aria-expanded="false" aria-controls="semua-slaid">
+      <span><b>Semua slaid</b><small>${slides.length} slaid · carian & lompat</small></span><span class="chev-bulat" aria-hidden="true"><svg viewBox="0 0 10 10"><path d="M5 7.4 1 3.1h8z"/></svg></span>
+    </button>
+    <div id="semua-slaid" class="side-semua" hidden>
+      <div class="side-search"><input type="search" data-side="search" placeholder="Cari slaid, nama atau anugerah…" aria-label="Cari slaid, nama atau anugerah"></div>
+      <button class="btn-all" type="button" data-side="all" aria-pressed="false">${esc(L.allOff)}</button>
+      ${semua}
+      <p class="side-empty" hidden>Tiada slaid sepadan.</p>
+    </div>
+  </div>`;
+
+  const panel = document.getElementById('panel-tetapan');
+  const setBtn = side.querySelector('[data-settings]');
+  const menuToggle = side.querySelector('[data-side="menu"]');
+  const menuNav = document.getElementById('menu-majlis');
+  const senaraiBtn = side.querySelector('[data-side="senarai"]');
+  const senarai = document.getElementById('semua-slaid');
+  const allBtn = side.querySelector('[data-side=all]');
+  const items = [...side.querySelectorAll('.nav-item')];
+  const search = side.querySelector('[data-side=search]');
+  const empty = side.querySelector('.side-empty');
+
+  const setPanel = (on, scroll = true) => {
+    if (!panel || !setBtn) return;
+    panel.hidden = !on;
+    setBtn.setAttribute('aria-expanded', String(on));
+    if (on && scroll) requestAnimationFrame(() => panel.scrollIntoView({ block: 'nearest', behavior: 'smooth' }));
+  };
+
+  const setSenarai = on => {
+    if (!senarai || !senaraiBtn) return;
+    senarai.hidden = !on;
+    senaraiBtn.setAttribute('aria-expanded', String(on));
+  };
+
+  const setMenu = on => {
+    if (!menuNav || !menuToggle) return;
+    menuNav.hidden = !on;
+    menuToggle.setAttribute('aria-expanded', String(on));
+  };
 
   const open = on => {
     const next = on ?? !document.body.classList.contains('side-open');
@@ -25,12 +93,11 @@ export function initSidebar({ sessions, slides, ui, db, onAll }) {
     side.inert = !next;
     side.setAttribute('aria-hidden', String(!next));
     menuBtn?.setAttribute('aria-expanded', String(next));
+    document.getElementById('tetapan')?.setAttribute('aria-expanded', String(next));
+    if (!next) { setPanel(false, false); setSenarai(false); }
   };
+
   open(innerWidth >= ui.sidebarOpenMinWidth);
-  const allBtn = side.querySelector('[data-side=all]');
-  const items = [...side.querySelectorAll('.nav-item')];
-  const search = side.querySelector('[data-side=search]');
-  const empty = side.querySelector('.side-empty');
 
   search?.addEventListener('input', () => {
     const q = search.value.trim().toLowerCase();
@@ -43,8 +110,42 @@ export function initSidebar({ sessions, slides, ui, db, onAll }) {
 
   document.addEventListener('click', e => {
     const t = e.target;
+
+    if (t.closest('#tetapan')) {
+      const isOpen = document.body.classList.contains('side-open');
+      if (!isOpen) { open(true); setMenu(true); setPanel(true); }
+      else if (menuNav.hidden) { setMenu(true); setPanel(true); }
+      else setPanel(panel.hidden);
+      return;
+    }
     if (t.closest('#menu')) return open();
     if (t.closest('.scrim') || t.closest('[data-side=close]')) return open(false);
+
+    if (t.closest('[data-side=menu]')) {
+      setMenu(menuToggle.getAttribute('aria-expanded') !== 'true');
+      return;
+    }
+    if (t.closest('[data-settings]')) {
+      setPanel(panel.hidden);
+      return;
+    }
+    if (t.closest('[data-side=senarai]')) {
+      setSenarai(senarai.hidden);
+      return;
+    }
+
+    const jump = t.closest('[data-jump]');
+    if (jump) {
+      const first = slides.findIndex(s => s.sesi === jump.dataset.jump);
+      if (first >= 0) onJump?.(first);
+      open(false);
+      return;
+    }
+    if (t.closest('[data-open-doc]')) {
+      onDokumen?.();
+      open(false);
+      return;
+    }
     if (t.closest('[data-side=all]')) {
       const on = !document.body.classList.contains('more-all');
       document.body.classList.toggle('more-all', on);
@@ -55,11 +156,18 @@ export function initSidebar({ sessions, slides, ui, db, onAll }) {
     }
     const g = t.closest('.grp-h');
     if (g) g.setAttribute('aria-expanded', g.getAttribute('aria-expanded') !== 'true');
-    if (t.closest('.nav-item') && innerWidth < ui.sidebarOpenMinWidth) open(false);
+    if (t.closest('.nav-item')) open(false);
   });
+
   document.addEventListener('keydown', e => {
+    const typing = e.target instanceof Element && e.target.closest('input,textarea,[contenteditable="true"]');
+    if (typing) return;
     if (e.key === 's' || e.key === 'S') open();
-    else if (e.key === 'Escape') open(false);
+    else if (e.key === 'Escape') {
+      if (panel && !panel.hidden) return setPanel(false);
+      if (senarai && !senarai.hidden) return setSenarai(false);
+      open(false);
+    }
   });
 
   return i => {

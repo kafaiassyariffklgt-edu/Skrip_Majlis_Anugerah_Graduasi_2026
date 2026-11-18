@@ -1,40 +1,96 @@
 {
-  "tajuk": "Majlis Khatam Al-Quran Perdana Murid Tahun 6",
-  "peringkat": "Peringkat Negeri Selangor Kali Ke-11 · 2026M / 1448H",
-  "tarikh": "Selasa, 17 November 2026M / 07 Jamadilakhir 1448H",
-  "masa": "2.30 – 4.00 petang (rehat 4.00)",
-  "tempat": "Dewan Sekolah, KAFA Integrasi As-Syariff, Telok Datok, Banting, Kuala Langat",
-  "penganjur": "KAFA Integrasi As-Syariff",
-  "pemantau": "Bahagian Pendidikan Islam, Jabatan Agama Islam Selangor (JAIS)",
-  "sasaran": "176 murid Tahun 1–6 · 22 murid Tahun 6 berkhatam",
-  "pengendali": "Muhammad Aiman bin Mohamad Rafee",
-  "live": {
-    "platform": "Facebook Live",
-    "status": "Akan dijalankan",
-    "pautan": "",
-    "nota": "Pautan siaran langsung diisi dan diuji oleh penyelaras sekurang-kurangnya 30 minit sebelum majlis."
-  },
+  "tajuk": "Majlis Anugerah Kecemerlangan & Graduasi Tahun 2026",
+  "peringkat": "KAFA Integrasi As-Syarif · 2 Disember 2026",
+  "fakta": [
+    ["Tarikh", "2 Disember 2026"],
+    ["Masa", "2.30 petang"],
+    ["Tempat", "Dewan Imtiyaz"],
+    ["Institusi", "KAFA Integrasi As-Syarif"],
+    ["Dirasmikan oleh", "Encik Hilmi Ali bin Daus"],
+    ["Graduan", "22 murid Tahun 6 (11 lelaki, 11 perempuan)"]
+  ],
   "dokumen": [
     {
-      "tajuk": "Dokumentasi ringkas",
+      "tajuk": "Dokumentasi majlis",
       "jenis": "PDF",
-      "saiz": "178 KB",
-      "pautan": "dokumen/Majlis-Khatam-2026-Dokumentasi.pdf"
+      "saiz": "Muat turun",
+      "pautan": "dokumen/Majlis-Anugerah-2026-Dokumentasi.pdf"
     },
     {
-      "tajuk": "Dokumentasi ringkas (boleh sunting)",
+      "tajuk": "Dokumentasi majlis (boleh sunting)",
       "jenis": "DOCX",
-      "saiz": "54 KB",
-      "pautan": "dokumen/Majlis-Khatam-2026-Dokumentasi.docx"
+      "saiz": "Muat turun",
+      "pautan": "dokumen/Majlis-Anugerah-2026-Dokumentasi.docx"
     }
   ],
-  "halaman": "majlis-khatam-2026.html",
-  "slaid": "https://aimanrafee.github.io/Program-Khatam-Quran-KAFA/",
-  "objektif": [
-    "Meraikan 22 murid Tahun 6 yang mengkhatamkan Al-Quran.",
-    "Membimbing murid mentadabbur Az-Zalzalah dan menghayati tanggungjawab selepas khatam.",
-    "Menanam identiti murid soleh Tahun 1–6 dan menegaskan keberkatan hanya daripada Allah.",
-    "Menyediakan bukti pelaksanaan untuk pemantauan Bahagian Pendidikan Islam, JAIS."
-  ],
-  "nota": "Dokumentasi ini untuk rujukan penyelaras dan pemantau. Sahkan butiran rasmi dengan Guru Besar dan pengacara majlis sebelum dilaporkan."
+  "halaman": "majlis-anugerah-2026.html",
+  "checklist": "checklist.html",
+  "nota": "Dokumentasi disusun daripada Rujukan_Majlis_Anugerah_Graduasi_2026.md. Beberapa butiran memerlukan pengesahan penyelaras; lihat nota semakan.",
+  "semakan": [
+    {
+      "slide": "1 & 5",
+      "isu": "Nama perasmi berbeza: Encik Hilmi Ali bin Daus (muka depan) dan Tuan Kamarul Ariffin Abdul Samad (aturcara).",
+      "tindakan": "Sahkan nama perasmi rasmi sebelum majlis."
+    },
+    {
+      "slide": "3",
+      "isu": "Teks ucapan wakil murid menulis tahun 2025; terdapat sisa templat 'WAKIL PELAJAR SK A.ARIFF'.",
+      "tindakan": "Tahun dinormalkan kepada 2026; sisa templat tidak digunakan."
+    },
+    {
+      "slide": "22",
+      "isu": "Tajuk '64 IMTIYAZ' sepatutnya '6 IMTIYAZ'.",
+      "tindakan": "Tidak digunakan; bahagian anugerah menggunakan '6 Imtiyaz'."
+    },
+    {
+      "slide": "24",
+      "isu": "Nama 'Fakhrulraz' terpotong; slide 14 dan 20 menulis 'Fakhrulrazi'.",
+      "tindakan": "Dinormalkan kepada 'Fakhrulrazi'."
+    },
+    {
+      "slide": "Pelbagai",
+      "isu": "Ejaan 'As-Syarif' dan 'As-Syariff' bercampur.",
+      "tindakan": "Metadata menggunakan 'As-Syarif' seperti tajuk sumber; petikan ucapan dikekalkan. Sahkan ejaan rasmi."
+    },
+    {
+      "slide": "17",
+      "isu": "'Muhammmad' (3 M) dan 'NUBLIi' (huruf kecil berlebihan).",
+      "tindakan": "Dinormalkan kepada 'Muhammad' dan 'Nubli'."
+    },
+    {
+      "slide": "5, 18, 40",
+      "isu": "Nama Sharil ditulis tiga cara: Shahril Saparang, Sharil, Sharill.",
+      "tindakan": "Digunakan 'Muhammad Sharill bin Saparang' mengikut senarai graduan."
+    },
+    {
+      "slide": "28, 30, 31",
+      "isu": "Senarai penerima UPKK, Mumtaz PSRA dan Jayyid Jiddan PSRA sama sepenuhnya.",
+      "tindakan": "Dikekalkan seperti sumber; sahkan sama ada salinan atau penerima sebenar."
+    },
+    {
+      "slide": "5",
+      "isu": "Aturcara hanya mempunyai waktu mula 2.30 petang; tiada anggaran masa setiap item.",
+      "tindakan": "Tiada masa rekaan ditambah; slaid hanya memaparkan 2.30 petang."
+    },
+    {
+      "slide": "8–12",
+      "isu": "Tiada senarai pengawas untuk 1 Mumtaz dan 2 Mumtaz.",
+      "tindakan": "Ditanda 'Tiada senarai dalam sumber'; sahkan dengan guru kelas."
+    },
+    {
+      "slide": "4, 7",
+      "isu": "Gelaran 'Us.', 'En.', 'Ustaz' dan 'Ustazah' tidak seragam.",
+      "tindakan": "Gelaran diseragamkan untuk paparan; nama penuh dikekalkan."
+    },
+    {
+      "slide": "5",
+      "isu": "Nama pembaca Al-Quran ditulis 'Adik Shahril Saparang'.",
+      "tindakan": "Dipaparkan sebagai 'Muhammad Sharill bin Saparang' selaras senarai graduan."
+    },
+    {
+      "slide": "2, 3",
+      "isu": "Tajuk majlis dalam ucapan berbeza daripada tajuk rasmi.",
+      "tindakan": "Tajuk rasmi digunakan pada muka depan; teks ucapan dikekalkan."
+    }
+  ]
 }

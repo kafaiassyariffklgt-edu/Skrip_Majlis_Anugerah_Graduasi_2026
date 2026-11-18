@@ -3,20 +3,19 @@ import { initNav } from './nav.js';
 import { initFx } from './fx.js';
 import { initSidebar } from './sidebar.js';
 import { initDokumen } from './dokumen.js';
+import { initTetapan } from './tetapan.js';
+import { initBersih } from './bersih.js';
 
 const load = u => fetch(u).then(r => { if (!r.ok) throw new Error(u + ' (' + r.status + ')'); return r.json(); });
 
 try {
-  const [content, fx] = await Promise.all([load('data/slides.json'), load('data/fx.json')]);
-  const [dalil, jadual, khatam, dokumen] = await Promise.all([
-    load('data/dalil.json').catch(() => ({ dalil: [] })),
-    load('data/jadual.json').catch(() => ({ segmen: [] })),
-    load('data/khatam.json').catch(() => null),
+  const [content, fx, dokumen] = await Promise.all([
+    load('data/slides.json'),
+    load('data/fx.json'),
     load('data/dokumen.json').catch(() => null)
   ]);
-  const db = { dalil, jadual, khatam, dokumen };
   const ui = fx.ui, deck = document.getElementById('deck'), badge = document.getElementById('badge'), clock = document.getElementById('clock');
-  const els = render(content.slides, deck, ui, db);
+  const els = render(content.slides, deck, ui);
 
   const setMore = (sl, on) => {
     sl.classList.toggle('more-open', on);
@@ -24,17 +23,29 @@ try {
     if (b) { b.setAttribute('aria-expanded', on); b.textContent = on ? ui.labels.less : ui.labels.more; }
     sl.querySelector('.more-body')?.setAttribute('aria-hidden', String(!on));
   };
-  const mark = initSidebar({ sessions: content.sessions, slides: content.slides, ui, db, onAll: on => els.forEach(sl => setMore(sl, on)) });
-  initDokumen(dokumen);
+
+  let nav = null;
+  let doc = null;
+  const mark = initSidebar({
+    sessions: content.sessions,
+    slides: content.slides,
+    ui,
+    onAll: on => els.forEach(sl => setMore(sl, on)),
+    onJump: i => nav?.go(i),
+    onDokumen: () => doc?.open()
+  });
+  doc = initDokumen(dokumen);
+  initTetapan();
+  initBersih();
   initFx(fx);
 
   document.addEventListener('click', e => { const b = e.target.closest('[data-more]'); if (b) { const sl = b.closest('.slide'); setMore(sl, !sl.classList.contains('more-open')); } });
 
   let cur = 0;
-  initNav({ slides: els, data: content.slides, cfg: fx.nav || {}, onChange: (i, s) => {
+  nav = initNav({ slides: els, data: content.slides, cfg: fx.nav || {}, onChange: (i, s) => {
     cur = i; mark(i);
     const se = content.sessions.find(x => x.id === s.sesi);
-    badge.textContent = `${se ? se.no + '. ' + se.title : ''} · ${s.masa || '-'} · ${i + 1}/${els.length}`;
+    badge.textContent = `${se ? se.no + '. ' + se.title : ''} · ${s.tag || s.label || ''} · ${i + 1}/${els.length}`;
   }});
   document.addEventListener('keydown', e => { if (e.key === 'm' || e.key === 'M') { const sl = els[cur]; setMore(sl, !sl.classList.contains('more-open')); } });
   if (ui.butiranOpenByDefault) els.forEach(sl => setMore(sl, true));

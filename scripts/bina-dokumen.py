@@ -1,39 +1,259 @@
 # -*- coding: utf-8 -*-
-"""Bina dokumentasi DOCX Majlis Khatam 2026 daripada kandungan rasmi."""
-import os
-from docx import Document
-from docx.shared import Pt, Cm, RGBColor
-from docx.enum.text import WD_ALIGN_PARAGRAPH
-from docx.enum.table import WD_TABLE_ALIGNMENT
-from docx.enum.section import WD_SECTION
-from docx.oxml.ns import qn
-from docx.oxml import OxmlElement
+"""Bina dokumentasi HTML/DOCX/PDF dan checklist HTML daripada data/slides.json.
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(ROOT, 'dokumen', 'Majlis-Khatam-2026-Dokumentasi.docx')
-LOGO = os.path.join(ROOT, 'logo-kafa-128.png')
+Guna:
+    python scripts/bina-dokumen.py
+    python scripts/bina-dokumen.py --no-pdf
+"""
+import json
+import os
+import subprocess
+import sys
+from datetime import date
+from html import escape
+from pathlib import Path
+
+from docx import Document
+from docx.enum.section import WD_SECTION
+from docx.enum.table import WD_TABLE_ALIGNMENT
+from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.oxml import OxmlElement
+from docx.oxml.ns import qn
+from docx.shared import Cm, Pt, RGBColor
+from checklist_bina import build_checklist
+from dokumen_html import build_html
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / 'data'
+OUT_HTML = ROOT / 'majlis-anugerah-2026.html'
+OUT_CHECK = ROOT / 'checklist.html'
+OUT_DOCX = ROOT / 'dokumen' / 'Majlis-Anugerah-2026-Dokumentasi.docx'
+OUT_PDF = ROOT / 'dokumen' / 'Majlis-Anugerah-2026-Dokumentasi.pdf'
+LOGO = ROOT / 'logo-kafai-512.png'
+
+SLIDES_DB = json.loads((DATA / 'slides.json').read_text(encoding='utf-8'))
+DOK = json.loads((DATA / 'dokumen.json').read_text(encoding='utf-8'))
+SLIDES = SLIDES_DB['slides']
+S = {s['id']: s for s in SLIDES}
+SESSIONS = {se['id']: se for se in SLIDES_DB['sessions']}
 
 GREEN = RGBColor(0x0B, 0x6B, 0x45)
-DARK = RGBColor(0x12, 0x23, 0x2B)
+DARK = RGBColor(0x14, 0x24, 0x1D)
 GREY = RGBColor(0x55, 0x67, 0x5D)
-GOLD = RGBColor(0xC9, 0xA2, 0x27)
+GOLD = RGBColor(0xB8, 0x8A, 0x2B)
 
-doc = Document()
-sec = doc.sections[0]
-sec.page_width = Cm(21.0)
-sec.page_height = Cm(29.7)
-sec.top_margin = Cm(1.7)
-sec.bottom_margin = Cm(1.6)
-sec.left_margin = Cm(1.6)
-sec.right_margin = Cm(1.6)
 
-normal = doc.styles['Normal']
-normal.font.name = 'Segoe UI'
-normal.font.size = Pt(10.5)
-normal.font.color.rgb = DARK
-normal.paragraph_format.space_after = Pt(4)
-normal.paragraph_format.line_spacing = 1.3
+def e(value):
+    return escape(str(value), quote=True)
 
+
+def cell_text(value):
+    return '; '.join(str(x) for x in value) if isinstance(value, list) else str(value)
+
+
+def cell_html(value):
+    return '<br>'.join(e(x) for x in value) if isinstance(value, list) else e(value)
+
+
+def paras(slide):
+    out = []
+    for b in slide.get('butiran', []):
+        out.extend(b.get('p', []))
+    return out
+
+
+def table_block(slide, widths=None, first_bold=True):
+    return {
+        'type': 'table',
+        'head': slide.get('head', []),
+        'rows': slide.get('rows', []),
+        'widths': widths,
+        'first_bold': first_bold,
+    }
+
+
+def build_sections():
+    sections = []
+
+    # 1. Maklumat
+    m = S['maklumat']
+    sections.append({
+        'no': '1',
+        'title': 'Maklumat Majlis',
+        'blocks': [{
+            'type': 'table',
+            'head': ['Perkara', 'Maklumat'],
+            'rows': [[x['h'], x['b']] for x in m['items']],
+            'widths': [4.6, 12.4],
+            'first_bold': True,
+        }],
+    })
+
+    # 2. Kata-kata aluan
+    blocks = []
+    for sid in ('ucapan-ketua-guru', 'ucapan-wakil-murid'):
+        s = S[sid]
+        blocks.append({
+            'type': 'quote',
+            'title': s['title'],
+            'paras': paras(s),
+            'speaker': s['speaker'],
+            'role': s['role'],
+        })
+    sections.append({'no': '2', 'title': 'Kata-kata Aluan', 'blocks': blocks})
+
+    # 3. Barisan
+    sections.append({
+        'no': '3',
+        'title': 'Barisan Pentadbir & Guru',
+        'blocks': [table_block(S['barisan'], [5.4, 11.6])],
+    })
+
+    # 4. Aturcara
+    atur = S['aturcara-1']['items'] + S['aturcara-2']['items']
+    sections.append({
+        'no': '4',
+        'title': 'Aturcara Majlis',
+        'blocks': [
+            {'type': 'note', 'text': 'Masa mula: 2.30 petang. Sumber tidak menyatakan anggaran masa bagi setiap item.'},
+            {'type': 'steps', 'items': atur},
+        ],
+    })
+
+    # 5. Jawatankuasa induk
+    sections.append({
+        'no': '5',
+        'title': 'Jawatankuasa Induk',
+        'blocks': [table_block(S['jawatankuasa-induk'], [5.4, 11.6])],
+    })
+
+    # 6. Jawatankuasa pelaksana
+    sections.append({
+        'no': '6',
+        'title': 'Jawatankuasa Pelaksana',
+        'blocks': [table_block(S['jawatankuasa-pelaksana'], [5.4, 11.6])],
+    })
+
+    # 7. Khidmat bakti
+    groups = S['pengawas-3-4']['groups'] + S['pengawas-5-6']['groups']
+    blocks = [
+        {'type': 'note', 'text': 'Sumber tidak menyenaraikan pengawas bagi 1 Mumtaz dan 2 Mumtaz.'},
+        {'type': 'h3', 'text': '7.1 Pengawas'},
+        {'type': 'groups', 'groups': groups},
+        {'type': 'h3', 'text': '7.2 Ketua Kelas & Penolong'},
+        table_block(S['ketua-kelas'], [3.0, 7.4, 6.6]),
+        {'type': 'h3', 'text': '7.3 Ketua Kebersihan & Penolong'},
+        table_block(S['ketua-kebersihan'], [3.0, 7.4, 6.6]),
+    ]
+    sections.append({'no': '7', 'title': 'Anugerah Khidmat Bakti Kepimpinan', 'blocks': blocks})
+
+    # 8. Akademik
+    blocks = [
+        {'type': 'h3', 'text': '8.1 Cemerlang 1–3 Mumtaz'},
+        table_block(S['akademik-1-3'], [2.6, 5.0, 5.0, 5.0]),
+        {'type': 'h3', 'text': '8.2 Cemerlang 4–6 Imtiyaz'},
+        table_block(S['akademik-4-6'], [2.6, 5.0, 5.0, 5.0]),
+    ]
+    sections.append({'no': '8', 'title': 'Anugerah Cemerlang Inspirasi Akademik', 'blocks': blocks})
+
+    # 9. Kehadiran
+    sections.append({
+        'no': '9',
+        'title': 'Anugerah Dedikasi Kehadiran Terbaik',
+        'blocks': [table_block(S['kehadiran'], [4.2, 12.8])],
+    })
+
+    # 10. PBD
+    sections.append({
+        'no': '10',
+        'title': 'Anugerah Cemerlang Inspirasi PBD Terbaik',
+        'blocks': [table_block(S['pbd'], [4.2, 12.8])],
+    })
+
+    # 11. UPKK
+    sections.append({
+        'no': '11',
+        'title': 'Anugerah Cemerlang UPKK 2025',
+        'blocks': [table_block(S['upkk'], [3.0, 14.0])],
+    })
+
+    # 12. PSRA
+    sections.append({
+        'no': '12',
+        'title': 'Anugerah Cemerlang PSRA 2026',
+        'blocks': [
+            {'type': 'h3', 'text': '12.1 Mumtaz PSRA'},
+            {'type': 'groups', 'groups': [S['psra']['groups'][0]]},
+            {'type': 'h3', 'text': '12.2 Jayyid Jiddan PSRA'},
+            {'type': 'groups', 'groups': [S['psra']['groups'][1]]},
+            {'type': 'note', 'text': 'Senarai Mumtaz dan Jayyid Jiddan adalah sama dalam sumber; perlu pengesahan.'},
+        ],
+    })
+
+    # 13. Kokurikulum
+    sections.append({
+        'no': '13',
+        'title': 'Bintang Kokurikulum 2026',
+        'blocks': [table_block(S['kokurikulum'], [7.4, 7.4, 3.0])],
+    })
+
+    # 14. Tokoh
+    sections.append({
+        'no': '14',
+        'title': 'Anugerah Khas Tokoh',
+        'blocks': [table_block(S['tokoh-penerima'], [4.0, 7.6, 6.2])],
+    })
+
+    # 15. Graduan
+    blocks = [
+        {'type': 'note', 'text': 'Jumlah: 22 murid (11 lelaki, 11 perempuan).'},
+        {'type': 'h3', 'text': '15.1 Murid Lelaki'},
+        {'type': 'list', 'items': S['graduan-lelaki']['items'], 'numbered': True},
+        {'type': 'h3', 'text': '15.2 Murid Perempuan'},
+        {'type': 'list', 'items': S['graduan-perempuan']['items'], 'numbered': True},
+    ]
+    sections.append({'no': '15', 'title': 'Graduan Tahun 6', 'blocks': blocks})
+
+    # 16. Penutup
+    sections.append({
+        'no': '16',
+        'title': 'Penutup',
+        'blocks': [{
+            'type': 'quote',
+            'title': S['penutup']['title'],
+            'paras': [S['penutup']['text'], S['penutup']['sub']],
+            'speaker': '',
+            'role': '',
+        }],
+    })
+
+    # 17. Semakan
+    semakan = DOK.get('semakan', [])
+    rows = [[str(i + 1), x['slide'], x['isu'], x['tindakan']] for i, x in enumerate(semakan)]
+    sections.append({
+        'no': '17',
+        'title': 'Perkara Tak Konsisten & Normalisasi',
+        'blocks': [
+            {'type': 'note', 'text': 'Senarai ini dikekalkan untuk semakan penyelaras. Tiada data rekaan ditambah.'},
+            {'type': 'table', 'head': ['Bil.', 'Slide', 'Isu', 'Tindakan'], 'rows': rows, 'widths': [1.2, 2.2, 8.0, 6.4], 'first_bold': False},
+        ],
+    })
+
+    # 18. Sumber
+    sections.append({
+        'no': '18',
+        'title': 'Sumber & Versi',
+        'blocks': [
+            {'type': 'p', 'text': 'Sumber kandungan: Rujukan_Majlis_Anugerah_Graduasi_2026.md (42 slide sumber).'},
+            {'type': 'p', 'text': 'Data slaid: data/slides.json. Halaman ini, DOCX dan PDF dijana daripada data yang sama.'},
+            {'type': 'note', 'text': f'Dokumen dijana pada {date.today().strftime("%d %B %Y")} · Versi 1.0.'},
+        ],
+    })
+
+    return sections
+
+
+# ---------- DOCX ----------
 
 def shade(cell, hexcolor):
     tcPr = cell._tc.get_or_add_tcPr()
@@ -44,9 +264,22 @@ def shade(cell, hexcolor):
     tcPr.append(shd)
 
 
-def p(text='', bold=False, size=10.5, color=None, italic=False, align=None, space_after=4):
+def cant_split(row):
+    trPr = row._tr.get_or_add_trPr()
+    el = OxmlElement('w:cantSplit')
+    trPr.append(el)
+
+
+def repeat_header(row):
+    trPr = row._tr.get_or_add_trPr()
+    el = OxmlElement('w:tblHeader')
+    el.set(qn('w:val'), 'true')
+    trPr.append(el)
+
+
+def p(text='', bold=False, italic=False, size=10.5, color=None, align=None, space_after=4):
     par = doc.add_paragraph()
-    run = par.add_run(text)
+    run = par.add_run(str(text))
     run.bold = bold
     run.italic = italic
     run.font.size = Pt(size)
@@ -62,9 +295,10 @@ def h1(text):
     par = doc.add_paragraph()
     par.paragraph_format.space_before = Pt(12)
     par.paragraph_format.space_after = Pt(5)
+    par.paragraph_format.keep_with_next = True
     run = par.add_run(text)
     run.bold = True
-    run.font.size = Pt(12)
+    run.font.size = Pt(12.5)
     run.font.color.rgb = GREEN
     pPr = par._p.get_or_add_pPr()
     pbdr = OxmlElement('w:pBdr')
@@ -82,6 +316,7 @@ def h2(text):
     par = doc.add_paragraph()
     par.paragraph_format.space_before = Pt(8)
     par.paragraph_format.space_after = Pt(3)
+    par.paragraph_format.keep_with_next = True
     run = par.add_run(text)
     run.bold = True
     run.font.size = Pt(10.5)
@@ -89,242 +324,266 @@ def h2(text):
     return par
 
 
-def bullet(text, check=False):
-    par = doc.add_paragraph(style='List Bullet' if not check else None)
-    if check:
-        par.paragraph_format.left_indent = Cm(0.8)
-        par.paragraph_format.first_line_indent = Cm(-0.45)
-        par.add_run('☐  ')
-    par.add_run(text)
-    par.paragraph_format.space_after = Pt(2)
+def note(text):
+    par = doc.add_paragraph()
+    par.paragraph_format.space_before = Pt(2)
+    par.paragraph_format.space_after = Pt(6)
+    par.paragraph_format.left_indent = Cm(0.25)
+    run = par.add_run(text)
+    run.font.size = Pt(9)
+    run.font.color.rgb = GREY
+    pPr = par._p.get_or_add_pPr()
+    pbdr = OxmlElement('w:pBdr')
+    left = OxmlElement('w:left')
+    left.set(qn('w:val'), 'single')
+    left.set(qn('w:sz'), '18')
+    left.set(qn('w:space'), '6')
+    left.set(qn('w:color'), '0B6B45')
+    pbdr.append(left)
+    pPr.append(pbdr)
     return par
 
 
-def table(rows, widths=None, header=False):
-    t = doc.add_table(rows=0, cols=len(rows[0]))
+def add_table(block):
+    head = block.get('head') or []
+    rows = block.get('rows') or []
+    ncols = len(head) if head else (len(rows[0]) if rows else 1)
+    t = doc.add_table(rows=0, cols=ncols)
     t.style = 'Table Grid'
     t.alignment = WD_TABLE_ALIGNMENT.CENTER
-    for r_i, row in enumerate(rows):
-        cells = t.add_row().cells
-        for c_i, val in enumerate(row):
-            cells[c_i].text = ''
-            par = cells[c_i].paragraphs[0]
+
+    if head:
+        row = t.add_row()
+        for i, val in enumerate(head):
+            cell = row.cells[i]
+            cell.text = ''
+            par = cell.paragraphs[0]
             par.paragraph_format.space_after = Pt(2)
             run = par.add_run(str(val))
-            run.font.size = Pt(9.5)
-            if header and r_i == 0:
-                run.bold = True
-                run.font.color.rgb = GREEN
-                shade(cells[c_i], 'EAF3EE')
-            elif c_i == 0 and not header:
-                run.bold = True
-                shade(cells[c_i], 'F6FAF7')
-            if widths:
-                cells[c_i].width = Cm(widths[c_i])
+            run.bold = True
+            run.font.size = Pt(9)
+            run.font.color.rgb = GREEN
+            shade(cell, 'E7F0E9')
+        repeat_header(row)
+        cant_split(row)
+
+    for r in rows:
+        row = t.add_row()
+        for i, val in enumerate(r):
+            cell = row.cells[i]
+            cell.text = ''
+            vals = val if isinstance(val, list) else [val]
+            for j, v in enumerate(vals):
+                par = cell.paragraphs[0] if j == 0 else cell.add_paragraph()
+                par.paragraph_format.space_after = Pt(1)
+                run = par.add_run(str(v))
+                run.font.size = Pt(9)
+                if i == 0 and block.get('first_bold', True):
+                    run.bold = True
+                    run.font.color.rgb = GREEN
+                    shade(cell, 'F5F9F5')
+        cant_split(row)
+
+    widths = block.get('widths')
+    if widths:
+        for row in t.rows:
+            for i, w in enumerate(widths):
+                if i < len(row.cells):
+                    row.cells[i].width = Cm(w)
     doc.add_paragraph().paragraph_format.space_after = Pt(2)
     return t
 
 
-def arabic(text):
+def doc_quote(b):
+    if b.get('title'):
+        h2(b['title'])
+    for x in b.get('paras', []):
+        par = doc.add_paragraph()
+        par.paragraph_format.left_indent = Cm(0.45)
+        par.paragraph_format.space_after = Pt(4)
+        run = par.add_run(x)
+        run.font.size = Pt(10)
+        run.font.color.rgb = DARK
+        pPr = par._p.get_or_add_pPr()
+        pbdr = OxmlElement('w:pBdr')
+        left = OxmlElement('w:left')
+        left.set(qn('w:val'), 'single')
+        left.set(qn('w:sz'), '24')
+        left.set(qn('w:space'), '8')
+        left.set(qn('w:color'), 'C9A227')
+        pbdr.append(left)
+        pPr.append(pbdr)
+    if b.get('speaker'):
+        p(f'{b["speaker"]} — {b.get("role", "")}', bold=True, size=9, color=GREEN, space_after=8)
+
+
+def docx_block(b):
+    t = b['type']
+    if t == 'p':
+        p(b['text'])
+    elif t == 'note':
+        note(b['text'])
+    elif t == 'h3':
+        h2(b['text'])
+    elif t == 'table':
+        add_table(b)
+    elif t == 'groups':
+        for g in b['groups']:
+            h2(g['h'])
+            if g.get('sub'):
+                p(g['sub'], italic=True, size=8.5, color=GREY, space_after=2)
+            for x in g.get('items', []):
+                par = doc.add_paragraph(style='List Bullet')
+                par.paragraph_format.space_after = Pt(1)
+                par.add_run(x).font.size = Pt(9)
+            doc.add_paragraph().paragraph_format.space_after = Pt(2)
+    elif t == 'steps':
+        for x in b['items']:
+            par = doc.add_paragraph()
+            par.paragraph_format.space_after = Pt(2)
+            r1 = par.add_run(f'{x["no"]}. ')
+            r1.bold = True
+            r1.font.size = Pt(9.5)
+            r1.font.color.rgb = GREEN
+            r2 = par.add_run(x['text'])
+            r2.font.size = Pt(9.5)
+            if x.get('who'):
+                r3 = par.add_run(f' — {x["who"]}')
+                r3.font.size = Pt(8.5)
+                r3.font.color.rgb = GREY
+    elif t == 'list':
+        for i, x in enumerate(b['items'], 1):
+            par = doc.add_paragraph()
+            par.paragraph_format.space_after = Pt(1)
+            par.paragraph_format.left_indent = Cm(0.6)
+            par.paragraph_format.first_line_indent = Cm(-0.45)
+            r1 = par.add_run(f'{i:02d}. ' if b.get('numbered', True) else '• ')
+            r1.bold = True
+            r1.font.size = Pt(9)
+            r1.font.color.rgb = GREEN
+            par.add_run(x).font.size = Pt(9.5)
+    elif t == 'quote':
+        doc_quote(b)
+
+
+def build_docx(sections):
+    global doc
+    doc = Document()
+    sec = doc.sections[0]
+    sec.page_width = Cm(21.0)
+    sec.page_height = Cm(29.7)
+    sec.top_margin = Cm(1.7)
+    sec.bottom_margin = Cm(1.6)
+    sec.left_margin = Cm(1.6)
+    sec.right_margin = Cm(1.6)
+
+    normal = doc.styles['Normal']
+    normal.font.name = 'Segoe UI'
+    normal.font.size = Pt(10.5)
+    normal.font.color.rgb = DARK
+    normal.paragraph_format.space_after = Pt(4)
+    normal.paragraph_format.line_spacing = 1.3
+
+    head = doc.add_table(rows=1, cols=2)
+    head.autofit = False
+    head.columns[0].width = Cm(2.6)
+    head.columns[1].width = Cm(15.2)
+    cell_logo, cell_text = head.rows[0].cells
+    cell_logo.paragraphs[0].add_run().add_picture(str(LOGO), width=Cm(2.0))
+    cell_text.text = ''
+    org = cell_text.paragraphs[0].add_run('KAFA INTEGRASI AS-SYARIF · DEWAN IMTIYAZ')
+    org.bold = True
+    org.font.size = Pt(8)
+    org.font.color.rgb = GREEN
+    t1 = cell_text.add_paragraph().add_run('Dokumentasi Majlis\nMajlis Anugerah Kecemerlangan & Graduasi Tahun 2026')
+    t1.bold = True
+    t1.font.size = Pt(16)
+    t1.font.color.rgb = DARK
+    t2 = cell_text.add_paragraph().add_run('2 Disember 2026 · 2.30 petang · Dewan Imtiyaz')
+    t2.font.size = Pt(9.5)
+    t2.font.color.rgb = GREY
+
     par = doc.add_paragraph()
-    par.alignment = WD_ALIGN_PARAGRAPH.RIGHT
     pPr = par._p.get_or_add_pPr()
-    bidi = OxmlElement('w:bidi')
-    pPr.append(bidi)
-    run = par.add_run(text)
-    run.font.size = Pt(16)
-    run.font.name = 'Traditional Arabic'
-    rPr = run._element.get_or_add_rPr()
-    rtl = OxmlElement('w:rtl')
-    rPr.append(rtl)
-    par.paragraph_format.space_after = Pt(8)
-    return par
+    pbdr = OxmlElement('w:pBdr')
+    bottom = OxmlElement('w:bottom')
+    bottom.set(qn('w:val'), 'single')
+    bottom.set(qn('w:sz'), '18')
+    bottom.set(qn('w:space'), '4')
+    bottom.set(qn('w:color'), '0B6B45')
+    pbdr.append(bottom)
+    pPr.append(pbdr)
+    par.paragraph_format.space_after = Pt(6)
+
+    for section in sections:
+        if section['no'] in ('7', '15', '17'):
+            doc.add_page_break()
+        h1(f'{section["no"]}. {section["title"]}')
+        for b in section['blocks']:
+            docx_block(b)
+
+    footer = sec.footer.paragraphs[0]
+    footer.text = 'Dokumentasi Majlis Anugerah Kecemerlangan & Graduasi Tahun 2026 · KAFA Integrasi As-Syarif'
+    footer.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    for run in footer.runs:
+        run.font.size = Pt(8)
+        run.font.color.rgb = GREY
+
+    doc.save(str(OUT_DOCX))
+    print('OK', OUT_DOCX)
 
 
-# ---------- Kepala dokumen ----------
-head = doc.add_table(rows=1, cols=2)
-head.autofit = False
-head.columns[0].width = Cm(2.6)
-head.columns[1].width = Cm(15.2)
-cell_logo, cell_text = head.rows[0].cells
-cell_logo.paragraphs[0].add_run().add_picture(LOGO, width=Cm(2.1))
-cell_text.text = ''
-org = cell_text.paragraphs[0].add_run('KAFA INTEGRASI AS-SYARIFF · TELOK DATOK · BANTING · KUALA LANGAT')
-org.bold = True
-org.font.size = Pt(8)
-org.font.color.rgb = GREEN
-t1 = cell_text.add_paragraph().add_run('Dokumentasi Ringkas\nMajlis Khatam Al-Quran Perdana Murid Tahun 6')
-t1.bold = True
-t1.font.size = Pt(16)
-t1.font.color.rgb = DARK
-t2 = cell_text.add_paragraph().add_run('Peringkat Negeri Selangor Kali Ke-11 · 2026M / 1448H')
-t2.font.size = Pt(9.5)
-t2.font.color.rgb = GREY
+# ---------- CHECKLIST ----------
 
-# garis bawah
-par = doc.add_paragraph()
-pPr = par._p.get_or_add_pPr()
-pbdr = OxmlElement('w:pBdr')
-bottom = OxmlElement('w:bottom')
-bottom.set(qn('w:val'), 'single')
-bottom.set(qn('w:sz'), '18')
-bottom.set(qn('w:space'), '4')
-bottom.set(qn('w:color'), '0B6B45')
-pbdr.append(bottom)
-pPr.append(pbdr)
-par.paragraph_format.space_after = Pt(6)
+# Halaman check-list dibina oleh scripts/checklist_bina.py.
 
-# ---------- 1 ----------
-h1('1. Maklumat Program')
-table([
-    ['Nama program', 'Majlis Khatam Al-Quran Perdana Murid Tahun 6, Peringkat Negeri Selangor Kali Ke-11 (2026M / 1448H)'],
-    ['Tarikh', 'Selasa, 17 November 2026M / 07 Jamadilakhir 1448H'],
-    ['Masa', '2.30 – 4.00 petang (rehat pada 4.00 petang)'],
-    ['Tempat', 'Dewan Sekolah, KAFA Integrasi As-Syariff, Telok Datok, Banting, Kuala Langat, Selangor'],
-    ['Penganjur', 'KAFA Integrasi As-Syariff'],
-    ['Pemantau', 'Bahagian Pendidikan Islam, Jabatan Agama Islam Selangor (JAIS)'],
-    ['Sasaran', '176 murid Tahun 1 hingga 6; 22 murid Tahun 6 ialah murid yang berkhatam'],
-    ['Pengendali slot', 'Muhammad Aiman bin Mohamad Rafee'],
-    ['Guru Besar', 'Ustazah Mufidah binti Masroni'],
-    ['Siaran langsung', 'Facebook Live (pautan diisi oleh penyelaras program)'],
-    ['Laman slaid', 'https://aimanrafee.github.io/Program-Khatam-Quran-KAFA/'],
-], widths=[4.3, 13.5])
 
-# ---------- 2 ----------
-h1('2. Latar Belakang')
-p('Majlis Khatam Al-Quran Perdana ini diadakan untuk meraikan murid Tahun 6 yang telah menamatkan bacaan Al-Quran 30 juzuk. Ia juga menjadi ruang untuk mengingatkan seluruh murid Tahun 1 hingga 6 bahawa khatam bukan penamat, tetapi permulaan kepada amalan membaca, memahami dan menghidupkan Al-Quran dalam kehidupan harian.')
-p('Majlis ini dilaksanakan sebagai program peringkat negeri dan dipantau oleh Bahagian Pendidikan Islam, Jabatan Agama Islam Selangor. Siaran langsung di Facebook dijalankan bagi membolehkan pemantauan, dokumentasi dan bukti pelaksanaan program direkodkan secara telus.')
+# ---------- PDF ----------
 
-# ---------- 3 ----------
-h1('3. Objektif')
-for i, x in enumerate([
-    'Meraikan 22 murid Tahun 6 yang telah mengkhatamkan bacaan Al-Quran.',
-    'Membimbing murid mentadabbur Surah Az-Zalzalah dan memahami tanggungjawab selepas khatam.',
-    'Menanam identiti murid soleh dalam kalangan murid Tahun 1 hingga 6 sebagai khalifah dan hamba Allah yang bertanggungjawab, berdisiplin, berakhlak, amanah, jujur dan bijaksana.',
-    'Menegaskan bahawa tidak ada keberkatan dan kejayaan dunia serta akhirat melainkan daripada Allah SWT.',
-    'Menyediakan dokumentasi dan bukti pelaksanaan yang kemas untuk pemantauan Bahagian Pendidikan Islam, JAIS.',
-], 1):
-    par = doc.add_paragraph(style='List Number')
-    par.add_run(x)
-    par.paragraph_format.space_after = Pt(2)
+def find_browser():
+    candidates = [
+        r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe',
+        r'C:\Program Files\Microsoft\Edge\Application\msedge.exe',
+        r'C:\Program Files\Google\Chrome\Application\chrome.exe',
+        r'C:\Program Files (x86)\Google\Chrome\Application\chrome.exe',
+    ]
+    for c in candidates:
+        if os.path.exists(c):
+            return c
+    return None
 
-# ---------- 4 ----------
-h1('4. Aturcara')
-table([
-    ['Masa', 'Tempoh', 'Acara', 'Pemilik'],
-    ['2.30 – 2.40', '10 minit', 'Pembukaan: salam, mukadimah, doa pembuka dan Al-Fatihah', 'Pengendali'],
-    ['2.40 – 3.00', '20 minit', 'Tadabbur Surah Az-Zalzalah (bacaan, makna, penghayatan, soal jawab)', 'Pengendali'],
-    ['3.00 – 3.20', '20 minit', 'Tazkirah, identiti murid soleh, keberkatan daripada Allah, ikrar dan doa penutup', 'Pengendali'],
-    ['3.20 – 3.50', '30 minit', 'Majlis Khatam: Ad-Dhuha hingga An-Nas, Al-Fatihah, Al-Baqarah 1–5 dan doa khatam', 'Pengacara majlis'],
-    ['3.50 – 4.00', '10 minit', 'Ucapan guru', 'Guru Besar'],
-    ['4.00', '—', 'Rehat', '—'],
-], widths=[2.5, 2.0, 10.0, 3.3], header=True)
 
-# ---------- 5 ----------
-h1('5. Urutan Bacaan Khatam')
-for x in [
-    'Bacaan dimulakan dengan Surah Ad-Dhuha (93) dan diteruskan mengikut urutan hingga Surah An-Nas (114).',
-    'Selepas Surah An-Nas, kembali membaca Surah Al-Fatihah.',
-    'Kemudian membaca Surah Al-Baqarah ayat 1 hingga 5.',
-    'Diakhiri dengan doa khatam, selawat, doa untuk ibu bapa dan guru, serta Al-Fatihah.',
-]:
-    bullet(x)
-p('Surah 93–114: Ad-Dhuha, Asy-Syarh, At-Tin, Al-\'Alaq, Al-Qadr, Al-Bayyinah, Az-Zalzalah, Al-\'Adiyat, Al-Qari\'ah, At-Takathir, Al-\'Asr, Al-Humazah, Al-Fil, Quraisy, Al-Ma\'un, Al-Kausar, Al-Kafirun, An-Nasr, Al-Masad, Al-Ikhlas, Al-Falaq, An-Nas.', size=8.5, color=GREY)
-p('Nota: Urutan ini ialah amalan majlis khatam yang biasa di Malaysia. Ia bukan ibadah wajib dan bukan syarat sah khatam. Yang dituntut ialah membaca dengan betul, memahami makna dan berdoa dengan ikhlas kepada Allah.', size=9, color=GREY)
+def build_pdf():
+    browser = find_browser()
+    if not browser:
+        print('PDF: pelayar Edge/Chrome tidak dijumpai; DOCX dan HTML tetap dijana.')
+        return
+    try:
+        subprocess.run([
+            browser,
+            '--headless',
+            '--disable-gpu',
+            '--no-pdf-header-footer',
+            '--virtual-time-budget=3000',
+            f'--print-to-pdf={OUT_PDF}',
+            OUT_HTML.as_uri(),
+        ], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        print('OK', OUT_PDF)
+    except Exception as exc:
+        print(f'PDF: gagal dijana ({exc}); DOCX dan HTML tetap tersedia.')
 
-# ---------- 6 ----------
-h1('6. Doa Khatam dan Makna')
-arabic('اللَّهُمَّ ارْحَمْنِي بِالْقُرْآنِ، وَاجْعَلْهُ لِي إِمَامًا وَنُورًا وَهُدًى وَرَحْمَةً. اللَّهُمَّ ذَكِّرْنِي مِنْهُ مَا نَسِيتُ، وَعَلِّمْنِي مِنْهُ مَا جَهِلْتُ، وَارْزُقْنِي تِلَاوَتَهُ آنَاءَ اللَّيْلِ وَأَطْرَافَ النَّهَارِ، وَاجْعَلْهُ لِي حُجَّةً يَا رَبَّ الْعَالَمِينَ.')
-p('Makna: Ya Allah, rahmatilah aku dengan Al-Quran. Jadikanlah ia bagiku imam, cahaya, petunjuk dan rahmat. Ya Allah, ingatkanlah aku apa yang aku lupa daripadanya, ajarkanlah aku apa yang aku tidak tahu, kurniakanlah aku membaca dan melafazkannya sepanjang malam dan hujung siang, dan jadikanlah ia hujah bagiku, wahai Tuhan sekalian alam.')
-p('Doa ini masyhur dibaca selepas khatam. Ia dibaca sebagai doa, bukan sebagai hadis marfu\' yang sabit daripada Nabi ﷺ. Lafaz hendaklah disahkan dengan guru atau ustaz sebelum majlis.', size=9, color=GREY)
 
-doc.add_page_break()
+def main():
+    OUT_DOCX.parent.mkdir(parents=True, exist_ok=True)
+    sections = build_sections()
+    OUT_HTML.write_text(build_html(sections, S, DOK), encoding='utf-8')
+    print('OK', OUT_HTML)
+    OUT_CHECK.write_text(build_checklist(SLIDES_DB, DOK), encoding='utf-8')
+    print('OK', OUT_CHECK)
+    build_docx(sections)
+    if '--no-pdf' not in sys.argv:
+        build_pdf()
 
-# ---------- 7 ----------
-h1('7. Ringkasan Slot Tadabbur dan Tazkirah')
-h2('7.1 Tadabbur Surah Az-Zalzalah (2.40 – 3.00)')
-for x in [
-    'Surah Az-Zalzalah: surah ke-99, 8 ayat, Juzuk 30.',
-    'Bacaan ayat 1–8, makna dan penghayatan: bumi bergoncang, bumi menjadi saksi, manusia keluar berpuak-puak, dan amalan seberat zarah tetap dilihat.',
-    'Tiga pengajaran: dunia sementara; setiap amalan dicatat dan diperlihatkan; yang kecil pun dikira.',
-]:
-    bullet(x)
-h2('7.2 Identiti Murid Soleh (3.00 – 3.20)')
-for x in [
-    'Khalifah, hamba Allah, bertanggungjawab, berdisiplin, berakhlak dan beradab, amanah, jujur, bijaksana.',
-    'Tahun 1–2: adab asas, kenal Allah, hormat ibu bapa dan guru.',
-    'Tahun 3–4: solat, tugasan, amanah dan jujur.',
-    'Tahun 5–6: kepimpinan, contoh kepada adik-adik, memahami makna dan mengamalkan Al-Quran.',
-]:
-    bullet(x)
-h2('7.3 Keberkatan Hanya daripada Allah')
-p('Tidak ada keberkatan, taufik, pertolongan atau kejayaan dunia dan akhirat melainkan daripada Allah SWT. Usaha manusia hanyalah sebab; hasil dan keberkatannya milik Allah. Pegangan ini menolak kepercayaan kepada tangkal, azimat, bomoh dan kuasa ghaib selain Allah.')
-p('Dalil utama: Al-Quran 7:96 (keberkatan kerana iman dan takwa), 11:88 (taufik hanya dengan Allah), 3:160 (pertolongan Allah), 1:5 (ibadah dan permohonan hanya kepada Allah), 2:201 (kebaikan dunia dan akhirat).', size=9, color=GREY)
 
-# ---------- 8 ----------
-h1('8. Siaran Langsung dan Pemantauan')
-table([
-    ['Platform', 'Facebook Live'],
-    ['Tujuan', 'Pemantauan, dokumentasi dan bukti pelaksanaan program peringkat negeri'],
-    ['Pemantau', 'Bahagian Pendidikan Islam, Jabatan Agama Islam Selangor'],
-    ['Pautan siaran', '______________________________________________ (diisi oleh penyelaras)'],
-    ['Simpanan rakaman', 'Rakaman disimpan sebagai bukti pelaksanaan dan dilampirkan dalam laporan program'],
-], widths=[4.3, 13.5])
-p('Pautan Facebook Live hendaklah diuji sekurang-kurangnya 30 minit sebelum majlis. Pastikan audio dewan jelas, kamera menghala ke pentas dan skrin slaid, serta rakaman tidak terputus.', size=9, color=GREY)
-
-# ---------- 9 ----------
-h1('9. Bukti Pelaksanaan')
-for x in [
-    'Senarai hadir murid, guru dan tetamu.',
-    'Surat jemputan dan surat kebenaran program.',
-    'Aturcara rasmi majlis.',
-    'Slaid tadabbur dan tazkirah (laman web).',
-    'Rakaman Facebook Live dan tangkapan skrin siaran.',
-    'Gambar rasmi program.',
-    'Laporan ringkas selepas program.',
-    'Dokumentasi ini dalam format PDF dan Word.',
-]:
-    bullet(x, check=True)
-
-# ---------- 10 ----------
-h1('10. Pautan Rujukan')
-table([
-    ['Laman slaid', 'https://aimanrafee.github.io/Program-Khatam-Quran-KAFA/'],
-    ['Halaman dokumentasi', 'majlis-khatam-2026.html'],
-    ['Pangkalan dalil', 'data/dalil.json (ayat, hadis, tafsir dan nota manhaj)'],
-    ['Jadual program', 'data/jadual.json'],
-    ['Urutan dan doa khatam', 'data/khatam.json'],
-], widths=[4.3, 13.5])
-
-# ---------- 11 ----------
-h1('11. Nota Manhaj dan Penutup')
-p('Kandungan majlis ini berpandukan Al-Quran, Sunnah yang sabit dan kefahaman para ulama Ahlus Sunnah wal Jamaah. Tujuan penyampaian ialah mengajak murid mengagungkan kalam Allah, mentaati Rasulullah ﷺ dan beramal soleh ikhlas kerana Allah, bukan untuk mencari pujian manusia. Segala keberkatan dan kejayaan dunia serta akhirat hanya daripada Allah SWT.')
-p('Dokumentasi ini disediakan sebagai rujukan penyelaras, pengendali slot dan pihak pemantau. Sebarang pembetulan maklumat hendaklah disahkan oleh Guru Besar dan penyelaras program sebelum dilaporkan.')
-
-# ---------- Tandatangan ----------
-t = doc.add_table(rows=1, cols=2)
-t.autofit = False
-t.columns[0].width = Cm(8.7)
-t.columns[1].width = Cm(8.7)
-for i, (name, role) in enumerate([
-    ('Muhammad Aiman bin Mohamad Rafee', 'Pengendali Slot Tadabbur dan Tazkirah'),
-    ('Ustazah Mufidah binti Masroni', 'Guru Besar, KAFA Integrasi As-Syariff'),
-]):
-    cell = t.rows[0].cells[i]
-    cell.text = ''
-    par = cell.paragraphs[0]
-    par.paragraph_format.space_before = Pt(34)
-    run = par.add_run('_____________________________')
-    par2 = cell.add_paragraph()
-    r1 = par2.add_run(name)
-    r1.bold = True
-    r1.font.size = Pt(9.5)
-    par3 = cell.add_paragraph()
-    r2 = par3.add_run(role)
-    r2.font.size = Pt(8.5)
-    r2.font.color.rgb = GREY
-
-p('Dokumen dijana pada 17 November 2026 · Versi 1.0 · Untuk pemantauan Bahagian Pendidikan Islam, JAIS.', size=8.5, color=GREY)
-
-doc.save(OUT)
-print('OK', OUT)
+if __name__ == '__main__':
+    main()

@@ -49,13 +49,13 @@ export function initNav({ slides, data, cfg, onChange }) {
     addEventListener('pointerdown', e => {
       if (e.pointerType === 'mouse') return;
       if (!e.target.closest('button,.side,.more-body')) x0 = e.clientX;
-    });
-    addEventListener('pointercancel', () => { x0 = null; });
+    }, { passive: true });
+    addEventListener('pointercancel', () => { x0 = null; }, { passive: true });
     addEventListener('pointerup', e => {
       if (x0 == null || e.pointerType === 'mouse') return;
       const d = e.clientX - x0; x0 = null;
       if (Math.abs(d) > 50) d < 0 ? next() : prev();
-    });
+    }, { passive: true });
   }
   const start = cfg.hash ? (parseInt(location.hash.slice(1), 10) || 1) - 1 : 0;
   go(start, true);

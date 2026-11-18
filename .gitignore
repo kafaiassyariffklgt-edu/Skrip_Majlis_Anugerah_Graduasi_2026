@@ -1,7 +1,10 @@
 .env
 node_modules/
 *.zip
+*.pptx
 .DS_Store
+__pycache__/
+*.pyc
 
 # Fail sementara Word
 ~$*

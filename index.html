@@ -3,26 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="Slaid tadabbur Surah Az-Zalzalah dan tazkirah untuk Majlis Khatam Al-Quran Perdana Murid Tahun 6, KAFA Integrasi As-Syariff, Telok Datok.">
-<meta name="theme-color" content="#06241d">
-<meta name="color-scheme" content="dark">
+<meta name="description" content="Slaid Majlis Anugerah Kecemerlangan & Graduasi Tahun 2026, KAFA Integrasi As-Syarif, Dewan Imtiyaz, 2 Disember 2026.">
+<meta name="theme-color" content="#061a14">
+<meta name="color-scheme" content="dark light">
+<script src="js/tema.js"></script>
 <meta property="og:type" content="website">
-<meta property="og:title" content="Tadabbur Az-Zalzalah · Majlis Khatam 2026">
-<meta property="og:description" content="Slaid tadabbur, tazkirah dan dokumentasi Majlis Khatam Al-Quran Perdana Murid Tahun 6, Peringkat Negeri Selangor Kali Ke-11.">
-<meta property="og:image" content="logo-kafa-512.png">
+<meta property="og:title" content="Majlis Anugerah Kecemerlangan & Graduasi 2026">
+<meta property="og:description" content="Slaid majlis, aturcara, anugerah dan senarai graduan Tahun 6, KAFA Integrasi As-Syarif.">
+<meta property="og:image" content="logo-kafai-512.png">
 <meta name="twitter:card" content="summary">
-<link rel="icon" type="image/png" href="favicon-kafa.png">
-<link rel="apple-touch-icon" href="logo-kafa-180.png">
-<title>Tadabbur Az-Zalzalah · Majlis Khatam</title>
+<link rel="icon" type="image/png" href="favicon-kafai.png">
+<link rel="apple-touch-icon" href="logo-kafai-180.png">
+<title>Majlis Anugerah Kecemerlangan & Graduasi 2026</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<a class="skip" href="#deck">Langkau ke slaid</a>
 <div class="bg" aria-hidden="true"></div>
 <div class="progress" aria-hidden="true"><i></i></div>
-<header class="hud"><div class="hud-l"><button id="menu" class="btn" aria-label="Buka menu sesi" aria-controls="side" aria-expanded="false">☰</button><span id="badge" class="chip"></span></div><div class="hud-r"><span id="clock" class="chip"></span><button id="info" class="btn" aria-label="Dokumentasi dan muat turun" aria-haspopup="dialog" aria-controls="dokumen">ⓘ</button></div></header>
+<header class="hud"><div class="hud-l"><button id="menu" class="btn" aria-label="Buka menu sesi" aria-controls="side" aria-expanded="false">☰</button><span id="badge" class="chip"></span></div><div class="hud-r"><span id="clock" class="chip"></span><button id="tetapan" class="btn" aria-label="Menu tetapan dan tema" aria-controls="side" aria-expanded="false">⚙</button><button id="info" class="btn" aria-label="Dokumentasi dan muat turun" aria-haspopup="dialog" aria-controls="dokumen">ⓘ</button><button id="bersih" class="btn" aria-label="Paparan bersih" aria-pressed="false" title="Paparan bersih (C)">⛶</button></div></header>
 <aside id="side" class="side" aria-label="Senarai sesi"></aside>
 <div class="scrim"></div>
 <main id="deck" aria-live="polite"><p class="boot">Memuatkan slaid…</p><noscript><p class="boot">Laman ini memerlukan JavaScript. Sila hidupkan JavaScript atau gunakan pelayar moden.</p></noscript></main>
@@ -32,14 +34,50 @@
   <button class="btn" data-act="next" aria-label="Slaid seterusnya">›</button>
 </nav>
 <dialog id="dokumen" class="doc-dialog" aria-labelledby="doc-tajuk">
-  <div class="doc-dialog-h"><span class="doc-kicker">Dokumentasi program</span><button class="btn-sm" data-doc="close" aria-label="Tutup dokumentasi">×</button></div>
-  <h2 id="doc-tajuk">Dokumentasi</h2>
-  <p id="doc-sub" class="sub"></p>
-  <dl id="doc-fakta" class="doc-fakta"></dl>
-  <div id="doc-objektif" class="doc-objektif"></div>
-  <div id="doc-actions" class="doc-actions"></div>
-  <p id="doc-nota" class="doc-nota"></p>
-  <a class="doc-page" id="doc-page" href="majlis-khatam-2026.html">Buka halaman dokumentasi penuh →</a>
+  <div class="doc-sheet">
+    <div class="doc-top">
+      <img class="doc-logo" src="logo-kafai-as-syariff.svg" alt="Lencana KAFAI As-Syariff">
+      <div class="doc-top-t">
+        <span class="doc-kicker">Dokumentasi · 06</span>
+        <small>KAFA Integrasi As-Syarif</small>
+      </div>
+      <button class="btn-sm" data-doc="close" aria-label="Tutup dokumentasi">×</button>
+    </div>
+
+    <div class="doc-main">
+      <section class="doc-hero">
+        <p class="doc-kicker">Majlis Anugerah Kecemerlangan &amp; Graduasi 2026</p>
+        <h2 id="doc-tajuk">Dokumentasi</h2>
+        <p id="doc-sub" class="doc-sub"></p>
+        <dl id="doc-fakta" class="doc-fakta"></dl>
+        <p id="doc-nota" class="doc-nota"></p>
+      </section>
+
+      <section class="doc-sec">
+        <div class="doc-sec-h">
+          <span class="doc-secno">!</span>
+          <h3>Nota semakan</h3>
+          <span class="doc-count" id="doc-semakan-count"></span>
+        </div>
+        <div id="doc-objektif" class="doc-objektif"></div>
+      </section>
+    </div>
+
+    <footer class="doc-dock">
+      <div class="doc-dock-head">
+        <div>
+          <p class="doc-kicker">Aksi halaman</p>
+          <h3>Buka halaman penuh atau muat turun.</h3>
+        </div>
+        <a class="doc-page" id="doc-page" href="majlis-anugerah-2026.html">Buka halaman dokumentasi ↗</a>
+      </div>
+      <div class="doc-dl">
+        <span class="doc-dl-label">Muat turun</span>
+        <div id="doc-actions" class="doc-actions"></div>
+      </div>
+      <p class="doc-foot">Dijana daripada <b>data/slides.json</b> · Sumber: <b>Rujukan_Majlis_Anugerah_Graduasi_2026.md</b></p>
+    </footer>
+  </div>
 </dialog>
 <script type="module" src="js/main.js"></script>
 </body>
