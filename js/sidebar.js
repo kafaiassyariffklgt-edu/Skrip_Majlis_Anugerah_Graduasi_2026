@@ -1,6 +1,6 @@
 import { esc } from './render.js';
 
-/* Menu sisi: menu bernombor 01–07, panel tetapan buka/tutup, carian dan senarai slaid. */
+/* Menu sisi: menu bernombor 01–07, panel tetapan, carian slaid dan skrip pengacara. */
 export function initSidebar({ sessions, slides, ui, onAll, onJump, onDokumen }) {
   const side = document.getElementById('side'), menuBtn = document.getElementById('menu'), L = ui.labels;
   const cari = s => [s.label, s.title, s.subtitle, s.text, s.tag, s.nota, JSON.stringify(s.butiran || ''), JSON.stringify(s.groups || ''), JSON.stringify(s.items || ''), JSON.stringify(s.rows || '')]
@@ -55,6 +55,21 @@ export function initSidebar({ sessions, slides, ui, onAll, onJump, onDokumen }) 
       ${semua}
       <p class="side-empty" hidden>Tiada slaid sepadan.</p>
     </div>
+  </div>
+  <div class="side-tools">
+    <button class="side-toggle" type="button" data-side="skrip" aria-expanded="false" aria-controls="semua-skrip">
+      <span><b>Skrip pengacara majlis</b><small>5 fail · run of show, kad cue & semakan</small></span><span class="chev-bulat" aria-hidden="true"><svg viewBox="0 0 10 10"><path d="M5 7.4 1 3.1h8z"/></svg></span>
+    </button>
+    <div id="semua-skrip" class="side-semua side-skrip" hidden>
+      <a class="menu-item" href="pengacara.html"><span class="no">↗</span><span class="menu-txt"><b>Buka Teks Pengacara</b><small>Halaman bacaan penuh · 5 fail</small></span></a>
+      <a class="menu-item" href="pengacara.html#jadual-run-of-show"><span class="no">A</span><span class="menu-txt"><b>Semakan lengkap perjalanan</b><small>Jadual run of show · 19 segmen</small></span></a>
+      <a class="menu-item" href="pengacara.html#fail-1"><span class="no">1</span><span class="menu-txt"><b>Fail 1/5</b><small>Pra-majlis & Item 1–12</small></span></a>
+      <a class="menu-item" href="pengacara.html#fail-2"><span class="no">2</span><span class="menu-txt"><b>Fail 2/5</b><small>Item 13 · Anugerah Khidmat Bakti</small></span></a>
+      <a class="menu-item" href="pengacara.html#fail-3"><span class="no">3</span><span class="menu-txt"><b>Fail 3/5</b><small>Item 14 · Anugerah Inspirasi</small></span></a>
+      <a class="menu-item" href="pengacara.html#fail-4"><span class="no">4</span><span class="menu-txt"><b>Fail 4/5</b><small>Item 15–18 · Persembahan hingga Penutup</small></span></a>
+      <a class="menu-item" href="pengacara.html#fail-5"><span class="no">5</span><span class="menu-txt"><b>Fail 5/5</b><small>Kad cue, kontingensi, semakan & nota data</small></span></a>
+      <a class="menu-item" href="pengacara.html#semakan-teknikal"><span class="no">✓</span><span class="menu-txt"><b>Senarai semak E1 & F3</b><small>67 semakan teknikal + 16 nota data</small></span></a>
+    </div>
   </div>`;
 
   const panel = document.getElementById('panel-tetapan');
@@ -63,6 +78,8 @@ export function initSidebar({ sessions, slides, ui, onAll, onJump, onDokumen }) 
   const menuNav = document.getElementById('menu-majlis');
   const senaraiBtn = side.querySelector('[data-side="senarai"]');
   const senarai = document.getElementById('semua-slaid');
+  const skripBtn = side.querySelector('[data-side="skrip"]');
+  const skripPanel = document.getElementById('semua-skrip');
   const allBtn = side.querySelector('[data-side=all]');
   const items = [...side.querySelectorAll('.nav-item')];
   const search = side.querySelector('[data-side=search]');
@@ -81,6 +98,12 @@ export function initSidebar({ sessions, slides, ui, onAll, onJump, onDokumen }) 
     senaraiBtn.setAttribute('aria-expanded', String(on));
   };
 
+  const setSkrip = on => {
+    if (!skripPanel || !skripBtn) return;
+    skripPanel.hidden = !on;
+    skripBtn.setAttribute('aria-expanded', String(on));
+  };
+
   const setMenu = on => {
     if (!menuNav || !menuToggle) return;
     menuNav.hidden = !on;
@@ -94,7 +117,7 @@ export function initSidebar({ sessions, slides, ui, onAll, onJump, onDokumen }) 
     side.setAttribute('aria-hidden', String(!next));
     menuBtn?.setAttribute('aria-expanded', String(next));
     document.getElementById('tetapan')?.setAttribute('aria-expanded', String(next));
-    if (!next) { setPanel(false, false); setSenarai(false); }
+    if (!next) { setPanel(false, false); setSenarai(false); setSkrip(false); }
   };
 
   open(innerWidth >= ui.sidebarOpenMinWidth);
@@ -133,6 +156,10 @@ export function initSidebar({ sessions, slides, ui, onAll, onJump, onDokumen }) 
       setSenarai(senarai.hidden);
       return;
     }
+    if (t.closest('[data-side=skrip]')) {
+      setSkrip(skripPanel.hidden);
+      return;
+    }
 
     const jump = t.closest('[data-jump]');
     if (jump) {
@@ -166,6 +193,7 @@ export function initSidebar({ sessions, slides, ui, onAll, onJump, onDokumen }) 
     else if (e.key === 'Escape') {
       if (panel && !panel.hidden) return setPanel(false);
       if (senarai && !senarai.hidden) return setSenarai(false);
+      if (skripPanel && !skripPanel.hidden) return setSkrip(false);
       open(false);
     }
   });

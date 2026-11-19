@@ -14,7 +14,8 @@ Sumber kandungan tunggal: `Rujukan_Majlis_Anugerah_Graduasi_2026.md`. Semua teks
 
 | Fail | Fungsi |
 |---|---|
-| `index.html` | Pentas slaid, HUD, menu 01–07, panel tema dan dialog dokumentasi. |
+| `index.html` | Pentas slaid, HUD, menu 01–07, panel skrip pengacara, panel tema dan dialog dokumentasi. |
+| `pengacara.html` | Teks Pengacara / Run of Show — hero gaya slaid, lima fail skrip sebagai kad, kad cue, kontingensi, senarai semak dan nota data. |
 | `checklist.html` | Check-list penuh bergaya slaid (162 item semakan). |
 | `majlis-anugerah-2026.html` | Dokumentasi penuh bergaya slaid (71 item boleh tanda). |
 | `dokumen/Majlis-Anugerah-2026-Dokumentasi.pdf` | Versi PDF sedia cetak (A4). |
@@ -22,19 +23,27 @@ Sumber kandungan tunggal: `Rujukan_Majlis_Anugerah_Graduasi_2026.md`. Semua teks
 
 ## Menu dan tema
 
-Menu sisi mempunyai tepat tujuh pilihan:
+Menu sisi mempunyai tiga bahagian boleh buka/tutup:
 
-1. `01 Pembukaan`
-2. `02 Aturcara`
-3. `03 Anugerah`
-4. `04 Graduasi & Penutup`
-5. `05 Check-list penuh`
-6. `06 Dokumentasi`
-7. `07 Tetapan`
+1. **Menu majlis** — tujuh pilihan: `01 Pembukaan`, `02 Aturcara`, `03 Anugerah`, `04 Graduasi & Penutup`, `05 Check-list penuh`, `06 Dokumentasi`, `07 Tetapan`.
+2. **Semua slaid** — carian dan senarai semua slaid mengikut sesi.
+3. **Skrip pengacara majlis** — pautan ke halaman `pengacara.html`, kelima-lima fail skrip, jadual run of show dan senarai semak E1/F3. Ini halaman bacaan berasingan, bukan slaid baharu.
 
-“Menu majlis” dan “Semua slaid” bermula dalam keadaan tertutup. Klik salah satu untuk membuka. Panel tema dibuka melalui `07 Tetapan` atau butang gear. Tema terbina ialah **Zamrud** (lalai), **Nilam**, **Delima**, **Gading**, **Sutera**, **Kabut**, **Lupin**, **Zaitun** dan **Mutiara** — sembilan tema, termasuk lima tema cerah yang tenang dan minimalis.
+“Menu majlis”, “Semua slaid” dan “Skrip pengacara majlis” bermula dalam keadaan tertutup. Klik salah satu untuk membuka. Panel tema dibuka melalui `07 Tetapan` atau butang gear. Tema terbina ialah **Zamrud** (lalai), **Nilam**, **Delima**, **Gading**, **Sutera**, **Kabut**, **Lupin**, **Zaitun** dan **Mutiara** — sembilan tema, termasuk lima tema cerah yang tenang dan minimalis.
 
 Pilihan tema dikongsi oleh slaid, dokumentasi dan check-list melalui kunci `localStorage` yang sama: `majlis-theme`. Anda juga boleh menambah **tema adat** tanpa had: tema ke-10, ke-11, ke-12 dan seterusnya. Buka `07 Tetapan` (atau butang “＋ Tema baharu” di dokumentasi/check-list), masukkan nama serta tiga warna (latar, panel, aksen), kemudian tekan **Tambah & guna**. Tema adat disimpan dalam kunci `majlis-tema-adat` pada pelayar ini dan boleh dibuang dengan butang × pada kad tema.
+
+## Teks Pengacara
+
+`pengacara.html` memaparkan kelima-lima fail skrip secara berasingan sebagai tab **Fail 1–5**, dengan hero dan kad bahagian yang sama bahasa visualnya dengan halaman dokumentasi serta check-list. Lima ciri bacaan podium:
+
+- **Fokus `Semua | MC1 | MC2`** — blok pengacara lain dimalapkan atau dilipat sebagai satu baris ringkas.
+- **`Malap | Lipat`** — gaya untuk blok tak terlibat; peralihan dan isyarat serahan kekal penuh.
+- **`Clear Mode`** — memulihkan semua kandungan tanpa menukar zum, tanda semak atau kedudukan tatal.
+- **Zum `− % + Reset`** — pendaraban ×1.1 / ÷1.1, tanpa had atas buatan, kekal selepas muat semula.
+- **Senarai semak E1 (67 item) dan F3 (16 item)** — kemajuan, simpanan setempat dan set semula dengan pengesahan.
+
+Teks daripada lima fail `.md` tidak diubah. Jalankan `python scripts/bina-pengacara.py` selepas mengemas kini mana-mana fail skrip untuk menjana semula `data/pengacara.json`; parser akan gagal jika kiraan integriti berubah.
 
 ## Kawalan slaid
 
@@ -64,10 +73,15 @@ Suntingan ini **tidak** mengubah `data/slides.json` atau `data/dokumen.json`. Gu
 - `data/slides.json` — semua kandungan slaid dan data majlis.
 - `data/dokumen.json` — metadata dokumentasi, pautan muat turun dan 13 nota semakan.
 - `data/fx.json` — tetapan gerakan, navigasi dan UI (ripple, tilt, sidebar, label).
+- `data/pengacara.json` — hasil parse lima fail skrip pengacara; dibaca oleh `pengacara.html`.
+- `Skrip-Pengacara-Majlis-1.md` … `-5.md` — sumber kanonik teks pengacara (draf asas yang boleh dikemas kini dari semasa ke semasa).
 - `js/render.js` — pendaftar jenis slaid.
 - `js/tema.js` — enjin tema kongsi: 9 tema terbina, tema adat tanpa had, pemasangan awal sebelum CSS.
 - `js/main.js` — memuatkan data dan menyambungkan nav, sidebar, tetapan, paparan bersih dan dialog dokumentasi.
-- `js/sidebar.js` — menu 01–07, carian dan senarai semua slaid.
+- `js/sidebar.js` — menu 01–07, carian slaid dan panel skrip pengacara.
+- `js/pengacara.js` — enjin halaman Teks Pengacara: tab fail, lompat segmen, fokus MC1/MC2, Malap/Lipat, Clear Mode, zum tanpa had dan senarai semak.
+- `css/pengacara.css` — rupa podium untuk halaman Teks Pengacara, termasuk cetakan.
+- `scripts/bina-pengacara.py` — parser lima fail skrip menjadi `data/pengacara.json` dengan semakan SHA-256 dan kiraan integriti.
 - `js/dokumen.js` — dialog dokumentasi dan muat turun.
 - `js/bersih.js` — mod paparan bersih.
 - `js/tetapan.js` — pemasangan pemilih tema pada panel slaid.
