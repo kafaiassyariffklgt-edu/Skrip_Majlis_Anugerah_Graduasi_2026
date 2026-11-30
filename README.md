@@ -15,7 +15,8 @@ Sumber kandungan tunggal: `Rujukan_Majlis_Anugerah_Graduasi_2026.md`. Semua teks
 | Fail | Fungsi |
 |---|---|
 | `index.html` | Pentas slaid, HUD, menu 01–07, panel skrip pengacara, panel tema dan dialog dokumentasi. |
-| `pengacara.html` | Teks Pengacara / Run of Show — hero gaya slaid, lima fail skrip sebagai kad, kad cue, kontingensi, senarai semak dan nota data. |
+| `pengacara.html` | Teks Pengacara / Run of Show - hero gaya slaid, lima fail skrip sebagai kad, kad cue, kontingensi, senarai semak dan nota data. |
+| `tanya.html` | Tanya Majlis - chat data setempat, audit deterministik, jejak alat, petikan sumber dan isu terbuka. Memerlukan `serve.py`. |
 | `checklist.html` | Check-list penuh bergaya slaid (162 item semakan). |
 | `majlis-anugerah-2026.html` | Dokumentasi penuh bergaya slaid (71 item boleh tanda). |
 | `dokumen/Majlis-Anugerah-2026-Dokumentasi.pdf` | Versi PDF sedia cetak (A4). |
@@ -71,13 +72,16 @@ Suntingan ini **tidak** mengubah `data/slides.json` atau `data/dokumen.json`. Gu
 ## Struktur projek
 
 - `data/slides.json` — semua kandungan slaid dan data majlis.
-- `data/dokumen.json` — metadata dokumentasi, pautan muat turun dan 13 nota semakan.
+- `data/dokumen.json` - metadata dokumentasi, pautan muat turun dan 6 nota semakan terbuka.
 - `data/fx.json` — tetapan gerakan, navigasi dan UI (ripple, tilt, sidebar, label).
 - `data/pengacara.json` — hasil parse lima fail skrip pengacara; dibaca oleh `pengacara.html`.
 - `Skrip-Pengacara-Majlis-1.md` … `-5.md` — sumber kanonik teks pengacara (draf asas yang boleh dikemas kini dari semasa ke semasa).
 - `js/render.js` — pendaftar jenis slaid.
 - `js/tema.js` — enjin tema kongsi: 9 tema terbina, tema adat tanpa had, pemasangan awal sebelum CSS.
 - `js/main.js` — memuatkan data dan menyambungkan nav, sidebar, tetapan, paparan bersih dan dialog dokumentasi.
+- `serve.py` — pelayan setempat 127.0.0.1 untuk Tanya Majlis: API status, chat, audit, semakan, data dan `npm run semak`.
+- `tanya.html`, `css/tanya.css`, `js/tanya.js` — chat data, jejak alat, petikan sumber dan rail audit deterministik.
+- `start.bat` — pembuka Tanya Majlis untuk Windows.
 - `js/sidebar.js` — menu 01–07, carian slaid dan panel skrip pengacara.
 - `js/pengacara.js` — enjin halaman Teks Pengacara: tab fail, lompat segmen, fokus MC1/MC2, Malap/Lipat, Clear Mode, zum tanpa had dan senarai semak.
 - `css/pengacara.css` — rupa podium untuk halaman Teks Pengacara, termasuk cetakan.
@@ -120,15 +124,39 @@ npm run semak      # semak struktur dan kandungan data
 npm run rehearsal  # lembaran cue untuk latihan
 ```
 
+## Tanya Majlis (chat data setempat)
+
+`tanya.html` ialah pembantu data untuk bertanya tentang fakta majlis, aturcara, skrip pengacara, penerima anugerah dan isu yang belum selesai. Ia membaca data sebenar melalui alat baca sahaja dan memaparkan jejak alat, sumber serta audit deterministik di panel sebelah. Tiada data diubah.
+
+Halaman ini memerlukan `serve.py`. `npm run serve` hanya menghidang fail statik; API chat dan audit tidak akan berfungsi melalui pelayan itu.
+
+```bash
+python serve.py
+# atau
+npm run tanya
+```
+
+Di Windows, `start.bat` boleh digunakan. Pelayan hanya mendengar pada `127.0.0.1:4174` dan membuka `tanya.html` secara automatik.
+
+- **Kunci API kekal di pelayan.** `.env` tidak dihantar ke pelayar dan tidak di-commit.
+- **Tanpa kunci API**, chat memaparkan status "Kunci API belum diisi"; audit data dan `npm run semak` tetap berfungsi.
+- **Konfigurasi AI** dalam `.env`: `AI_PROVIDER=nvidia`, `NVIDIA_API_KEY`, `NVIDIA_BASE_URL` dan `NVIDIA_MODEL`. Alternatif `deepseek`, `openrouter` atau `custom` (termasuk Ollama setempat) ada dalam `.env.example`.
+- **API**: `/api/status`, `/api/chat`, `/api/audit`, `/api/semakan`, `/api/data`, `/api/semak`.
+- **GitHub Pages**: halaman statik kekal berfungsi, tetapi `tanya.html` memerlukan backend setempat sehingga API dihoskan secara berasingan.
+
+Uji pada `http://localhost:4174/tanya.html`.
+
 ## Jalankan setempat
 
 ```bash
-npm run serve
+npm run serve      # laman statik sahaja
+# atau
+python serve.py    # Tanya Majlis + API data
 # atau
 python -m http.server 4173
 ```
 
-Buka `http://localhost:4173` (jangan buka `index.html` terus kerana `fetch` JSON memerlukan pelayan).
+Buka `http://localhost:4173` untuk laman statik, atau `http://localhost:4174/tanya.html` untuk Tanya Majlis (jangan buka `index.html` terus kerana `fetch` JSON memerlukan pelayan).
 
 ## Push ke GitHub
 

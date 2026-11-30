@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "serve": "npx serve .",
+    "tanya": "python serve.py",
     "push": "node push.js",
     "semak:data": "node scripts/semak-data.mjs",
     "semak": "node scripts/semak-data.mjs",

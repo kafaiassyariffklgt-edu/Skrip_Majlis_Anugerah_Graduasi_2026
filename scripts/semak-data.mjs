@@ -158,7 +158,7 @@ for (const m of masa) if (m !== '2.30 petang') warn(`Masa \`${m}\`: sumber hanya
 /* ---- Dokumen ---- */
 if (!(dokumen.fakta || []).length) err('dokumen.json: `fakta` kosong.');
 if (!(dokumen.semakan || []).length) err('dokumen.json: `semakan` kosong.');
-else if (dokumen.semakan.length < 10) warn(`dokumen.json: ${dokumen.semakan.length} nota semakan; jangkaan sekurang-kurangnya 10.`);
+else if (dokumen.semakan.length < 4) warn(`dokumen.json: ${dokumen.semakan.length} nota semakan; jangkaan sekurang-kurangnya 4 nota terbuka.`);
 (dokumen.semakan || []).forEach((x, i) => {
   if (!x.slide || !x.isu || !x.tindakan) err(`Semakan ${i + 1}: slide/isu/tindakan tidak lengkap.`);
 });

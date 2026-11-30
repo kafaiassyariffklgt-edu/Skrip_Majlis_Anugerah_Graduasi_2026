@@ -29,68 +29,33 @@
   "semakan": [
     {
       "slide": "1 & 5",
-      "isu": "Nama perasmi berbeza: Encik Hilmi Ali bin Daus (muka depan) dan Tuan Kamarul Ariffin Abdul Samad (aturcara).",
-      "tindakan": "Sahkan nama perasmi rasmi sebelum majlis."
-    },
-    {
-      "slide": "3",
-      "isu": "Teks ucapan wakil murid menulis tahun 2025; terdapat sisa templat 'WAKIL PELAJAR SK A.ARIFF'.",
-      "tindakan": "Tahun dinormalkan kepada 2026; sisa templat tidak digunakan."
-    },
-    {
-      "slide": "22",
-      "isu": "Tajuk '64 IMTIYAZ' sepatutnya '6 IMTIYAZ'.",
-      "tindakan": "Tidak digunakan; bahagian anugerah menggunakan '6 Imtiyaz'."
-    },
-    {
-      "slide": "24",
-      "isu": "Nama 'Fakhrulraz' terpotong; slide 14 dan 20 menulis 'Fakhrulrazi'.",
-      "tindakan": "Dinormalkan kepada 'Fakhrulrazi'."
+      "isu": "Nama perasmi berbeza: muka depan 'Encik Hilmi Ali bin Daus'; aturcara Item 11 'Tuan Kamarul Ariffin Abdul Samad'.",
+      "tindakan": "Sahkan nama perasmi rasmi sebelum majlis; selaraskan muka depan, aturcara dan skrip."
     },
     {
       "slide": "Pelbagai",
-      "isu": "Ejaan 'As-Syarif' dan 'As-Syariff' bercampur.",
-      "tindakan": "Metadata menggunakan 'As-Syarif' seperti tajuk sumber; petikan ucapan dikekalkan. Sahkan ejaan rasmi."
-    },
-    {
-      "slide": "17",
-      "isu": "'Muhammmad' (3 M) dan 'NUBLIi' (huruf kecil berlebihan).",
-      "tindakan": "Dinormalkan kepada 'Muhammad' dan 'Nubli'."
-    },
-    {
-      "slide": "5, 18, 40",
-      "isu": "Nama Sharil ditulis tiga cara: Shahril Saparang, Sharil, Sharill.",
-      "tindakan": "Digunakan 'Muhammad Sharill bin Saparang' mengikut senarai graduan."
+      "isu": "Teks paparan menggunakan 'As-Syarif', tetapi fail logo dan teks alt menggunakan 'As-Syariff'.",
+      "tindakan": "Sahkan ejaan rasmi; selaraskan teks, logo dan nama fail."
     },
     {
       "slide": "28, 30, 31",
-      "isu": "Senarai penerima UPKK, Mumtaz PSRA dan Jayyid Jiddan PSRA sama sepenuhnya.",
-      "tindakan": "Dikekalkan seperti sumber; sahkan sama ada salinan atau penerima sebenar."
+      "isu": "Senarai penerima UPKK, Mumtaz PSRA dan Jayyid Jiddan PSRA sama sepenuhnya (4 nama, gred 9A/8A/7A).",
+      "tindakan": "Sahkan sama ada senarai Jayyid Jiddan sepatutnya berbeza; jangan gabungkan atau reka nama."
     },
     {
       "slide": "5",
-      "isu": "Aturcara hanya mempunyai waktu mula 2.30 petang; tiada anggaran masa setiap item.",
-      "tindakan": "Tiada masa rekaan ditambah; slaid hanya memaparkan 2.30 petang."
+      "isu": "Aturcara rasmi hanya menyatakan waktu mula 2.30 petang; tiada anggaran masa setiap item, manakala skrip pengacara menggunakan masa cadangan.",
+      "tindakan": "Kekalkan aturcara tanpa masa rekaan; masa cadangan dalam skrip pengacara perlu disahkan penyelaras."
     },
     {
       "slide": "8–12",
-      "isu": "Tiada senarai pengawas untuk 1 Mumtaz dan 2 Mumtaz.",
+      "isu": "Tiada senarai pengawas untuk 1 Mumtaz dan 2 Mumtaz dalam sumber.",
       "tindakan": "Ditanda 'Tiada senarai dalam sumber'; sahkan dengan guru kelas."
     },
     {
-      "slide": "4, 7",
-      "isu": "Gelaran 'Us.', 'En.', 'Ustaz' dan 'Ustazah' tidak seragam.",
-      "tindakan": "Gelaran diseragamkan untuk paparan; nama penuh dikekalkan."
-    },
-    {
-      "slide": "5",
-      "isu": "Nama pembaca Al-Quran ditulis 'Adik Shahril Saparang'.",
-      "tindakan": "Dipaparkan sebagai 'Muhammad Sharill bin Saparang' selaras senarai graduan."
-    },
-    {
       "slide": "2, 3",
-      "isu": "Tajuk majlis dalam ucapan berbeza daripada tajuk rasmi.",
-      "tindakan": "Tajuk rasmi digunakan pada muka depan; teks ucapan dikekalkan."
+      "isu": "Tajuk majlis dalam petikan ucapan Ketua Guru dan wakil murid berbeza daripada tajuk rasmi.",
+      "tindakan": "Tajuk rasmi digunakan pada muka depan; petikan ucapan dikekalkan seperti sumber. Sahkan jika perlu diseragamkan."
     }
   ]
 }

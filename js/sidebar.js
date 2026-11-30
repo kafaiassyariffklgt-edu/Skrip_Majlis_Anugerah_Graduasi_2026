@@ -33,6 +33,7 @@ export function initSidebar({ sessions, slides, ui, onAll, onJump, onDokumen }) 
     ${menu}
     <a class="menu-item" href="checklist.html"><span class="no">05</span><span class="menu-txt"><b>Check-list penuh</b><small>Senarai semak persiapan & majlis</small></span></a>
     <button class="menu-item" type="button" data-open-doc aria-haspopup="dialog"><span class="no">06</span><span class="menu-txt"><b>Dokumentasi</b><small>PDF, Word & halaman penuh</small></span></button>
+    <a class="menu-item" href="tanya.html"><span class="no">AI</span><span class="menu-txt"><b>Tanya Majlis</b><small>Chat data, audit & isu terbuka</small></span></a>
     <button class="menu-item menu-set" type="button" data-settings aria-expanded="false" aria-controls="panel-tetapan">
       <span class="no">07</span><span class="menu-txt"><b>Tetapan</b><small>Tema paparan</small></span><span class="chev" aria-hidden="true">⌄</span>
     </button>

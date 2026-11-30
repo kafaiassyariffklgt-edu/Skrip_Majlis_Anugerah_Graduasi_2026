@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ms" data-theme="zamrud">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Tanya Majlis — pembantu data setempat untuk menyemak fakta, aturcara, skrip pengacara dan isu terbuka Majlis Anugerah Kecemerlangan & Graduasi 2026.">
+<meta name="theme-color" content="#061a14">
+<meta name="color-scheme" content="dark light">
+<script src="js/tema.js"></script>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tanya Majlis · Data &amp; Audit 2026">
+<meta property="og:description" content="Chat dengan data majlis sebenar. Setiap jawapan menunjukkan alat, sumber dan isu yang belum selesai.">
+<meta property="og:image" content="logo-kafai-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/png" href="favicon-kafai.png">
+<link rel="apple-touch-icon" href="logo-kafai-180.png">
+<title>Tanya Majlis · Data &amp; Audit 2026</title>
+<link rel="stylesheet" href="css/tanya.css">
+</head>
+<body>
+<a class="tm-skip" href="#tm-chat">Langkau ke perbualan</a>
+
+<header class="tm-top">
+  <a class="tm-brand" href="index.html" aria-label="Kembali ke slaid majlis">
+    <img src="logo-kafai-as-syariff.svg" alt="Lencana KAFAI As-Syariff">
+    <span class="tm-brand-txt">
+      <b>KAFA Integrasi As-Syarif</b>
+      <small>09 · Tanya Majlis · Data &amp; Audit · 2 Disember 2026</small>
+    </span>
+  </a>
+  <nav class="tm-topnav" aria-label="Navigasi halaman">
+    <a href="index.html">← Slaid</a>
+    <a href="pengacara.html">Pengacara</a>
+    <a href="checklist.html">Check-list</a>
+    <a href="majlis-anugerah-2026.html">Dokumentasi</a>
+  </nav>
+</header>
+
+<main class="tm-shell">
+  <section class="tm-hero" aria-labelledby="tm-title">
+    <div class="tm-hero-main">
+      <p class="tm-kicker">Tanya Majlis · 09</p>
+      <h1 id="tm-title">Tanya <em>data</em> majlis.<br>Bukan teka.</h1>
+      <p class="tm-lead">Pembantu setempat yang membaca <code>data/slides.json</code>, <code>data/pengacara.json</code>, <code>data/dokumen.json</code> dan fail skrip asal. Setiap jawapan memaparkan alat yang dijalankan, sumber yang dibaca dan isu yang belum selesai.</p>
+      <div class="tm-statusrow" aria-label="Status sistem">
+        <button type="button" class="tm-pill tm-pill-status is-loading" id="tm-ai-status" aria-live="polite">
+          <span class="tm-dot" aria-hidden="true"></span>
+          <span id="tm-ai-label">Menyemak AI…</span>
+        </button>
+        <span class="tm-pill" id="tm-data-pill">Data: menyemak…</span>
+        <span class="tm-pill" id="tm-audit-pill">Audit: menyemak…</span>
+      </div>
+      <p class="tm-status-note" id="tm-ai-detail">Klik status AI untuk menguji sambungan.</p>
+    </div>
+    <aside class="tm-hero-note" aria-label="Peraturan jawapan">
+      <p class="tm-hero-note-kicker">Peraturan ketat</p>
+      <ul>
+        <li><b>Tiada rekaan.</b> Nama, masa dan penyampai mesti datang daripada alat data.</li>
+        <li><b>Percanggahan dikekalkan.</b> Dua nilai berbeza ditunjuk bersama, bukan dipilih secara senyap.</li>
+        <li><b>Masa skrip = cadangan.</b> Hanya waktu mula 2.30 petang adalah rasmi.</li>
+        <li><b>Baca sahaja.</b> Halaman ini tidak mengubah data atau fail sumber.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <div class="tm-grid">
+    <section class="tm-chat" id="tm-chat" aria-labelledby="tm-chat-title">
+      <div class="tm-chat-head">
+        <div>
+          <h2 id="tm-chat-title">Perbualan</h2>
+          <p id="tm-chat-sub">Mod Tanya Data · jawapan mesti berasaskan alat</p>
+        </div>
+        <button type="button" class="tm-btn tm-btn-ghost" id="tm-reset" title="Kosongkan perbualan">Perbualan baharu</button>
+      </div>
+
+      <div class="tm-modes" role="group" aria-label="Mod soalan">
+        <button type="button" class="tm-mode" data-mode="tanya" aria-pressed="true">Tanya data</button>
+        <button type="button" class="tm-mode" data-mode="audit" aria-pressed="false">Audit</button>
+        <button type="button" class="tm-mode" data-mode="pengacara" aria-pressed="false">Pengacara</button>
+        <button type="button" class="tm-mode" data-mode="penerima" aria-pressed="false">Penerima</button>
+      </div>
+
+      <div id="tm-log" class="tm-log" role="log" aria-live="polite" aria-relevant="additions text">
+        <div class="tm-empty" id="tm-empty">
+          <p class="tm-empty-kicker">Mulakan dengan data</p>
+          <h3>Apakah yang ingin disemak?</h3>
+          <p>Tanya tentang fakta majlis, aturcara, skrip pengacara, penerima anugerah atau isu yang masih terbuka. Jawapan akan memetik sumber dan menunjukkan alat yang digunakan.</p>
+        </div>
+      </div>
+
+      <div class="tm-quick" id="tm-quick" aria-label="Soalan pantas"></div>
+
+      <form class="tm-form" id="tm-form">
+        <label class="sr-only" for="tm-input">Soalan anda</label>
+        <textarea id="tm-input" rows="2" maxlength="8000" placeholder="Contoh: Siapa perasmi rasmi dan adakah data bercanggah?" autocomplete="off"></textarea>
+        <div class="tm-form-foot">
+          <span class="tm-hint" id="tm-hint">Enter untuk hantar · Shift+Enter baris baharu</span>
+          <div class="tm-form-btns">
+            <button type="button" class="tm-btn tm-btn-ghost" id="tm-stop" hidden>Henti</button>
+            <button type="submit" class="tm-btn tm-btn-gold" id="tm-send">Hantar</button>
+          </div>
+        </div>
+      </form>
+      <p class="tm-footnote">Jawapan AI boleh tersilap. Audit deterministik dan sumber penuh dipaparkan di panel sebelah; sahkan perkara kritikal dengan penyelaras. Tiada data diubah oleh halaman ini.</p>
+    </section>
+
+    <aside class="tm-rail" aria-label="Audit dan sumber data">
+      <div class="tm-rail-tabs" role="tablist" aria-label="Panel audit">
+        <button type="button" class="tm-rail-tab" role="tab" id="tm-tab-audit" aria-controls="tm-panel-audit" aria-selected="true" data-tab="audit">Audit <span class="tm-tabcount" id="tm-audit-count"></span></button>
+        <button type="button" class="tm-rail-tab" role="tab" id="tm-tab-semakan" aria-controls="tm-panel-semakan" aria-selected="false" data-tab="semakan">Semakan</button>
+        <button type="button" class="tm-rail-tab" role="tab" id="tm-tab-data" aria-controls="tm-panel-data" aria-selected="false" data-tab="data">Data</button>
+      </div>
+
+      <section class="tm-panel" id="tm-panel-audit" role="tabpanel" aria-labelledby="tm-tab-audit" data-panel="audit">
+        <div class="tm-rail-head">
+          <h2>Audit data</h2>
+          <button type="button" class="tm-btn tm-btn-mini" id="tm-audit-refresh" title="Jalankan semula audit">Muat semula</button>
+        </div>
+        <p class="tm-rail-note">Pemeriksaan deterministik daripada data semasa. Bukan jawapan AI.</p>
+        <div class="tm-audit-summary" id="tm-audit-summary"></div>
+        <div class="tm-filters" id="tm-audit-filters" role="group" aria-label="Tapis audit"></div>
+        <div class="tm-audit-list" id="tm-audit-list"><p class="tm-loading">Memuatkan audit…</p></div>
+      </section>
+
+      <section class="tm-panel" id="tm-panel-semakan" role="tabpanel" aria-labelledby="tm-tab-semakan" data-panel="semakan" hidden>
+        <div class="tm-rail-head">
+          <h2>Isu terbuka</h2>
+          <button type="button" class="tm-btn tm-btn-mini" id="tm-semakan-refresh" title="Muat semula senarai semakan">Muat semula</button>
+        </div>
+        <p class="tm-rail-note">Nota dokumen yang belum selesai dan nota data dalam skrip pengacara. Ini bukan senarai tugasan selesai.</p>
+        <div id="tm-semakan-list" class="tm-semakan-list"><p class="tm-loading">Memuatkan senarai semakan…</p></div>
+      </section>
+
+      <section class="tm-panel" id="tm-panel-data" role="tabpanel" aria-labelledby="tm-tab-data" data-panel="data" hidden>
+        <div class="tm-rail-head">
+          <h2>Kesihatan data</h2>
+          <button type="button" class="tm-btn tm-btn-mini" id="tm-data-refresh" title="Muat semula statistik data">Muat semula</button>
+        </div>
+        <p class="tm-rail-note">Saiz fail, jumlah rekod dan semakan integriti. Jalankan <code>npm run semak</code> dari panel ini.</p>
+        <div id="tm-data-stats" class="tm-data-stats"><p class="tm-loading">Memuatkan statistik…</p></div>
+        <div id="tm-data-files" class="tm-data-files"></div>
+        <div class="tm-semak">
+          <button type="button" class="tm-btn tm-btn-gold tm-btn-wide" id="tm-semak-run">Jalankan <code>npm run semak</code></button>
+          <p class="tm-semak-status" id="tm-semak-status" aria-live="polite"></p>
+          <pre class="tm-semak-out" id="tm-semak-out" hidden></pre>
+        </div>
+        <div class="tm-ai-card" id="tm-ai-card">
+          <h3>Konfigurasi AI</h3>
+          <p class="tm-loading">Menyemak…</p>
+        </div>
+      </section>
+    </aside>
+  </div>
+</main>
+
+<div class="tm-toast" id="tm-toast" role="status" aria-live="polite" hidden></div>
+
+<script src="js/tanya.js" defer></script>
+</body>
+</html>

@@ -234,7 +234,7 @@ def build_sections():
         'no': '17',
         'title': 'Perkara Tak Konsisten & Normalisasi',
         'blocks': [
-            {'type': 'note', 'text': 'Senarai ini dikekalkan untuk semakan penyelaras. Tiada data rekaan ditambah.'},
+            {'type': 'note', 'text': 'Senarai ini memuatkan perkara yang masih benar dalam data semasa dan memerlukan keputusan atau pengesahan penyelaras. Isu ejaan dan nama yang telah dinormalkan telah dibuang. Tiada data rekaan ditambah.'},
             {'type': 'table', 'head': ['Bil.', 'Slide', 'Isu', 'Tindakan'], 'rows': rows, 'widths': [1.2, 2.2, 8.0, 6.4], 'first_bold': False},
         ],
     })
