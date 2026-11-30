@@ -47,7 +47,10 @@ try {
     const se = content.sessions.find(x => x.id === s.sesi);
     badge.textContent = `${se ? se.no + '. ' + se.title : ''} · ${s.tag || s.label || ''} · ${i + 1}/${els.length}`;
   }});
-  document.addEventListener('keydown', e => { if (e.key === 'm' || e.key === 'M') { const sl = els[cur]; setMore(sl, !sl.classList.contains('more-open')); } });
+  document.addEventListener('keydown', e => {
+    if (e.target.closest('input,textarea,select,[contenteditable="true"]')) return;
+    if (e.key === 'm' || e.key === 'M') { const sl = els[cur]; setMore(sl, !sl.classList.contains('more-open')); }
+  });
   if (ui.butiranOpenByDefault) els.forEach(sl => setMore(sl, true));
 
   const tick = () => clock.textContent = new Date().toLocaleTimeString('ms-MY', { hour: '2-digit', minute: '2-digit' });

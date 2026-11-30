@@ -3,11 +3,12 @@ export function initBersih() {
   const btn = document.getElementById('bersih');
   if (!btn) return;
   const body = document.body;
+  /* Navigasi slaid (.ctrl) sengaja tidak dimasukkan: anak panah next/previous
+     mesti kekal aktif dalam paparan bersih. */
   const kawalan = [
     document.querySelector('.hud-l'),
     document.getElementById('tetapan'),
-    document.getElementById('info'),
-    document.querySelector('.ctrl')
+    document.getElementById('info')
   ].filter(Boolean);
 
   const set = on => {

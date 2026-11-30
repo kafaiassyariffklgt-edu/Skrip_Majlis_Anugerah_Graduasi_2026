@@ -436,7 +436,6 @@ body.bersih .hud-l,
 body.bersih #clock,
 body.bersih #tetapan,
 body.bersih #info,
-body.bersih .ctrl,
 body.bersih .progress,
 body.bersih .side,
 body.bersih .scrim{opacity:0!important;pointer-events:none!important}
@@ -444,6 +443,14 @@ body.bersih .hud{pointer-events:none}
 body.bersih .hud-r{gap:0}
 body.bersih #bersih{opacity:.4;pointer-events:auto}
 body.bersih #bersih:hover,body.bersih #bersih:focus-visible{opacity:1}
+
+/* Navigasi slaid kekal boleh dilihat dan diklik dalam paparan bersih.
+   Titik slaid disembunyikan supaya paparan kekal tenang; anak panah kekal. */
+body.bersih .ctrl{opacity:.72;pointer-events:auto;transition:opacity 180ms var(--ease)}
+body.bersih .ctrl:hover,
+body.bersih .ctrl:focus-within{opacity:1}
+body.bersih #dots{display:none}
+body.bersih .ctrl .btn{background:var(--hud-bg);border-color:var(--line)}
 
 /* ---- Responsif ---- */
 @media (max-width:999px){

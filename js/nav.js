@@ -29,8 +29,11 @@ export function initNav({ slides, data, cfg, onChange }) {
     const k = e.key;
     /* Jangan kawal slaid semasa dialog dokumentasi terbuka. */
     if (document.querySelector('dialog[open]')) return;
+    /* Jangan curi kekunci semasa pengguna menaip dalam medan teks, termasuk
+       kotak chat Pembantu Sistem Majlis. */
+    if (e.target.closest('input,textarea,select,[contenteditable="true"]')) return;
     /* Biarkan Space mengaktifkan butang/kawalan yang sedang fokus. */
-    if (k === ' ' && e.target.closest('button,a,input,select,textarea,[contenteditable]')) return;
+    if (k === ' ' && e.target.closest('button,a')) return;
     if (['ArrowRight','ArrowDown','PageDown',' '].includes(k)) { e.preventDefault(); next(); }
     else if (['ArrowLeft','ArrowUp','PageUp'].includes(k)) { e.preventDefault(); prev(); }
     else if (k === 'Home') go(0); else if (k === 'End') go(n - 1);

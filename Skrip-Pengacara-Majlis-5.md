@@ -14,9 +14,7 @@ Kad cue ini disediakan sebagai rujukan pantas ketika pengacara berada di rostrum
 
 ### C1. Kad Cue MC1
 
-`[SAHKAN NAMA PENGACARA]`
-
-**Nama:** Ustaz Muhamad Taqiyuddin bin Aminuddin
+**Nama:** Ustaz Muhamad Taqiyuddin bin Aminuddin `[SAHKAN NAMA MC1]`
 
 | Masa | Segmen | Ayat pembuka | Ayat penutup | Serahan | Standby |
 | --- | --- | --- | --- | --- | --- |
@@ -44,9 +42,7 @@ Kad cue ini disediakan sebagai rujukan pantas ketika pengacara berada di rostrum
 
 ### C2. Kad Cue MC2
 
-`[SAHKAN NAMA PENGACARA]`
-
-**Nama:** Ustaz Muhammad Aiman bin Mohamad Rafee
+**Nama:** Ustaz Muhammad Aiman bin Mohamad Rafee `[SAHKAN NAMA MC2]`
 
 | Masa | Segmen | Ayat pembuka | Ayat penutup | Serahan | Standby |
 | --- | --- | --- | --- | --- | --- |

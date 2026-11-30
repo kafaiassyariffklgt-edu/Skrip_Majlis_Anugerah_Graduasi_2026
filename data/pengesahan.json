@@ -1,0 +1,281 @@
+{
+  "versi": 1,
+  "dikemas_kini": "2026-11-30T23:22:00+08:00",
+  "prinsip": "Rekod pengesahan disimpan berasingan daripada data sumber. Hanya pihak berautoriti boleh mengesahkan. Setiap tindakan direkod dengan nama, peranan dan masa.",
+  "nota": "Item yang telah disahkan dipaparkan dengan tanda ✓. Item yang memerlukan nilai atau pilihan tidak boleh disahkan secara pukal tanpa nilai yang sah.",
+  "item": [
+    {
+      "id": "mc1",
+      "kategori": "MC",
+      "label": "Nama MC1",
+      "nilai": "Ustaz Muhamad Taqiyuddin bin Aminuddin",
+      "status": "disahkan",
+      "sumber": [
+        "Skrip-Pengacara-Majlis-5.md#C1",
+        "data/pengacara.json#fail-5",
+        "data/slides.json#jawatankuasa-pelaksana"
+      ],
+      "disahkan_oleh": "Ustaz Muhamad Taqiyuddin bin Aminuddin",
+      "peranan": "MC1",
+      "masa": "2026-11-30T23:22:00+08:00",
+      "kaedah": "Pengesahan MC sendiri",
+      "nota": "Disahkan oleh MC1 sendiri dalam sesi semakan 30 November 2026.",
+      "sejarah": [
+        {
+          "masa": "2026-11-30T23:22:00+08:00",
+          "oleh": "Ustaz Muhamad Taqiyuddin bin Aminuddin",
+          "peranan": "MC1",
+          "kaedah": "Pengesahan MC sendiri",
+          "nota": "MC1 mengesahkan nama penuh sendiri."
+        }
+      ]
+    },
+    {
+      "id": "mc2",
+      "kategori": "MC",
+      "label": "Nama MC2",
+      "nilai": "Ustaz Muhammad Aiman bin Mohamad Rafee",
+      "status": "disahkan",
+      "sumber": [
+        "Skrip-Pengacara-Majlis-5.md#C2",
+        "data/pengacara.json#fail-5",
+        "data/slides.json#jawatankuasa-pelaksana"
+      ],
+      "disahkan_oleh": "Ustaz Muhammad Aiman bin Mohamad Rafee",
+      "peranan": "MC2",
+      "masa": "2026-11-30T23:22:00+08:00",
+      "kaedah": "Pengesahan MC sendiri",
+      "nota": "Disahkan oleh MC2 sendiri dalam sesi semakan 30 November 2026.",
+      "sejarah": [
+        {
+          "masa": "2026-11-30T23:22:00+08:00",
+          "oleh": "Ustaz Muhammad Aiman bin Mohamad Rafee",
+          "peranan": "MC2",
+          "kaedah": "Pengesahan MC sendiri",
+          "nota": "MC2 mengesahkan nama penuh sendiri."
+        }
+      ]
+    },
+    {
+      "id": "perasmi",
+      "kategori": "Dokumen",
+      "label": "Nama perasmi rasmi",
+      "nilai": "",
+      "status": "menunggu",
+      "pilihan": [
+        "Encik Hilmi Ali bin Daus",
+        "Tuan Kamarul Ariffin Abdul Samad"
+      ],
+      "sumber": [
+        "data/dokumen.json#semakan/0",
+        "data/slides.json#muka-depan",
+        "data/slides.json#aturcara-2"
+      ],
+      "arahan_nilai": "Pilih salah satu nama yang telah disahkan oleh pihak berautoriti. Jangan biarkan dua nama bercanggah dalam bahan rasmi.",
+      "nota": "Muka depan menggunakan Encik Hilmi Ali bin Daus; aturcara Item 11 menggunakan Tuan Kamarul Ariffin Abdul Samad.",
+      "sejarah": []
+    },
+    {
+      "id": "ejaan-as-syarif",
+      "kategori": "Dokumen",
+      "label": "Ejaan rasmi institusi",
+      "nilai": "",
+      "status": "menunggu",
+      "pilihan": [
+        "As-Syarif",
+        "As-Syariff"
+      ],
+      "sumber": [
+        "data/dokumen.json#semakan/1",
+        "data/slides.json"
+      ],
+      "arahan_nilai": "Pilih ejaan rasmi yang telah disahkan. Selaraskan teks, logo dan nama fail.",
+      "nota": "Teks paparan menggunakan As-Syarif; fail logo dan teks alt menggunakan As-Syariff.",
+      "sejarah": []
+    },
+    {
+      "id": "senarai-mumtaz-jayyid",
+      "kategori": "Data",
+      "label": "Senarai Mumtaz PSRA & Jayyid Jiddan",
+      "nilai": "Senarai Mumtaz PSRA dan Jayyid Jiddan adalah sama dalam sumber: 4 nama, gred 9A/8A/7A.",
+      "status": "menunggu",
+      "sumber": [
+        "data/dokumen.json#semakan/2",
+        "data/slides.json#psra"
+      ],
+      "arahan_nilai": "",
+      "nota": "Pengesahan bermaksud senarai yang sama memang betul; jangan gabungkan atau reka nama baharu.",
+      "sejarah": []
+    },
+    {
+      "id": "masa-aturcara",
+      "kategori": "Dokumen",
+      "label": "Masa aturcara rasmi",
+      "nilai": "Kekalkan masa cadangan dalam skrip; aturcara rasmi hanya menetapkan waktu mula 2.30 petang.",
+      "status": "menunggu",
+      "sumber": [
+        "data/dokumen.json#semakan/3",
+        "data/pengacara.json#jadual"
+      ],
+      "arahan_nilai": "",
+      "nota": "Sumber tidak menyatakan anggaran masa bagi setiap item. Jangan cipta masa rasmi baharu.",
+      "sejarah": []
+    },
+    {
+      "id": "pengawas-1-2-mumtaz",
+      "kategori": "Data",
+      "label": "Senarai pengawas 1 Mumtaz & 2 Mumtaz",
+      "nilai": "",
+      "status": "menunggu",
+      "sumber": [
+        "data/dokumen.json#semakan/4",
+        "data/slides.json#pengawas-3-4"
+      ],
+      "arahan_nilai": "Masukkan senarai pengawas 1 Mumtaz dan 2 Mumtaz yang disahkan, atau taip \"Tiada pengawas\" jika memang tiada.",
+      "nota": "Sumber hanya menyenaraikan pengawas 3 Mumtaz dan 4 Imtiyaz.",
+      "sejarah": []
+    },
+    {
+      "id": "tajuk-ucapan",
+      "kategori": "Dokumen",
+      "label": "Tajuk majlis dalam petikan ucapan",
+      "nilai": "Kekalkan petikan ucapan seperti sumber; tajuk rasmi kekal pada muka depan.",
+      "status": "menunggu",
+      "sumber": [
+        "data/dokumen.json#semakan/5",
+        "data/slides.json#ucapan-ketua-guru",
+        "data/slides.json#ucapan-wakil-murid"
+      ],
+      "arahan_nilai": "",
+      "nota": "Petikan ucapan menggunakan tajuk yang berbeza daripada tajuk rasmi. Pengesahan bermaksud perbezaan ini dikekalkan atau diseragamkan mengikut keputusan pihak berautoriti.",
+      "sejarah": []
+    },
+    {
+      "id": "pengerusi-majlis",
+      "kategori": "Skrip",
+      "label": "Nama Pengerusi Majlis",
+      "nilai": "",
+      "status": "menunggu",
+      "sumber": [
+        "data/pengacara.json#fail-5",
+        "Skrip-Pengacara-Majlis-5.md#F"
+      ],
+      "arahan_nilai": "Masukkan nama penuh Pengerusi Majlis yang disahkan.",
+      "nota": "Nama Pengerusi Majlis belum diberikan dalam sumber.",
+      "sejarah": []
+    },
+    {
+      "id": "penyampai-hadiah",
+      "kategori": "Skrip",
+      "label": "Penyampai hadiah semua kategori",
+      "nilai": "",
+      "status": "menunggu",
+      "sumber": [
+        "data/pengacara.json#fail-2",
+        "data/pengacara.json#fail-3",
+        "data/pengacara.json#fail-4"
+      ],
+      "arahan_nilai": "Masukkan nama penyampai hadiah bagi setiap kategori anugerah, atau senarai lengkap yang disahkan.",
+      "nota": "Skrip mengandungi beberapa placeholder [PENYAMPAI: SAHKAN].",
+      "sejarah": []
+    },
+    {
+      "id": "teks-doa",
+      "kategori": "Skrip",
+      "label": "Teks doa rasmi",
+      "nilai": "",
+      "status": "menunggu",
+      "sumber": [
+        "data/pengacara.json#fail-5",
+        "Skrip-Pengacara-Majlis-5.md#F"
+      ],
+      "arahan_nilai": "Masukkan teks doa rasmi yang telah diluluskan.",
+      "nota": "Skrip menggunakan placeholder [TEKS DOA: SAHKAN].",
+      "sejarah": []
+    },
+    {
+      "id": "urutan-lagu",
+      "kategori": "Skrip",
+      "label": "Urutan lagu rasmi",
+      "nilai": "",
+      "status": "menunggu",
+      "sumber": [
+        "data/pengacara.json#fail-1",
+        "Skrip-Pengacara-Majlis-1.md"
+      ],
+      "arahan_nilai": "Masukkan urutan lagu yang telah dimuktamadkan oleh Pengerusi Majlis.",
+      "nota": "Skrip menggunakan placeholder [SAHKAN URUTAN LAGU].",
+      "sejarah": []
+    },
+    {
+      "id": "tajuk-video",
+      "kategori": "Skrip",
+      "label": "Tajuk dan fail video",
+      "nilai": "",
+      "status": "menunggu",
+      "sumber": [
+        "data/pengacara.json#fail-1",
+        "Skrip-Pengacara-Majlis-1.md"
+      ],
+      "arahan_nilai": "Masukkan tajuk video dan nama fail yang disahkan.",
+      "nota": "Skrip menggunakan placeholder [TAJUK VIDEO: SAHKAN].",
+      "sejarah": []
+    },
+    {
+      "id": "tajuk-persembahan",
+      "kategori": "Skrip",
+      "label": "Tajuk persembahan murid",
+      "nilai": "",
+      "status": "menunggu",
+      "sumber": [
+        "data/pengacara.json#fail-1",
+        "Skrip-Pengacara-Majlis-1.md"
+      ],
+      "arahan_nilai": "Masukkan tajuk persembahan murid yang disahkan.",
+      "nota": "Skrip menggunakan placeholder [TAJUK PERSEMBAHAN: SAHKAN].",
+      "sejarah": []
+    },
+    {
+      "id": "ayat-surah",
+      "kategori": "Skrip",
+      "label": "Surah dan ayat bacaan Al-Quran",
+      "nilai": "",
+      "status": "menunggu",
+      "sumber": [
+        "data/pengacara.json#fail-2",
+        "Skrip-Pengacara-Majlis-2.md"
+      ],
+      "arahan_nilai": "Masukkan surah dan ayat yang akan dibaca.",
+      "nota": "Skrip menggunakan placeholder [AYAT/SURAH: SAHKAN].",
+      "sejarah": []
+    },
+    {
+      "id": "pengganti-jurugambar",
+      "kategori": "Skrip",
+      "label": "Pengganti jurugambar",
+      "nilai": "",
+      "status": "menunggu",
+      "sumber": [
+        "data/pengacara.json#fail-5",
+        "Skrip-Pengacara-Majlis-5.md#E"
+      ],
+      "arahan_nilai": "Masukkan nama pengganti jurugambar yang disahkan.",
+      "nota": "Ustaz Muhamad Taqiyuddin juga calon MC1 dan jurugambar; pengganti perlu disahkan.",
+      "sejarah": []
+    },
+    {
+      "id": "urutan-panggilan",
+      "kategori": "Skrip",
+      "label": "Urutan panggilan graduan",
+      "nilai": "",
+      "status": "menunggu",
+      "sumber": [
+        "data/pengacara.json#fail-4",
+        "Skrip-Pengacara-Majlis-4.md"
+      ],
+      "arahan_nilai": "Masukkan urutan panggilan graduan yang disahkan.",
+      "nota": "Skrip menggunakan placeholder [SAHKAN URUTAN PANGGILAN].",
+      "sejarah": []
+    }
+  ]
+}

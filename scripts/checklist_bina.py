@@ -169,5 +169,6 @@ def build_checklist(slides_db, dok):
 </footer>
 </div>
 <script src="js/halaman.js" defer></script>
+<script src="js/pembantu.js" defer></script>
 </body>
 </html>'''

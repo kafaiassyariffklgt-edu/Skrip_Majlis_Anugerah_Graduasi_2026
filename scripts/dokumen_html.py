@@ -145,5 +145,6 @@ def build_html(sections, slides, dok):
 </footer>
 </div>
 <script src="js/halaman.js" defer></script>
+<script src="js/pembantu.js" defer></script>
 </body>
 </html>'''

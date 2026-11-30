@@ -15,7 +15,7 @@
       "Skrip-Pengacara-Majlis-2.md": "66daaf331096b8c01cd4e6e07550082b59c187c065e041a57e474e2b46e69772",
       "Skrip-Pengacara-Majlis-3.md": "ec8389b383ad67e0618fb39c9cdc34f42273273ff3fc7abdc244cb102a7084ad",
       "Skrip-Pengacara-Majlis-4.md": "be9229952d3b857cc3c2d87fb3a01ca8b1300498d7c604f1c344a422198763ac",
-      "Skrip-Pengacara-Majlis-5.md": "0a3c4f9136549fea8acaa3b0b28eeacda5131cfad862dbe70c4e8a5d7cc4a62c"
+      "Skrip-Pengacara-Majlis-5.md": "69b7bc089bd8a68bc38b7edac5d0f503aa81eda487e76795b50973253c551419"
     },
     "kiraan": {
       "item_headings": 18,
@@ -3728,12 +3728,7 @@
             {
               "t": "p",
               "mc": "MC1",
-              "text": "`[SAHKAN NAMA PENGACARA]`"
-            },
-            {
-              "t": "p",
-              "mc": "MC1",
-              "text": "**Nama:** Ustaz Muhamad Taqiyuddin bin Aminuddin"
+              "text": "**Nama:** Ustaz Muhamad Taqiyuddin bin Aminuddin `[SAHKAN NAMA MC1]`"
             },
             {
               "t": "table",
@@ -3881,12 +3876,7 @@
             {
               "t": "p",
               "mc": "MC2",
-              "text": "`[SAHKAN NAMA PENGACARA]`"
-            },
-            {
-              "t": "p",
-              "mc": "MC2",
-              "text": "**Nama:** Ustaz Muhammad Aiman bin Mohamad Rafee"
+              "text": "**Nama:** Ustaz Muhammad Aiman bin Mohamad Rafee `[SAHKAN NAMA MC2]`"
             },
             {
               "t": "table",
