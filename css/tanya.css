@@ -132,6 +132,27 @@ button.tm-pill:hover{border-color:var(--gold);color:var(--fg)}
 .tm-hero-note li::before{content:"";position:absolute;left:0;top:.5em;width:5px;height:5px;border-radius:50%;background:var(--gold)}
 .tm-hero-note b{color:var(--fg);font-weight:800}
 
+/* ---------- Status kemaskini ---------- */
+.tm-update{margin:0 0 20px;padding:16px 18px;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(135deg,color-mix(in srgb,var(--panel) 88%,transparent),color-mix(in srgb,var(--panel2) 92%,transparent));box-shadow:0 16px 44px rgba(0,0,0,.18)}
+.tm-update-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.tm-update-head h2{margin:0;font-family:var(--serif);font-size:1.15rem;font-weight:600;line-height:1.2}
+.tm-update-head p{margin:.22rem 0 0;color:var(--muted);font-size:.68rem;line-height:1.45}
+.tm-update-meta{display:flex;flex-wrap:wrap;gap:10px 18px;margin:.7rem 0 0}
+.tm-update-meta div{min-width:0}
+.tm-update-meta dt{font-size:.56rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.tm-update-meta dd{margin:.12rem 0 0;color:var(--dim);font-size:.7rem;line-height:1.4;overflow-wrap:anywhere}
+.tm-update-flow{display:flex;align-items:stretch;gap:6px;flex-wrap:wrap;margin:.8rem 0 0}
+.tm-update-box{flex:1 1 190px;min-width:0;padding:.5rem .6rem;border:1px solid var(--line-soft);border-radius:9px;background:var(--glass)}
+.tm-update-box small{display:block;font-size:.55rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.tm-update-box b{display:block;margin-top:.15rem;font-size:.7rem;line-height:1.4;color:var(--fg)}
+.tm-update-box.is-after b{color:var(--gold2)}
+.tm-update-arrow{align-self:center;color:var(--gold);font-weight:800}
+.tm-update-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:.8rem 0 0}
+.tm-update-cols h3{margin:0 0 .2rem;font-size:.62rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.tm-update-cols ul{margin:0;padding-left:1.05em;color:var(--dim);font-size:.68rem;line-height:1.5}
+.tm-update-cols li{margin:.12rem 0;overflow-wrap:anywhere}
+@media(max-width:640px){.tm-update-cols{grid-template-columns:1fr}}
+
 /* ---------- Grid ---------- */
 .tm-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(340px,.75fr);gap:18px;align-items:start}
 

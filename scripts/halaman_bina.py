@@ -65,7 +65,7 @@ def top_html(active='dokumen'):
     return f'''<header class="top">
   <a class="brand" href="index.html">
     <img src="logo-kafai-as-syariff.svg" alt="Lencana KAFAI As-Syariff">
-    <span><b>KAFA Integrasi As-Syariff</b><small>Dewan Imtiyaz · Rabu 2/12/2026</small></span>
+    <span><b>KAFA Integrasi As-Syariff</b><small>Dewan Imtiyaz · Rabu, 2 Disember 2026</small></span>
   </a>
   <nav class="top-links" aria-label="Pautan halaman">
     <a class="navlink" href="index.html">← Kembali ke slaid</a>

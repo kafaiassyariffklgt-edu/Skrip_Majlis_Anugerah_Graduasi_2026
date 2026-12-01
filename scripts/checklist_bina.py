@@ -37,7 +37,7 @@ def bina_senarai(slides_db):
 
     # 01 — Persiapan
     prep = [
-        ('Tarikh, masa dan tempat disahkan: Rabu 2/12/2026, 2:30 PM, Dewan Imtiyaz.', ''),
+        ('Tarikh, masa dan tempat disahkan: Rabu, 2 Disember 2026, 2.30 petang, Dewan Imtiyaz.', ''),
         ('Nama perasmi disahkan: Tuan Kamarul Ariffin Abdul Samad.', ''),
     ]
     for unit, names in slides['jawatankuasa-pelaksana']['rows']:
@@ -50,7 +50,7 @@ def bina_senarai(slides_db):
         ('Buku program, banner, hadiah, sijil dan jubah disediakan.', ''),
         ('Pentas, dewan, meja pendaftaran dan jamuan disediakan.', ''),
     ]
-    sections.append(('01', 'Persiapan sebelum majlis', 'Semak semua unit dan bahan sebelum 2:30 PM.', prep))
+    sections.append(('01', 'Persiapan sebelum majlis', 'Semak semua unit dan bahan sebelum 2.30 petang.', prep))
 
     # 02 — Aturcara
     atur = [
@@ -99,7 +99,7 @@ def bina_senarai(slides_db):
     post = [
         ('Jamuan dan bersurai (aturcara 18).', ''),
         ('Dewan, pentas dan peralatan dikemas.', ''),
-        ('Gambar rasmi disimpan.', 'Jurugambar: Ustaz Muhamad Taqiyuddin bin Aminuddin.'),
+        ('Gambar rasmi disimpan.', 'Jurugambar: Ustaz Muhammad Taqiyuddin bin Aminuddin.'),
         ('Dokumentasi dan nota semakan dikemas kini.', ''),
         ('Sebarang pembetulan data disahkan dengan pihak sekolah.', ''),
     ]
@@ -130,8 +130,8 @@ def build_checklist(slides_db, dok):
   <h1>Check-list <em>Majlis Anugerah</em><br>Kecemerlangan &amp; Graduasi 2026</h1>
   <p class="lead">Tandakan item yang selesai. Bulatan putus-putus bertukar menjadi tick emas. Sunting teks, tambah item atau buang item, kemudian cetak halaman ini.</p>
   <div class="facts">
-    <div class="fact"><small>Tarikh</small><b>Rabu 2/12/2026</b></div>
-    <div class="fact"><small>Masa</small><b>2:30 PM</b></div>
+    <div class="fact"><small>Tarikh</small><b>Rabu, 2 Disember 2026</b></div>
+    <div class="fact"><small>Masa</small><b>2.30 petang</b></div>
     <div class="fact"><small>Tempat</small><b>Dewan Imtiyaz</b></div>
     <div class="fact"><small>Graduan</small><b>22 murid</b></div>
     <div class="fact"><small>Item semakan</small><b>{total} item</b></div>

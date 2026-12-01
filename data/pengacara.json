@@ -11,11 +11,11 @@
       "Skrip-Pengacara-Majlis-5.md"
     ],
     "sha256": {
-      "Skrip-Pengacara-Majlis-1.md": "7f13e964486a2bf99de6fdbb323acb957ead760a63229dd8bd509f997bb5f7c8",
-      "Skrip-Pengacara-Majlis-2.md": "0b1113c616443a209094a79b081be2353dcfd0f346e46d75153a0f71df714732",
-      "Skrip-Pengacara-Majlis-3.md": "049610470146b113dcc0f6f2b3fa75dbffd5a6d54903c6e6ecd1bff4d570c9d9",
-      "Skrip-Pengacara-Majlis-4.md": "99098b30d42e95b7aeac094b341ddaea77f479fe05a09cdcfcdf13c2ef1f8f43",
-      "Skrip-Pengacara-Majlis-5.md": "079738699b21b3c4ce8344fa55f48bdb6ba66fd90fd3fa2546c323ec271a71df"
+      "Skrip-Pengacara-Majlis-1.md": "401d56ac6d482cbb3022f3650e992de9c533bb0ed50825a1f9f153cddca4f31d",
+      "Skrip-Pengacara-Majlis-2.md": "3c7cb9d99d0fda3db0a33a07fb56387f792223b1964769124a319537054ef3f4",
+      "Skrip-Pengacara-Majlis-3.md": "4d11740a0344ed79be0d355d6d8eb4671493fb7a103a785c22ecb85ca821829e",
+      "Skrip-Pengacara-Majlis-4.md": "12d9e32caae4f7bd1ccd8cde4398f706403da11f36240690695db39a9ca45c87",
+      "Skrip-Pengacara-Majlis-5.md": "1225a38e0c4491ce2f9d613ab45a6fc13cfc7be8adb5bbb9658795b8ba1d7406"
     },
     "kiraan": {
       "item_headings": 18,
@@ -33,7 +33,100 @@
       "stage_4": 24,
       "stage_5": 12,
       "f_table_rows": 29
-    }
+    },
+    "peta_muka_pdf": [
+      {
+        "muka_pdf": "1",
+        "kandungan": "Kulit",
+        "slaid_html": "1"
+      },
+      {
+        "muka_pdf": "2",
+        "kandungan": "Kata aluan Ketua Guru",
+        "slaid_html": "3"
+      },
+      {
+        "muka_pdf": "3",
+        "kandungan": "Kata aluan Ketua Murid",
+        "slaid_html": "4"
+      },
+      {
+        "muka_pdf": "4",
+        "kandungan": "Barisan pentadbir & guru",
+        "slaid_html": "5"
+      },
+      {
+        "muka_pdf": "5",
+        "kandungan": "Aturcara majlis",
+        "slaid_html": "6–7"
+      },
+      {
+        "muka_pdf": "6 / 7",
+        "kandungan": "Jawatankuasa induk / pelaksana",
+        "slaid_html": "8 / 9"
+      },
+      {
+        "muka_pdf": "8–12",
+        "kandungan": "Anugerah Khidmat Bakti: Pengawas",
+        "slaid_html": "10–12"
+      },
+      {
+        "muka_pdf": "13–15",
+        "kandungan": "Ketua Kelas & Penolong",
+        "slaid_html": "13"
+      },
+      {
+        "muka_pdf": "16–18",
+        "kandungan": "Ketua Kebersihan & Penolong",
+        "slaid_html": "14"
+      },
+      {
+        "muka_pdf": "19–22",
+        "kandungan": "Cemerlang Inspirasi Akademik",
+        "slaid_html": "15–17"
+      },
+      {
+        "muka_pdf": "23–24",
+        "kandungan": "Dedikasi Kehadiran Terbaik",
+        "slaid_html": "18"
+      },
+      {
+        "muka_pdf": "25–26",
+        "kandungan": "Inspirasi PBD Terbaik",
+        "slaid_html": "19"
+      },
+      {
+        "muka_pdf": "27–28",
+        "kandungan": "Cemerlang UPKK 2025",
+        "slaid_html": "20"
+      },
+      {
+        "muka_pdf": "29–31",
+        "kandungan": "PSRA 2026 (Mumtaz, Jayyid Jiddan)",
+        "slaid_html": "21"
+      },
+      {
+        "muka_pdf": "32–33",
+        "kandungan": "Bintang Kokurikulum",
+        "slaid_html": "22"
+      },
+      {
+        "muka_pdf": "34–38",
+        "kandungan": "Anugerah Khas & Tokoh (4 tokoh)",
+        "slaid_html": "23–24"
+      },
+      {
+        "muka_pdf": "39–41",
+        "kandungan": "Graduasi Tahun 6 (pembuka, lelaki, perempuan)",
+        "slaid_html": "25–27"
+      },
+      {
+        "muka_pdf": "42",
+        "kandungan": "Sekalung Penghargaan",
+        "slaid_html": "28"
+      }
+    ],
+    "nota_peta_muka_pdf": "Nombor dalam lima fail skrip ialah muka PDF buku program APRESIASI EDISI 20266.pdf (42 m/s), bukan nombor slaid deck HTML (28)."
   },
   "jump": [
     {
@@ -105,6 +198,11 @@
       "fail": 1,
       "id": "item-12",
       "label": "Item 12 · TAYANGAN VIDEO"
+    },
+    {
+      "fail": 1,
+      "id": "peta-muka-pdf-slaid-html",
+      "label": "G · Pemetaan Muka PDF → Slaid HTML"
     },
     {
       "fail": 2,
@@ -231,191 +329,191 @@
               "rows": [
                 [
                   "T-30 hingga T+0",
-                  "2:00–2:30 PM",
+                  "2.00–2.30 petang",
                   "30 minit",
                   "Pra-majlis dan persediaan tetamu",
                   "MC1",
-                  "1",
+                  "Muka PDF 1 → HTML 1",
                   "Muzik latar, mikrofon, paparan muka depan",
                   "`[CADANGAN]` Semakan teknikal dan tempat duduk"
                 ],
                 [
                   "T+0 hingga T+5",
-                  "2:30–2:35 PM",
+                  "2.30–2.35 petang",
                   "5 minit",
                   "1. Ketibaan tetamu jemputan khas",
                   "MC1",
-                  "1",
+                  "Muka PDF 1 → HTML 1",
                   "Muzik sambutan, pengumuman ketibaan",
                   "Nama tetamu tidak diberikan"
                 ],
                 [
                   "T+5 hingga T+7",
-                  "2:35–2:37 PM",
+                  "2.35–2.37 petang",
                   "2 minit",
                   "2. Majlis bermula",
                   "MC1",
-                  "1",
+                  "Muka PDF 1 → HTML 1",
                   "Mikrofon utama, muzik latar dihentikan",
                   "Pembukaan rasmi"
                 ],
                 [
                   "T+7 hingga T+10",
-                  "2:37–2:40 PM",
+                  "2.37–2.40 petang",
                   "3 minit",
                   "3. Alunan Selawat Nabi",
                   "MC1",
-                  "Tiada slaid khusus (kekal 1)",
+                  "Tiada slaid khusus (kekal HTML 1)",
                   "Audio selawat",
                   "Sediakan fail audio"
                 ],
                 [
                   "T+10 hingga T+13",
-                  "2:40–2:43 PM",
+                  "2.40–2.43 petang",
                   "3 minit",
                   "4. Alunan Asmaulhusna",
                   "MC1",
-                  "Tiada slaid khusus (kekal 1)",
+                  "Tiada slaid khusus (kekal HTML 1)",
                   "Audio Asmaulhusna",
                   "Sediakan fail audio"
                 ],
                 [
                   "T+13 hingga T+16",
-                  "2:43–2:46 PM",
+                  "2.43–2.46 petang",
                   "3 minit",
                   "5. Nyanyian lagu Negeri Selangor",
                   "MC1",
-                  "Tiada slaid khusus (kekal 1)",
+                  "Tiada slaid khusus (kekal HTML 1)",
                   "Audio lagu negeri",
-                  "`[SAHKAN URUTAN LAGU]`"
+                  "Urutan disahkan PDF muka 5: selepas Asmaulhusna"
                 ],
                 [
                   "T+16 hingga T+19",
-                  "2:46–2:49 PM",
+                  "2.46–2.49 petang",
                   "3 minit",
                   "6. Nyanyian lagu Negaraku",
                   "MC1",
-                  "Tiada slaid khusus (kekal 1)",
+                  "Tiada slaid khusus (kekal HTML 1)",
                   "Audio Negaraku",
-                  "`[SAHKAN URUTAN LAGU]`"
+                  "Urutan disahkan PDF muka 5: selepas Lagu Negeri Selangor"
                 ],
                 [
                   "T+19 hingga T+27",
-                  "2:49–2:57 PM",
+                  "2.49–2.57 petang",
                   "8 minit",
                   "7. Ucapan aluan Pengerusi Majlis dan bacaan doa",
                   "MC1 / MC2",
-                  "Tiada slaid khusus (kekal 1)",
+                  "Tiada slaid khusus (kekal HTML 1)",
                   "Mikrofon Pengerusi Majlis dan pembaca doa",
                   "Nama Pengerusi dan teks doa perlu disahkan"
                 ],
                 [
                   "T+27 hingga T+32",
-                  "2:57–3:02 PM",
+                  "2.57–3.02 petang",
                   "5 minit",
                   "8. Bacaan ayat suci Al-Quran",
                   "MC1",
-                  "Tiada slaid khusus (kekal 1)",
+                  "Tiada slaid khusus (kekal HTML 1)",
                   "Mikrofon bacaan Al-Quran",
                   "Adik Muhammad Sharill bin Saparang"
                 ],
                 [
                   "T+32 hingga T+40",
-                  "3:02–3:10 PM",
+                  "3.02–3.10 petang",
                   "8 minit",
                   "9. Ucapan Ketua Guru",
                   "MC1",
-                  "2",
+                  "Muka PDF 2 → HTML 3",
                   "Paparan kata aluan Ketua Guru",
                   "Ustazah Mufidah binti Masroni"
                 ],
                 [
                   "T+40 hingga T+48",
-                  "3:10–3:18 PM",
+                  "3.10–3.18 petang",
                   "8 minit",
                   "10. Ucapan Pengerusi JPS",
                   "MC1",
-                  "Tiada slaid khusus (kekal 1)",
+                  "Tiada slaid khusus (kekal HTML 1)",
                   "Mikrofon ucapan",
                   "Encik Shahrulrazi bin Hj. Omar"
                 ],
                 [
                   "T+48 hingga T+56",
-                  "3:18–3:26 PM",
+                  "3.18–3.26 petang",
                   "8 minit",
                   "11. Ucapan perasmian",
                   "MC2",
-                  "Tiada slaid khusus (kekal 1)",
+                  "Tiada slaid khusus (kekal HTML 1)",
                   "Mikrofon perasmi",
                   "Tuan Kamarul Ariffin Abdul Samad"
                 ],
                 [
                   "T+56 hingga T+60",
-                  "3:26–3:30 PM",
+                  "3.26–3.30 petang",
                   "4 minit",
                   "12. Tayangan video",
                   "MC2",
-                  "Tiada slaid khusus (kekal 1)",
+                  "Tiada slaid khusus (kekal HTML 1)",
                   "Mainkan video dan audio",
                   "`[TAJUK VIDEO: SAHKAN]`; tajuk serta fail video perlu disahkan"
                 ],
                 [
                   "T+60 hingga T+80",
-                  "3:30–3:50 PM",
+                  "3.30–3.50 petang",
                   "20 minit",
                   "13. Anugerah Khidmat Bakti",
                   "MC2",
-                  "8–18",
+                  "Muka PDF 8–18 → HTML 10–14",
                   "Paparan kategori dan nama penerima",
                   "`[PENYAMPAI: SAHKAN]`"
                 ],
                 [
                   "T+80 hingga T+107",
-                  "3:50–4:17 PM",
+                  "3.50–4.17 petang",
                   "27 minit",
                   "14. Anugerah Inspirasi Kecemerlangan",
                   "MC2",
-                  "19–33",
+                  "Muka PDF 19–33 → HTML 15–22",
                   "Paparan kategori dan nama penerima",
                   "`[PENYAMPAI: SAHKAN]`"
                 ],
                 [
                   "T+107 hingga T+112",
-                  "4:17–4:22 PM",
+                  "4.17–4.22 petang",
                   "5 minit",
                   "15. Persembahan murid",
                   "MC1",
-                  "Tiada slaid khusus (kekal 1)",
+                  "Tiada slaid khusus (kekal HTML 1)",
                   "Mikrofon dan audio persembahan",
                   "`[TAJUK PERSEMBAHAN: SAHKAN]`"
                 ],
                 [
                   "T+112 hingga T+122",
-                  "4:22–4:32 PM",
+                  "4.22–4.32 petang",
                   "10 minit",
                   "16. Anugerah Khas Tokoh",
                   "MC1",
-                  "34–38",
+                  "Muka PDF 34–38 → HTML 23–24",
                   "Paparan kategori tokoh",
                   "`[PENYAMPAI: SAHKAN]`"
                 ],
                 [
                   "T+122 hingga T+142",
-                  "4:32–4:52 PM",
+                  "4.32–4.52 petang",
                   "20 minit",
                   "17. Penyampaian sijil graduasi Tahun 6",
                   "MC2",
-                  "39–41",
+                  "Muka PDF 39–41 → HTML 25–27",
                   "Paparan senarai graduan, muzik latar jika disahkan",
                   "22 graduan"
                 ],
                 [
                   "T+142 hingga T+150",
-                  "4:52–5:00 PM",
+                  "4.52–5.00 petang",
                   "8 minit",
                   "18. Jamuan dan bersurai",
                   "MC2",
-                  "42",
+                  "Muka PDF 42 → HTML 28",
                   "Paparan penghargaan",
                   "Jamuan dan pergerakan tetamu"
                 ]
@@ -455,8 +553,8 @@
               "items": [
                 "Keseluruhan item 1 hingga 18: **150 minit**.",
                 "Masa mula rasmi: **2.30 petang**.",
-                "Masa tamat cadangan: **5:00 PM**.",
-                "Pra-majlis: **30 minit**, bermula 2:00 PM."
+                "Masa tamat cadangan: **5.00 petang**.",
+                "Pra-majlis: **30 minit**, bermula 2.00 petang."
               ]
             },
             {
@@ -477,10 +575,10 @@
               "id": "pra-majlis",
               "heading": "PRA-MAJLIS — T-30",
               "meta": {
-                "masa": "2:00–2:30 PM",
+                "masa": "2.00–2.30 petang",
                 "durasi": "30 minit",
                 "pengacara": "MC1",
-                "slaid": "1 — Muka depan",
+                "slaid": "Muka PDF 1 → Slaid HTML 1 — Muka depan",
                 "avcue": "Paparan muka depan, muzik latar, mikrofon utama dan semakan sistem audio."
               },
               "owner": "MC1",
@@ -536,10 +634,10 @@
               "id": "item-1",
               "heading": "ITEM 1 — KETIBAAN TETAMU JEMPUTAN KHAS",
               "meta": {
-                "masa": "2:30–2:35 PM",
+                "masa": "2.30–2.35 petang",
                 "durasi": "5 minit",
                 "pengacara": "MC1",
-                "slaid": "1 — Muka depan",
+                "slaid": "Muka PDF 1 → Slaid HTML 1 — Muka depan",
                 "avcue": "Muzik sambutan dan mikrofon pengacara."
               },
               "owner": "MC1",
@@ -585,10 +683,10 @@
               "id": "item-2",
               "heading": "ITEM 2 — MAJLIS BERMULA",
               "meta": {
-                "masa": "2:35–2:37 PM",
+                "masa": "2.35–2.37 petang",
                 "durasi": "2 minit",
                 "pengacara": "MC1",
-                "slaid": "1 — Muka depan",
+                "slaid": "Muka PDF 1 → Slaid HTML 1 — Muka depan",
                 "avcue": "Muzik latar dihentikan. Mikrofon utama dibuka."
               },
               "owner": "MC1",
@@ -635,10 +733,10 @@
               "id": "item-3",
               "heading": "ITEM 3 — ALUNAN SELAWAT NABI",
               "meta": {
-                "masa": "2:37–2:40 PM",
+                "masa": "2.37–2.40 petang",
                 "durasi": "3 minit",
                 "pengacara": "MC1",
-                "slaid": "Tiada slaid khusus (kekal Slaid 1)",
+                "slaid": "Tiada slaid khusus (kekal Slaid HTML 1; tiada muka PDF khusus)",
                 "avcue": "Mainkan audio Selawat Nabi yang telah disediakan."
               },
               "owner": "MC1",
@@ -690,10 +788,10 @@
               "id": "item-4",
               "heading": "ITEM 4 — ALUNAN ASMAULHUSNA",
               "meta": {
-                "masa": "2:40–2:43 PM",
+                "masa": "2.40–2.43 petang",
                 "durasi": "3 minit",
                 "pengacara": "MC1",
-                "slaid": "Tiada slaid khusus (kekal Slaid 1)",
+                "slaid": "Tiada slaid khusus (kekal Slaid HTML 1; tiada muka PDF khusus)",
                 "avcue": "Mainkan audio Asmaulhusna yang telah disediakan."
               },
               "owner": "MC1",
@@ -746,10 +844,10 @@
               "id": "item-5",
               "heading": "ITEM 5 — NYANYIAN LAGU NEGERI SELANGOR",
               "meta": {
-                "masa": "2:43–2:46 PM",
+                "masa": "2.43–2.46 petang",
                 "durasi": "3 minit",
                 "pengacara": "MC1",
-                "slaid": "Tiada slaid khusus (kekal Slaid 1)",
+                "slaid": "Tiada slaid khusus (kekal Slaid HTML 1; tiada muka PDF khusus)",
                 "avcue": "Audio rasmi lagu Negeri Selangor."
               },
               "owner": "MC1",
@@ -757,12 +855,12 @@
                 {
                   "t": "p",
                   "mc": "NEUTRAL",
-                  "text": "`[SAHKAN URUTAN LAGU]`"
+                  "text": "**Urutan disahkan (PDF muka 5):** Selawat Nabi → Asmaulhusna → Lagu Negeri Selangor → Negaraku."
                 },
                 {
                   "t": "stage",
                   "mc": "MC1",
-                  "text": "**[ARAHAN PENTAS: MC1 meminta hadirin berdiri. Petugas memastikan audio yang digunakan ialah fail lagu yang betul. Urutan lagu perlu dimuktamadkan oleh Pengerusi Majlis sebelum hari program.]**",
+                  "text": "**[ARAHAN PENTAS: MC1 meminta hadirin berdiri. Petugas memastikan audio yang digunakan ialah fail lagu yang betul. Urutan lagu mengikut buku program muka 5: Selawat Nabi → Asmaulhusna → Lagu Negeri Selangor → Negaraku.]**",
                   "keep": false
                 },
                 {
@@ -807,10 +905,10 @@
               "id": "item-6",
               "heading": "ITEM 6 — NYANYIAN LAGU NEGARAKU",
               "meta": {
-                "masa": "2:46–2:49 PM",
+                "masa": "2.46–2.49 petang",
                 "durasi": "3 minit",
                 "pengacara": "MC1",
-                "slaid": "Tiada slaid khusus (kekal Slaid 1)",
+                "slaid": "Tiada slaid khusus (kekal Slaid HTML 1; tiada muka PDF khusus)",
                 "avcue": "Audio rasmi lagu Negaraku."
               },
               "owner": "MC1",
@@ -818,7 +916,7 @@
                 {
                   "t": "p",
                   "mc": "NEUTRAL",
-                  "text": "`[SAHKAN URUTAN LAGU]`"
+                  "text": "**Urutan disahkan (PDF muka 5):** Selawat Nabi → Asmaulhusna → Lagu Negeri Selangor → Negaraku."
                 },
                 {
                   "t": "stage",
@@ -868,10 +966,10 @@
               "id": "item-7",
               "heading": "ITEM 7 — UCAPAN ALUAN PENGERUSI MAJLIS DAN BACAAN DOA",
               "meta": {
-                "masa": "2:49–2:57 PM",
+                "masa": "2.49–2.57 petang",
                 "durasi": "8 minit",
                 "pengacara": "MC1 dan MC2",
-                "slaid": "Tiada slaid khusus (kekal Slaid 1)",
+                "slaid": "Tiada slaid khusus (kekal Slaid HTML 1; tiada muka PDF khusus)",
                 "avcue": "Mikrofon untuk Pengerusi Majlis dan mikrofon pembaca doa."
               },
               "owner": "MC1+MC2",
@@ -962,10 +1060,10 @@
               "id": "item-8",
               "heading": "ITEM 8 — BACAAN AYAT SUCI AL-QURAN",
               "meta": {
-                "masa": "2:57–3:02 PM",
+                "masa": "2.57–3.02 petang",
                 "durasi": "5 minit",
                 "pengacara": "MC1",
-                "slaid": "Tiada slaid khusus (kekal Slaid 1)",
+                "slaid": "Tiada slaid khusus (kekal Slaid HTML 1; tiada muka PDF khusus)",
                 "avcue": "Mikrofon bacaan Al-Quran dan audio sokongan jika diperlukan."
               },
               "owner": "MC1",
@@ -1019,18 +1117,18 @@
               "id": "item-9",
               "heading": "ITEM 9 — UCAPAN KETUA GURU",
               "meta": {
-                "masa": "3:02–3:10 PM",
+                "masa": "3.02–3.10 petang",
                 "durasi": "8 minit",
                 "pengacara": "MC1",
-                "slaid": "2 — Kata aluan Ketua Guru",
-                "avcue": "Paparkan slaid 2. Sediakan mikrofon ucapan."
+                "slaid": "Muka PDF 2 → Slaid HTML 3 — Kata aluan Ketua Guru",
+                "avcue": "Paparkan muka PDF 2 (Slaid HTML 3). Sediakan mikrofon ucapan."
               },
               "owner": "MC1",
               "blocks": [
                 {
                   "t": "stage",
                   "mc": "MC1",
-                  "text": "**[ARAHAN PENTAS: Unit multimedia memaparkan slaid 2. Pastikan Ustazah Mufidah binti Masroni bersedia untuk menyampaikan ucapan.]**",
+                  "text": "**[ARAHAN PENTAS: Unit multimedia memaparkan muka PDF 2 (Slaid HTML 3). Pastikan Ustazah Mufidah binti Masroni bersedia untuk menyampaikan ucapan.]**",
                   "keep": false
                 },
                 {
@@ -1075,10 +1173,10 @@
               "id": "item-10",
               "heading": "ITEM 10 — UCAPAN PENGERUSI JPS",
               "meta": {
-                "masa": "3:10–3:18 PM",
+                "masa": "3.10–3.18 petang",
                 "durasi": "8 minit",
                 "pengacara": "MC1",
-                "slaid": "Tiada slaid khusus (kekal Slaid 1)",
+                "slaid": "Tiada slaid khusus (kekal Slaid HTML 1; tiada muka PDF khusus)",
                 "avcue": "Mikrofon ucapan."
               },
               "owner": "MC1",
@@ -1144,10 +1242,10 @@
               "id": "item-11",
               "heading": "ITEM 11 — UCAPAN PERASMIAN",
               "meta": {
-                "masa": "3:18–3:26 PM",
+                "masa": "3.18–3.26 petang",
                 "durasi": "8 minit",
                 "pengacara": "MC2",
-                "slaid": "Tiada slaid khusus (kekal Slaid 1)",
+                "slaid": "Tiada slaid khusus (kekal Slaid HTML 1; tiada muka PDF khusus)",
                 "avcue": "Mikrofon perasmi."
               },
               "owner": "MC2",
@@ -1205,10 +1303,10 @@
               "id": "item-12",
               "heading": "ITEM 12 — TAYANGAN VIDEO",
               "meta": {
-                "masa": "3:26–3:30 PM",
+                "masa": "3.26–3.30 petang",
                 "durasi": "4 minit",
                 "pengacara": "MC2",
-                "slaid": "Tiada slaid khusus (kekal Slaid 1)",
+                "slaid": "Tiada slaid khusus (kekal Slaid HTML 1; tiada muka PDF khusus)",
                 "avcue": "Projektor, sistem audio dan fail video yang telah disahkan. Tajuk video: `[TAJUK VIDEO: SAHKAN]`."
               },
               "owner": "MC2",
@@ -1238,7 +1336,7 @@
                 {
                   "t": "stage",
                   "mc": "MC2",
-                  "text": "**[ARAHAN PENTAS: Setelah video selesai, unit multimedia menghentikan tayangan dan mengembalikan paparan kepada slaid 8 (pembuka Anugerah Khidmat Bakti).]**",
+                  "text": "**[ARAHAN PENTAS: Setelah video selesai, unit multimedia menghentikan tayangan dan mengembalikan paparan kepada muka PDF 8 (Slaid HTML 10; pembuka Anugerah Khidmat Bakti).]**",
                   "keep": false
                 },
                 {
@@ -1255,15 +1353,130 @@
                   "t": "handoffnote",
                   "mc": "NEUTRAL",
                   "text": "**Peralihan:** Saya, MC2, akan meneruskan pengacaraan bagi **Item 13 — Penyampaian Hadiah Anugerah Khidmat Bakti**."
-                },
-                {
-                  "t": "end",
-                  "mc": "NEUTRAL",
-                  "text": "**TAMAT FAIL 1/5.** Bersambung ke `Skrip-Pengacara-Majlis-2.md` (Item 13 — Anugerah Khidmat Bakti)."
                 }
               ]
             }
           ]
+        },
+        {
+          "id": "peta-muka-pdf-slaid-html",
+          "no": "G",
+          "title": "G. PEMETAAN MUKA PDF → SLAID HTML (28)",
+          "blocks": [
+            {
+              "t": "p",
+              "mc": "NEUTRAL",
+              "text": "**Nota:** Semua nombor \"Slaid\" dalam lima fail skrip merujuk **muka PDF buku program `APRESIASI EDISI 20266.pdf` (42 m/s)**, bukan nombor slaid deck HTML. Deck HTML semasa mempunyai 28 slaid. Jadual ini memetakan muka PDF kepada slaid HTML berdasarkan `data/slides.json`; ia bukan nombor slaid HTML."
+            },
+            {
+              "t": "table",
+              "mc": "NEUTRAL",
+              "header": [
+                "Muka PDF",
+                "Kandungan",
+                "Slaid HTML"
+              ],
+              "rows": [
+                [
+                  "1",
+                  "Kulit",
+                  "1"
+                ],
+                [
+                  "2",
+                  "Kata aluan Ketua Guru",
+                  "3"
+                ],
+                [
+                  "3",
+                  "Kata aluan Ketua Murid",
+                  "4"
+                ],
+                [
+                  "4",
+                  "Barisan pentadbir & guru",
+                  "5"
+                ],
+                [
+                  "5",
+                  "Aturcara majlis",
+                  "6–7"
+                ],
+                [
+                  "6 / 7",
+                  "Jawatankuasa induk / pelaksana",
+                  "8 / 9"
+                ],
+                [
+                  "8–12",
+                  "Anugerah Khidmat Bakti: Pengawas",
+                  "10–12"
+                ],
+                [
+                  "13–15",
+                  "Ketua Kelas & Penolong",
+                  "13"
+                ],
+                [
+                  "16–18",
+                  "Ketua Kebersihan & Penolong",
+                  "14"
+                ],
+                [
+                  "19–22",
+                  "Cemerlang Inspirasi Akademik",
+                  "15–17"
+                ],
+                [
+                  "23–24",
+                  "Dedikasi Kehadiran Terbaik",
+                  "18"
+                ],
+                [
+                  "25–26",
+                  "Inspirasi PBD Terbaik",
+                  "19"
+                ],
+                [
+                  "27–28",
+                  "Cemerlang UPKK 2025",
+                  "20"
+                ],
+                [
+                  "29–31",
+                  "PSRA 2026 (Mumtaz, Jayyid Jiddan)",
+                  "21"
+                ],
+                [
+                  "32–33",
+                  "Bintang Kokurikulum",
+                  "22"
+                ],
+                [
+                  "34–38",
+                  "Anugerah Khas & Tokoh (4 tokoh)",
+                  "23–24"
+                ],
+                [
+                  "39–41",
+                  "Graduasi Tahun 6 (pembuka, lelaki, perempuan)",
+                  "25–27"
+                ],
+                [
+                  "42",
+                  "Sekalung Penghargaan",
+                  "28"
+                ]
+              ],
+              "rowMc": []
+            },
+            {
+              "t": "end",
+              "mc": "NEUTRAL",
+              "text": "**TAMAT FAIL 1/5.** Bersambung ke `Skrip-Pengacara-Majlis-2.md` (Item 13 — Anugerah Khidmat Bakti)."
+            }
+          ],
+          "segments": []
         }
       ]
     },
@@ -1281,16 +1494,24 @@
           "id": "skrip-penuh",
           "no": "B",
           "title": "SKRIP PENUH (SAMBUNGAN)",
-          "blocks": [],
+          "blocks": [
+            {
+              "t": "quote",
+              "mc": "NEUTRAL",
+              "paras": [
+                "**Nota rujukan slaid:** Semua nombor \"Slaid\" dalam fail ini merujuk **muka PDF buku program `APRESIASI EDISI 20266.pdf` (42 m/s)**, bukan nombor slaid deck HTML. Padanan **Slaid HTML (28 slaid)** ada dalam jadual di hujung `Skrip-Pengacara-Majlis-1.md`."
+              ]
+            }
+          ],
           "segments": [
             {
               "id": "item-13",
               "heading": "ITEM 13 — PENYAMPAIAN HADIAH ANUGERAH KHIDMAT BAKTI",
               "meta": {
-                "masa": "3:30–3:50 PM",
+                "masa": "3.30–3.50 petang",
                 "durasi": "20 minit `[CADANGAN]`",
                 "pengacara": "MC2",
-                "slaid": "8–18",
+                "slaid": "Muka PDF 8–18 → Slaid HTML 10–14",
                 "avcue": "Paparan kategori anugerah, senarai nama penerima, mikrofon dan muzik latar jika diperlukan."
               },
               "owner": "MC2",
@@ -1310,7 +1531,7 @@
                 {
                   "t": "slide",
                   "mc": "NEUTRAL",
-                  "text": "**Slaid 8 — Pembuka: Khidmat Bakti Kepimpinan (Pengawas)**"
+                  "text": "**Slaid 8 (Muka PDF) — Pembuka: Khidmat Bakti Kepimpinan (Pengawas)**"
                 },
                 {
                   "t": "speech",
@@ -1343,7 +1564,7 @@
                 {
                   "t": "slide",
                   "mc": "NEUTRAL",
-                  "text": "**Slaid 9 — Pengawas 3 Mumtaz**"
+                  "text": "**Slaid 9 (Muka PDF) — Pengawas 3 Mumtaz**"
                 },
                 {
                   "t": "speech",
@@ -1385,7 +1606,7 @@
                 {
                   "t": "slide",
                   "mc": "NEUTRAL",
-                  "text": "**Slaid 10 — Pengawas 4 Imtiyaz**"
+                  "text": "**Slaid 10 (Muka PDF) — Pengawas 4 Imtiyaz**"
                 },
                 {
                   "t": "speech",
@@ -1427,7 +1648,7 @@
                 {
                   "t": "slide",
                   "mc": "NEUTRAL",
-                  "text": "**Slaid 11 — Pengawas 5 Imtiyaz**"
+                  "text": "**Slaid 11 (Muka PDF) — Pengawas 5 Imtiyaz**"
                 },
                 {
                   "t": "speech",
@@ -1468,7 +1689,7 @@
                 {
                   "t": "slide",
                   "mc": "NEUTRAL",
-                  "text": "**Slaid 12 — Pengawas 6 Imtiyaz**"
+                  "text": "**Slaid 12 (Muka PDF) — Pengawas 6 Imtiyaz**"
                 },
                 {
                   "t": "speech",
@@ -1531,7 +1752,7 @@
                 {
                   "t": "slide",
                   "mc": "NEUTRAL",
-                  "text": "**Slaid 13 — Pembuka: Ketua Kelas dan Penolong**"
+                  "text": "**Slaid 13 (Muka PDF) — Pembuka: Ketua Kelas dan Penolong**"
                 },
                 {
                   "t": "speech",
@@ -1556,7 +1777,7 @@
                 {
                   "t": "slide",
                   "mc": "NEUTRAL",
-                  "text": "**Slaid 14 — Ketua Kelas dan Penolong Ketua Kelas (1–3 Mumtaz)**"
+                  "text": "**Slaid 14 (Muka PDF) — Ketua Kelas dan Penolong Ketua Kelas (1–3 Mumtaz)**"
                 },
                 {
                   "t": "speech",
@@ -1627,7 +1848,7 @@
                 {
                   "t": "slide",
                   "mc": "NEUTRAL",
-                  "text": "**Slaid 15 — Ketua Kelas dan Penolong Ketua Kelas (4–6 Imtiyaz)**"
+                  "text": "**Slaid 15 (Muka PDF) — Ketua Kelas dan Penolong Ketua Kelas (4–6 Imtiyaz)**"
                 },
                 {
                   "t": "speech",
@@ -1708,7 +1929,7 @@
                 {
                   "t": "slide",
                   "mc": "NEUTRAL",
-                  "text": "**Slaid 16 — Pembuka: Ketua Kebersihan dan Penolong**"
+                  "text": "**Slaid 16 (Muka PDF) — Pembuka: Ketua Kebersihan dan Penolong**"
                 },
                 {
                   "t": "speech",
@@ -1734,7 +1955,7 @@
                 {
                   "t": "slide",
                   "mc": "NEUTRAL",
-                  "text": "**Slaid 17 — Ketua Kebersihan dan Penolong (1–3 Mumtaz)**"
+                  "text": "**Slaid 17 (Muka PDF) — Ketua Kebersihan dan Penolong (1–3 Mumtaz)**"
                 },
                 {
                   "t": "speech",
@@ -1805,7 +2026,7 @@
                 {
                   "t": "slide",
                   "mc": "NEUTRAL",
-                  "text": "**Slaid 18 — Ketua Kebersihan dan Penolong (4–6 Imtiyaz)**"
+                  "text": "**Slaid 18 (Muka PDF) — Ketua Kebersihan dan Penolong (4–6 Imtiyaz)**"
                 },
                 {
                   "t": "speech",
@@ -1875,7 +2096,7 @@
                 {
                   "t": "stage",
                   "mc": "MC2",
-                  "text": "**[ARAHAN PENTAS: Berikan ruang kepada semua penerima terakhir untuk turun dari pentas. Petugas hadiah membuat semakan bahawa semua hadiah telah diserahkan. Unit multimedia bersedia menukar paparan kepada slaid 19.]**",
+                  "text": "**[ARAHAN PENTAS: Berikan ruang kepada semua penerima terakhir untuk turun dari pentas. Petugas hadiah membuat semakan bahawa semua hadiah telah diserahkan. Unit multimedia bersedia menukar paparan kepada muka PDF 19 (Slaid HTML 15).]**",
                   "keep": false
                 },
                 {
@@ -1897,7 +2118,7 @@
                 {
                   "t": "stage",
                   "mc": "MC2",
-                  "text": "**[ARAHAN PENTAS: MC2 kekal sebagai pengacara. Unit multimedia memaparkan slaid 19. Penyampai hadiah bersedia mengikut kategori seterusnya.]**",
+                  "text": "**[ARAHAN PENTAS: MC2 kekal sebagai pengacara. Unit multimedia memaparkan muka PDF 19 (Slaid HTML 15). Penyampai hadiah bersedia mengikut kategori seterusnya.]**",
                   "keep": false
                 },
                 {
@@ -1937,16 +2158,24 @@
           "id": "skrip-penuh",
           "no": "B",
           "title": "SKRIP PENUH (SAMBUNGAN)",
-          "blocks": [],
+          "blocks": [
+            {
+              "t": "quote",
+              "mc": "NEUTRAL",
+              "paras": [
+                "**Nota rujukan slaid:** Semua nombor \"Slaid\" dalam fail ini merujuk **muka PDF buku program `APRESIASI EDISI 20266.pdf` (42 m/s)**, bukan nombor slaid deck HTML. Padanan **Slaid HTML (28 slaid)** ada dalam jadual di hujung `Skrip-Pengacara-Majlis-1.md`."
+              ]
+            }
+          ],
           "segments": [
             {
               "id": "item-14",
               "heading": "ITEM 14 — PENYAMPAIAN HADIAH ANUGERAH INSPIRASI KECEMERLANGAN",
               "meta": {
-                "masa": "3:50–4:17 PM",
+                "masa": "3.50–4.17 petang",
                 "durasi": "27 minit `[CADANGAN]`",
                 "pengacara": "MC2",
-                "slaid": "19–33",
+                "slaid": "Muka PDF 19–33 → Slaid HTML 15–22",
                 "avcue": "Paparan kategori, senarai penerima, pencapaian akademik dan kokurikulum, mikrofon serta muzik latar jika diperlukan."
               },
               "owner": "MC2",
@@ -1954,7 +2183,7 @@
                 {
                   "t": "stage",
                   "mc": "MC2",
-                  "text": "**[ARAHAN PENTAS: MC2 kekal di rostrum. Unit multimedia bersedia dengan slaid 19. Penyampai hadiah dan petugas hadiah membuat persediaan mengikut kategori. Pastikan semua nama penerima tersedia.]**",
+                  "text": "**[ARAHAN PENTAS: MC2 kekal di rostrum. Unit multimedia bersedia dengan muka PDF 19 (Slaid HTML 15). Penyampai hadiah dan petugas hadiah membuat persediaan mengikut kategori. Pastikan semua nama penerima tersedia.]**",
                   "keep": false
                 },
                 {
@@ -1966,7 +2195,7 @@
                 {
                   "t": "slide",
                   "mc": "NEUTRAL",
-                  "text": "**Slaid 19 — Pembuka: Cemerlang Inspirasi Akademik**"
+                  "text": "**Slaid 19 (Muka PDF) — Pembuka: Cemerlang Inspirasi Akademik**"
                 },
                 {
                   "t": "speech",
@@ -1982,7 +2211,7 @@
                 {
                   "t": "stage",
                   "mc": "MC2",
-                  "text": "**[ARAHAN PENTAS: Paparkan slaid 19. Penyampai hadiah mengambil tempat.]**",
+                  "text": "**[ARAHAN PENTAS: Paparkan muka PDF 19 (Slaid HTML 15). Penyampai hadiah mengambil tempat.]**",
                   "keep": false
                 },
                 {
@@ -2004,7 +2233,7 @@
                 {
                   "t": "slide",
                   "mc": "NEUTRAL",
-                  "text": "**Slaid 20 — Kelas 1 Mumtaz dan 2 Mumtaz**"
+                  "text": "**Slaid 20 (Muka PDF) — Kelas 1 Mumtaz dan 2 Mumtaz**"
                 },
                 {
                   "t": "speech",
@@ -2063,7 +2292,7 @@
                 {
                   "t": "slide",
                   "mc": "NEUTRAL",
-                  "text": "**Slaid 21 — Kelas 3 Mumtaz dan 4 Imtiyaz**"
+                  "text": "**Slaid 21 (Muka PDF) — Kelas 3 Mumtaz dan 4 Imtiyaz**"
                 },
                 {
                   "t": "speech",
@@ -2120,7 +2349,7 @@
                 {
                   "t": "slide",
                   "mc": "NEUTRAL",
-                  "text": "**Slaid 22 — Kelas 5 Imtiyaz dan 6 Imtiyaz**"
+                  "text": "**Slaid 22 (Muka PDF) — Kelas 5 Imtiyaz dan 6 Imtiyaz**"
                 },
                 {
                   "t": "speech",
@@ -2183,12 +2412,12 @@
                 {
                   "t": "slide",
                   "mc": "NEUTRAL",
-                  "text": "**Slaid 23–24 — Dedikasi Kehadiran Terbaik**"
+                  "text": "**Slaid 23–24 (Muka PDF) — Dedikasi Kehadiran Terbaik**"
                 },
                 {
                   "t": "stage",
                   "mc": "MC2",
-                  "text": "**[ARAHAN PENTAS: Unit multimedia memaparkan slaid 23 (pembuka) dan slaid 24 (penerima). Petugas hadiah bersedia.]**",
+                  "text": "**[ARAHAN PENTAS: Unit multimedia memaparkan muka PDF 23–24 (Slaid HTML 18). Petugas hadiah bersedia.]**",
                   "keep": false
                 },
                 {
@@ -2241,12 +2470,12 @@
                 {
                   "t": "slide",
                   "mc": "NEUTRAL",
-                  "text": "**Slaid 25–26 — Inspirasi PBD Terbaik**"
+                  "text": "**Slaid 25–26 (Muka PDF) — Inspirasi PBD Terbaik**"
                 },
                 {
                   "t": "stage",
                   "mc": "MC2",
-                  "text": "**[ARAHAN PENTAS: Unit multimedia memaparkan slaid 25 (pembuka) dan slaid 26 (penerima). Penyampai hadiah bersedia.]**",
+                  "text": "**[ARAHAN PENTAS: Unit multimedia memaparkan muka PDF 25–26 (Slaid HTML 19). Penyampai hadiah bersedia.]**",
                   "keep": false
                 },
                 {
@@ -2298,12 +2527,12 @@
                 {
                   "t": "slide",
                   "mc": "NEUTRAL",
-                  "text": "**Slaid 27–28 — Cemerlang UPKK 2025**"
+                  "text": "**Slaid 27–28 (Muka PDF) — Cemerlang UPKK 2025**"
                 },
                 {
                   "t": "stage",
                   "mc": "MC2",
-                  "text": "**[ARAHAN PENTAS: Unit multimedia memaparkan slaid 27 (pembuka) dan slaid 28 (penerima). Pastikan hadiah disusun mengikut pencapaian.]**",
+                  "text": "**[ARAHAN PENTAS: Unit multimedia memaparkan muka PDF 27–28 (Slaid HTML 20). Pastikan hadiah disusun mengikut pencapaian.]**",
                   "keep": false
                 },
                 {
@@ -2391,12 +2620,12 @@
                 {
                   "t": "slide",
                   "mc": "NEUTRAL",
-                  "text": "**Slaid 29–30 — Cemerlang PSRA 2026 (Mumtaz PSRA)**"
+                  "text": "**Slaid 29–30 (Muka PDF) — Cemerlang PSRA 2026 (Mumtaz PSRA)**"
                 },
                 {
                   "t": "stage",
                   "mc": "MC2",
-                  "text": "**[ARAHAN PENTAS: Unit multimedia memaparkan slaid 29 (pembuka) dan slaid 30 (Mumtaz PSRA). Pastikan kategori Mumtaz PSRA 2026 dipaparkan.]**",
+                  "text": "**[ARAHAN PENTAS: Unit multimedia memaparkan muka PDF 29–30 (Slaid HTML 21). Pastikan kategori Mumtaz PSRA 2026 dipaparkan.]**",
                   "keep": false
                 },
                 {
@@ -2444,12 +2673,12 @@
                 {
                   "t": "slide",
                   "mc": "NEUTRAL",
-                  "text": "**Slaid 31 — Jayyid Jiddan PSRA 2026**"
+                  "text": "**Slaid 31 (Muka PDF) — Jayyid Jiddan PSRA 2026**"
                 },
                 {
                   "t": "stage",
                   "mc": "MC2",
-                  "text": "**[ARAHAN PENTAS: Unit multimedia memaparkan slaid 31. Pastikan tajuk kategori Jayyid Jiddan PSRA 2026 dipaparkan.]**",
+                  "text": "**[ARAHAN PENTAS: Unit multimedia memaparkan muka PDF 31 (Slaid HTML 21). Pastikan tajuk kategori Jayyid Jiddan PSRA 2026 dipaparkan.]**",
                   "keep": false
                 },
                 {
@@ -2509,12 +2738,12 @@
                 {
                   "t": "slide",
                   "mc": "NEUTRAL",
-                  "text": "**Slaid 32–33 — Bintang Kokurikulum**"
+                  "text": "**Slaid 32–33 (Muka PDF) — Bintang Kokurikulum**"
                 },
                 {
                   "t": "stage",
                   "mc": "MC2",
-                  "text": "**[ARAHAN PENTAS: Unit multimedia memaparkan slaid 32 (pembuka) dan slaid 33 (penerima). Petugas hadiah menyediakan hadiah mengikut urutan penerima.]**",
+                  "text": "**[ARAHAN PENTAS: Unit multimedia memaparkan muka PDF 32–33 (Slaid HTML 22). Petugas hadiah menyediakan hadiah mengikut urutan penerima.]**",
                   "keep": false
                 },
                 {
@@ -2586,7 +2815,7 @@
                 {
                   "t": "stage",
                   "mc": "MC2",
-                  "text": "**[ARAHAN PENTAS: Unit hadiah memastikan semua hadiah telah diserahkan. Unit multimedia bersedia menukar paparan daripada slaid 33 kepada paparan persembahan murid (tiada slaid khusus; kekal pada slaid terakhir atau kembali ke slaid 1 `[SAHKAN]`). MC2 menyelesaikan blok pengacaraan.]**",
+                  "text": "**[ARAHAN PENTAS: Unit hadiah memastikan semua hadiah telah diserahkan. Unit multimedia bersedia menukar paparan daripada muka PDF 33 (Slaid HTML 22) kepada paparan persembahan murid (tiada slaid khusus; kekal pada Slaid HTML 22 atau kembali ke Slaid HTML 1 `[SAHKAN]`). MC2 menyelesaikan blok pengacaraan.]**",
                   "keep": false
                 },
                 {
@@ -2644,16 +2873,24 @@
           "id": "skrip-penuh",
           "no": "B",
           "title": "SKRIP PENUH (SAMBUNGAN)",
-          "blocks": [],
+          "blocks": [
+            {
+              "t": "quote",
+              "mc": "NEUTRAL",
+              "paras": [
+                "**Nota rujukan slaid:** Semua nombor \"Slaid\" dalam fail ini merujuk **muka PDF buku program `APRESIASI EDISI 20266.pdf` (42 m/s)**, bukan nombor slaid deck HTML. Padanan **Slaid HTML (28 slaid)** ada dalam jadual di hujung `Skrip-Pengacara-Majlis-1.md`."
+              ]
+            }
+          ],
           "segments": [
             {
               "id": "item-15",
               "heading": "ITEM 15 — PERSEMBAHAN MURID",
               "meta": {
-                "masa": "4:17–4:22 PM",
+                "masa": "4.17–4.22 petang",
                 "durasi": "5 minit `[CADANGAN]`",
                 "pengacara": "MC1",
-                "slaid": "Tiada slaid khusus (kekal slaid terakhir atau kembali ke Slaid 1 `[SAHKAN]`)",
+                "slaid": "Tiada slaid khusus (kekal Slaid HTML 27 atau kembali ke Slaid HTML 1; tiada muka PDF khusus) `[SAHKAN]`",
                 "avcue": "Mikrofon, sistem audio, muzik iringan dan paparan persembahan."
               },
               "owner": "MC1",
@@ -2727,7 +2964,7 @@
                 {
                   "t": "stage",
                   "mc": "MC1",
-                  "text": "**[ARAHAN PENTAS: Pastikan pentas dikosongkan. Unit multimedia memaparkan slaid 34 (pembuka Anugerah Khas & Tokoh).]**",
+                  "text": "**[ARAHAN PENTAS: Pastikan pentas dikosongkan. Unit multimedia memaparkan muka PDF 34 (Slaid HTML 23; pembuka Anugerah Khas & Tokoh).]**",
                   "keep": false
                 },
                 {
@@ -2741,10 +2978,10 @@
               "id": "item-16",
               "heading": "ITEM 16 — PENYAMPAIAN ANUGERAH KHAS TOKOH",
               "meta": {
-                "masa": "4:22–4:32 PM",
+                "masa": "4.22–4.32 petang",
                 "durasi": "10 minit `[CADANGAN]`",
                 "pengacara": "MC1",
-                "slaid": "34–38",
+                "slaid": "Muka PDF 34–38 → Slaid HTML 23–24",
                 "avcue": "Paparan kategori tokoh, nama penerima, mikrofon dan persediaan penyampaian hadiah."
               },
               "owner": "MC1",
@@ -2752,7 +2989,7 @@
                 {
                   "t": "stage",
                   "mc": "MC1",
-                  "text": "**[ARAHAN PENTAS: MC1 berada di rostrum. Unit multimedia bersedia memaparkan slaid 34–38 mengikut kategori. Petugas hadiah menyediakan hadiah untuk empat kategori tokoh. Penyampai hadiah perlu disahkan.]**",
+                  "text": "**[ARAHAN PENTAS: MC1 berada di rostrum. Unit multimedia bersedia memaparkan muka PDF 34–38 (Slaid HTML 23–24) mengikut kategori. Petugas hadiah menyediakan hadiah untuk empat kategori tokoh. Penyampai hadiah perlu disahkan.]**",
                   "keep": false
                 },
                 {
@@ -2764,7 +3001,7 @@
                 {
                   "t": "slide",
                   "mc": "NEUTRAL",
-                  "text": "**Slaid 34 — Pembuka: Anugerah Khas & Tokoh**"
+                  "text": "**Slaid 34 (Muka PDF) — Pembuka: Anugerah Khas & Tokoh**"
                 },
                 {
                   "t": "speech",
@@ -2780,7 +3017,7 @@
                 {
                   "t": "stage",
                   "mc": "MC1",
-                  "text": "**[ARAHAN PENTAS: Unit multimedia memaparkan slaid 34.]**",
+                  "text": "**[ARAHAN PENTAS: Unit multimedia memaparkan muka PDF 34 (Slaid HTML 23).]**",
                   "keep": false
                 },
                 {
@@ -2792,7 +3029,7 @@
                 {
                   "t": "slide",
                   "mc": "NEUTRAL",
-                  "text": "**Slaid 35 — Tokoh Akademik**"
+                  "text": "**Slaid 35 (Muka PDF) — Tokoh Akademik**"
                 },
                 {
                   "t": "p",
@@ -2834,7 +3071,7 @@
                 {
                   "t": "slide",
                   "mc": "NEUTRAL",
-                  "text": "**Slaid 36 — Tokoh Kokurikulum**"
+                  "text": "**Slaid 36 (Muka PDF) — Tokoh Kokurikulum**"
                 },
                 {
                   "t": "p",
@@ -2877,7 +3114,7 @@
                 {
                   "t": "slide",
                   "mc": "NEUTRAL",
-                  "text": "**Slaid 37 — Tokoh Kepimpinan**"
+                  "text": "**Slaid 37 (Muka PDF) — Tokoh Kepimpinan**"
                 },
                 {
                   "t": "p",
@@ -2919,7 +3156,7 @@
                 {
                   "t": "slide",
                   "mc": "NEUTRAL",
-                  "text": "**Slaid 38 — Tokoh Sahsiah**"
+                  "text": "**Slaid 38 (Muka PDF) — Tokoh Sahsiah**"
                 },
                 {
                   "t": "p",
@@ -2993,7 +3230,7 @@
                 {
                   "t": "stage",
                   "mc": "MC1",
-                  "text": "**[ARAHAN PENTAS: MC1 berundur daripada rostrum. MC2 mengambil tempat. Unit multimedia memaparkan slaid 39 (pembuka Majlis Graduasi Tahun 6).]**",
+                  "text": "**[ARAHAN PENTAS: MC1 berundur daripada rostrum. MC2 mengambil tempat. Unit multimedia memaparkan muka PDF 39 (Slaid HTML 25; pembuka Majlis Graduasi Tahun 6).]**",
                   "keep": false
                 }
               ]
@@ -3002,10 +3239,10 @@
               "id": "item-17",
               "heading": "ITEM 17 — PENYAMPAIAN SIJIL GRADUASI TAHUN 6",
               "meta": {
-                "masa": "4:32–4:52 PM",
+                "masa": "4.32–4.52 petang",
                 "durasi": "20 minit `[CADANGAN]`",
                 "pengacara": "MC2",
-                "slaid": "39–41 (39 pembuka; 40 murid lelaki; 41 murid perempuan)",
+                "slaid": "Muka PDF 39–41 → Slaid HTML 25–27 (39 pembuka; 40 murid lelaki; 41 murid perempuan)",
                 "avcue": "Paparan senarai graduan, mikrofon, muzik latar jika disahkan, sijil graduasi dan persediaan fotografi."
               },
               "owner": "MC2",
@@ -3025,7 +3262,7 @@
                 {
                   "t": "slide",
                   "mc": "NEUTRAL",
-                  "text": "**Slaid 39 — Pembuka: Majlis Graduasi Tahun 6**"
+                  "text": "**Slaid 39 (Muka PDF) — Pembuka: Majlis Graduasi Tahun 6**"
                 },
                 {
                   "t": "speech",
@@ -3043,7 +3280,7 @@
                 {
                   "t": "stage",
                   "mc": "MC2",
-                  "text": "**[ARAHAN PENTAS: Penyampai sijil mengambil tempat. Petugas graduasi bersedia mengikut senarai panggilan. Unit multimedia memaparkan slaid 39.]**",
+                  "text": "**[ARAHAN PENTAS: Penyampai sijil mengambil tempat. Petugas graduasi bersedia mengikut senarai panggilan. Unit multimedia memaparkan muka PDF 39 (Slaid HTML 25).]**",
                   "keep": false
                 },
                 {
@@ -3055,12 +3292,12 @@
                 {
                   "t": "slide",
                   "mc": "NEUTRAL",
-                  "text": "**Slaid 40 — Murid Lelaki**"
+                  "text": "**Slaid 40 (Muka PDF) — Murid Lelaki**"
                 },
                 {
                   "t": "stage",
                   "mc": "MC2",
-                  "text": "**[ARAHAN PENTAS: Unit multimedia menukar paparan kepada slaid 40 sebelum graduan pertama dipanggil.]**",
+                  "text": "**[ARAHAN PENTAS: Unit multimedia menukar paparan kepada muka PDF 40 (Slaid HTML 26) sebelum graduan pertama dipanggil.]**",
                   "keep": false
                 },
                 {
@@ -3241,7 +3478,7 @@
                 {
                   "t": "stage",
                   "mc": "MC2",
-                  "text": "**[ARAHAN PENTAS: Unit multimedia menukar paparan kepada slaid 41 (murid perempuan). Petugas graduasi membuat persediaan untuk kumpulan seterusnya.]**",
+                  "text": "**[ARAHAN PENTAS: Unit multimedia menukar paparan kepada muka PDF 41 (Slaid HTML 27; murid perempuan). Petugas graduasi membuat persediaan untuk kumpulan seterusnya.]**",
                   "keep": false
                 },
                 {
@@ -3253,7 +3490,7 @@
                 {
                   "t": "slide",
                   "mc": "NEUTRAL",
-                  "text": "**Slaid 41 — Murid Perempuan**"
+                  "text": "**Slaid 41 (Muka PDF) — Murid Perempuan**"
                 },
                 {
                   "t": "speech",
@@ -3466,7 +3703,7 @@
                 {
                   "t": "stage",
                   "mc": "MC2",
-                  "text": "**[ARAHAN PENTAS: Selepas sesi fotografi, petugas membantu graduan turun dari pentas secara teratur. Unit multimedia memaparkan slaid 42.]**",
+                  "text": "**[ARAHAN PENTAS: Selepas sesi fotografi, petugas membantu graduan turun dari pentas secara teratur. Unit multimedia memaparkan muka PDF 42 (Slaid HTML 28).]**",
                   "keep": false
                 },
                 {
@@ -3480,10 +3717,10 @@
               "id": "item-18",
               "heading": "ITEM 18 — JAMUAN DAN BERSURAI",
               "meta": {
-                "masa": "4:52–5:00 PM",
+                "masa": "4.52–5.00 petang",
                 "durasi": "8 minit `[CADANGAN]`",
                 "pengacara": "MC2",
-                "slaid": "42 — Sekalung Penghargaan",
+                "slaid": "Muka PDF 42 → Slaid HTML 28 — Sekalung Penghargaan",
                 "avcue": "Paparan penghargaan, muzik latar jika diperlukan dan pengumuman jamuan."
               },
               "owner": "MC2",
@@ -3497,7 +3734,7 @@
                 {
                   "t": "stage",
                   "mc": "MC2",
-                  "text": "**[ARAHAN PENTAS: MC2 berada di rostrum. Pastikan semua tetamu dan graduan berada dalam keadaan teratur. Paparkan slaid 42 — Sekalung Penghargaan.]**",
+                  "text": "**[ARAHAN PENTAS: MC2 berada di rostrum. Pastikan semua tetamu dan graduan berada dalam keadaan teratur. Paparkan muka PDF 42 (Slaid HTML 28) — Sekalung Penghargaan.]**",
                   "keep": false
                 },
                 {
@@ -3605,8 +3842,8 @@
                       "Lengkap"
                     ],
                     [
-                      "Cue slaid 34–42",
-                      "Disediakan dan disemak dengan PPTX"
+                      "Cue muka PDF 34–42 (Slaid HTML 23–28)",
+                      "Disediakan dan disemak dengan buku program"
                     ]
                   ],
                   "rowMc": []
@@ -3638,6 +3875,13 @@
           "title": "KAD CUE MC1 DAN MC2",
           "blocks": [
             {
+              "t": "quote",
+              "mc": "NEUTRAL",
+              "paras": [
+                "**Nota rujukan slaid:** Semua nombor \"Slaid\" dalam fail ini merujuk **muka PDF buku program `APRESIASI EDISI 20266.pdf` (42 m/s)**, bukan nombor slaid deck HTML. Padanan **Slaid HTML (28 slaid)** ada dalam jadual di hujung `Skrip-Pengacara-Majlis-1.md`."
+              ]
+            },
+            {
               "t": "p",
               "mc": "NEUTRAL",
               "text": "Kad cue ini disediakan sebagai rujukan pantas ketika pengacara berada di rostrum. Pengacara boleh mencetak setiap kad secara berasingan."
@@ -3651,7 +3895,7 @@
             {
               "t": "p",
               "mc": "MC1",
-              "text": "**Nama:** Ustaz Muhamad Taqiyuddin bin Aminuddin ✓ *(disahkan)*"
+              "text": "**Nama:** Ustaz Muhammad Taqiyuddin bin Aminuddin ✓ *(disahkan)*"
             },
             {
               "t": "table",
@@ -3666,7 +3910,7 @@
               ],
               "rows": [
                 [
-                  "2:00 PM",
+                  "2.00 petang",
                   "Pra-majlis",
                   "Majlis akan bermula sebentar lagi.",
                   "Terima kasih atas kerjasama semua.",
@@ -3674,7 +3918,7 @@
                   "Ketibaan tetamu"
                 ],
                 [
-                  "2:30 PM",
+                  "2.30 petang",
                   "Item 1 — Ketibaan tetamu",
                   "Dimaklumkan bahawa tetamu jemputan khas telah tiba.",
                   "Dipersilakan mengambil tempat.",
@@ -3682,7 +3926,7 @@
                   "Isyarat urus setia"
                 ],
                 [
-                  "2:35 PM",
+                  "2.35 petang",
                   "Item 2 — Majlis bermula",
                   "Assalamualaikum warahmatullahi wabarakatuh.",
                   "Kita mulakan dengan Selawat Nabi.",
@@ -3690,7 +3934,7 @@
                   "Audio selawat"
                 ],
                 [
-                  "2:37 PM",
+                  "2.37 petang",
                   "Item 3 — Selawat Nabi",
                   "Marilah kita menghayati alunan Selawat Nabi.",
                   "Terima kasih.",
@@ -3698,7 +3942,7 @@
                   "Audio Asmaulhusna"
                 ],
                 [
-                  "2:40 PM",
+                  "2.40 petang",
                   "Item 4 — Asmaulhusna",
                   "Marilah kita menghayati alunan Asmaulhusna.",
                   "Terima kasih.",
@@ -3706,7 +3950,7 @@
                   "Audio lagu negeri"
                 ],
                 [
-                  "2:43 PM",
+                  "2.43 petang",
                   "Item 5 — Lagu Selangor",
                   "Hadirin diminta berdiri.",
                   "Kekal berdiri.",
@@ -3714,7 +3958,7 @@
                   "Audio Negaraku"
                 ],
                 [
-                  "2:46 PM",
+                  "2.46 petang",
                   "Item 6 — Negaraku",
                   "Dipersilakan menyanyikan lagu Negaraku.",
                   "Dipersilakan duduk.",
@@ -3722,7 +3966,7 @@
                   "Pengerusi Majlis"
                 ],
                 [
-                  "2:49 PM",
+                  "2.49 petang",
                   "Item 7 — Ucapan aluan dan doa",
                   "Dipersilakan Pengerusi Majlis.",
                   "Amin, amin ya Rabbal alamin.",
@@ -3730,15 +3974,15 @@
                   "Mikrofon doa"
                 ],
                 [
-                  "2:57 PM",
+                  "2.57 petang",
                   "Item 8 — Bacaan Al-Quran",
                   "Dipersilakan Adik Muhammad Sharill bin Saparang.",
                   "Terima kasih atas bacaan.",
                   "Item 9",
-                  "Slaid 2"
+                  "Muka PDF 2 (Slaid HTML 3)"
                 ],
                 [
-                  "3:02 PM",
+                  "3.02 petang",
                   "Item 9 — Ketua Guru",
                   "Dipersilakan Ustazah Mufidah binti Masroni.",
                   "Terima kasih atas ucapan.",
@@ -3746,7 +3990,7 @@
                   "Pengerusi JPS"
                 ],
                 [
-                  "3:10 PM",
+                  "3.10 petang",
                   "Item 10 — Pengerusi JPS",
                   "Dipersilakan Encik Shahrulrazi bin Hj. Omar.",
                   "Terima kasih atas ucapan.",
@@ -3754,7 +3998,7 @@
                   "Perasmi"
                 ],
                 [
-                  "4:17 PM",
+                  "4.17 petang",
                   "Item 15 — Persembahan murid",
                   "Majlis diteruskan dengan persembahan murid.",
                   "Terima kasih atas persembahan.",
@@ -3762,7 +4006,7 @@
                   "Penyampai Tokoh"
                 ],
                 [
-                  "4:22 PM",
+                  "4.22 petang",
                   "Item 16 — Anugerah Tokoh",
                   "Kini kita sampai kepada Anugerah Khas Tokoh.",
                   "Tahniah kepada semua penerima.",
@@ -3814,7 +4058,7 @@
               ],
               "rows": [
                 [
-                  "2:49 PM",
+                  "2.49 petang",
                   "Item 7 — Bacaan doa",
                   "Bismillahirrahmanirrahim. `[TEKS DOA: SAHKAN]`",
                   "Amin, amin ya Rabbal alamin.",
@@ -3822,7 +4066,7 @@
                   "Mikrofon doa"
                 ],
                 [
-                  "3:18 PM",
+                  "3.18 petang",
                   "Item 11 — Perasmian",
                   "Dipersilakan Tuan Kamarul Ariffin Abdul Samad.",
                   "Terima kasih atas ucapan perasmian.",
@@ -3830,7 +4074,7 @@
                   "Fail video"
                 ],
                 [
-                  "3:26 PM",
+                  "3.26 petang",
                   "Item 12 — Tayangan video",
                   "Majlis diteruskan dengan tayangan video.",
                   "Terima kasih kepada unit multimedia.",
@@ -3838,7 +4082,7 @@
                   "Hadiah Khidmat Bakti"
                 ],
                 [
-                  "3:30 PM",
+                  "3.30 petang",
                   "Item 13 — Khidmat Bakti",
                   "Majlis diteruskan dengan Anugerah Khidmat Bakti.",
                   "Tahniah kepada semua penerima.",
@@ -3846,7 +4090,7 @@
                   "Hadiah Inspirasi"
                 ],
                 [
-                  "3:50 PM",
+                  "3.50 petang",
                   "Item 14 — Inspirasi Kecemerlangan",
                   "Kita mulakan dengan Cemerlang Inspirasi Akademik.",
                   "Tahniah kepada semua penerima.",
@@ -3854,7 +4098,7 @@
                   "Persembahan"
                 ],
                 [
-                  "4:32 PM",
+                  "4.32 petang",
                   "Item 17 — Graduasi",
                   "Kini kita sampai kepada penyampaian sijil graduasi.",
                   "Tahniah kepada semua graduan.",
@@ -3862,7 +4106,7 @@
                   "Paparan penghargaan"
                 ],
                 [
-                  "4:52 PM",
+                  "4.52 petang",
                   "Item 18 — Jamuan",
                   "Para hadirin dijemput menikmati jamuan.",
                   "Sekian, terima kasih.",
@@ -4220,8 +4464,8 @@
               "group": "E1",
               "items": [
                 {
-                  "id": "E1-e02b4b938b",
-                  "text": "Fail slaid rasmi 42 slaid tersedia."
+                  "id": "E1-00ada82f84",
+                  "text": "Fail slaid rasmi 42 muka PDF / 28 slaid HTML tersedia."
                 },
                 {
                   "id": "E1-75501f7031",
@@ -4232,20 +4476,20 @@
                   "text": "Slaid kata aluan Ketua Guru disemak."
                 },
                 {
-                  "id": "E1-f8277ed7c6",
-                  "text": "Slaid kategori anugerah 8–38 disemak."
+                  "id": "E1-050b679335",
+                  "text": "Muka PDF kategori anugerah 8–38 (Slaid HTML 10–24) disemak."
                 },
                 {
-                  "id": "E1-9bf627c154",
-                  "text": "Slaid graduasi 39–41 disemak."
+                  "id": "E1-104a8d5c8f",
+                  "text": "Muka PDF graduasi 39–41 (Slaid HTML 25–27) disemak."
                 },
                 {
-                  "id": "E1-8edc681ae3",
-                  "text": "Slaid Sekalung Penghargaan 42 disemak."
+                  "id": "E1-5308e64a77",
+                  "text": "Muka PDF 42 / Slaid HTML 28 — Sekalung Penghargaan disemak."
                 },
                 {
-                  "id": "E1-ac2de8af02",
-                  "text": "Nombor slaid dibandingkan dengan fail PPTX asal."
+                  "id": "E1-b9d071ea21",
+                  "text": "Nombor muka PDF dibandingkan dengan buku program dan dipetakan kepada 28 Slaid HTML."
                 },
                 {
                   "id": "E1-01f91310c0",
@@ -4449,8 +4693,8 @@
                   "text": "Jurugambar rasmi disahkan."
                 },
                 {
-                  "id": "E1-fca93b8a72",
-                  "text": "`[SAHKAN: pengganti jurugambar kerana Ustaz Muhamad Taqiyuddin juga calon MC1]`"
+                  "id": "E1-053e076ba7",
+                  "text": "`[SAHKAN: pengganti jurugambar kerana Ustaz Muhammad Taqiyuddin juga calon MC1]`"
                 },
                 {
                   "id": "E1-e949211588",
@@ -4578,7 +4822,7 @@
               "rows": [
                 [
                   "1",
-                  "Nama sebenar MC1: Ustaz Muhamad Taqiyuddin bin Aminuddin",
+                  "Nama sebenar MC1: Ustaz Muhammad Taqiyuddin bin Aminuddin",
                   "B, C, E",
                   "Pengerusi JPS / Urus setia"
                 ],
@@ -4638,13 +4882,13 @@
                 ],
                 [
                   "11",
-                  "Paparan semasa segmen tanpa slaid khusus dalam PPTX (lagu, doa, bacaan Al-Quran, ucapan Pengerusi JPS, perasmian, video, persembahan); cadangan sementara: kekal Slaid 1",
+                  "Paparan semasa segmen tanpa slaid khusus dalam PPTX (lagu, doa, bacaan Al-Quran, ucapan Pengerusi JPS, perasmian, video, persembahan); cadangan sementara: kekal Slaid HTML 1",
                   "A, B, C, E",
                   "Unit Siaraya dan Multimedia"
                 ],
                 [
                   "12",
-                  "Keselarasan peta 42 slaid dengan PPTX: telah disemak terhadap `Copy_of_BP_APRESIASI_EDISI_7.pptx`; semak semula jika deck dikemas kini",
+                  "Keselarasan peta 42 muka PDF dengan Slaid HTML 28: telah disemak terhadap buku program; semak semula jika data slaid dikemas kini",
                   "A, B, E",
                   "Unit Siaraya dan Multimedia"
                 ],
@@ -4693,7 +4937,7 @@
                 [
                   "20",
                   "Kehadiran dan kedudukan ucapan wakil murid dalam aturcara",
-                  "F / Rujukan slaid 3",
+                  "F / Rujukan muka PDF 3 (Slaid HTML 4)",
                   "Pengerusi Majlis / Pihak pengurusan"
                 ],
                 [

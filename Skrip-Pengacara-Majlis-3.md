@@ -10,19 +10,21 @@ majlis: "Majlis Anugerah Kecemerlangan & Graduasi Tahun 2026"
 
 ## B. SKRIP PENUH (SAMBUNGAN)
 
+> **Nota rujukan slaid:** Semua nombor "Slaid" dalam fail ini merujuk **muka PDF buku program `APRESIASI EDISI 20266.pdf` (42 m/s)**, bukan nombor slaid deck HTML. Padanan **Slaid HTML (28 slaid)** ada dalam jadual di hujung `Skrip-Pengacara-Majlis-1.md`.
+
 ### ITEM 14 — PENYAMPAIAN HADIAH ANUGERAH INSPIRASI KECEMERLANGAN
 
-- **Masa:** 3:50–4:17 PM
+- **Masa:** 3.50–4.17 petang
 - **Durasi:** 27 minit `[CADANGAN]`
 - **Pengacara:** MC2
-- **Slaid:** 19–33
+- **Slaid:** Muka PDF 19–33 → Slaid HTML 15–22
 - **AV/Cue:** Paparan kategori, senarai penerima, pencapaian akademik dan kokurikulum, mikrofon serta muzik latar jika diperlukan.
 
-**[ARAHAN PENTAS: MC2 kekal di rostrum. Unit multimedia bersedia dengan slaid 19. Penyampai hadiah dan petugas hadiah membuat persediaan mengikut kategori. Pastikan semua nama penerima tersedia.]**
+**[ARAHAN PENTAS: MC2 kekal di rostrum. Unit multimedia bersedia dengan muka PDF 19 (Slaid HTML 15). Penyampai hadiah dan petugas hadiah membuat persediaan mengikut kategori. Pastikan semua nama penerima tersedia.]**
 
 #### 14.1 Pengenalan Anugerah Inspirasi Kecemerlangan
 
-**Slaid 19 — Pembuka: Cemerlang Inspirasi Akademik**
+**Slaid 19 (Muka PDF) — Pembuka: Cemerlang Inspirasi Akademik**
 
 **MC2:**
 
@@ -34,7 +36,7 @@ Anugerah ini merupakan pengiktirafan terhadap usaha, komitmen dan pencapaian mur
 
 Terdapat beberapa kategori penghargaan yang akan disampaikan pada petang ini.
 
-**[ARAHAN PENTAS: Paparkan slaid 19. Penyampai hadiah mengambil tempat.]**
+**[ARAHAN PENTAS: Paparkan muka PDF 19 (Slaid HTML 15). Penyampai hadiah mengambil tempat.]**
 
 #### 14.2 Anugerah Cemerlang Inspirasi Akademik
 
@@ -42,7 +44,7 @@ Terdapat beberapa kategori penghargaan yang akan disampaikan pada petang ini.
 
 `[PENYAMPAI: SAHKAN]`
 
-**Slaid 20 — Kelas 1 Mumtaz dan 2 Mumtaz**
+**Slaid 20 (Muka PDF) — Kelas 1 Mumtaz dan 2 Mumtaz**
 
 **MC2:**
 
@@ -74,7 +76,7 @@ Dipersilakan kembali ke tempat masing-masing.
 
 `[PENYAMPAI: SAHKAN]`
 
-**Slaid 21 — Kelas 3 Mumtaz dan 4 Imtiyaz**
+**Slaid 21 (Muka PDF) — Kelas 3 Mumtaz dan 4 Imtiyaz**
 
 **MC2:**
 
@@ -102,7 +104,7 @@ Dipersilakan kembali ke tempat masing-masing.
 
 `[PENYAMPAI: SAHKAN]`
 
-**Slaid 22 — Kelas 5 Imtiyaz dan 6 Imtiyaz**
+**Slaid 22 (Muka PDF) — Kelas 5 Imtiyaz dan 6 Imtiyaz**
 
 **MC2:**
 
@@ -132,9 +134,9 @@ Dipersilakan kembali ke tempat masing-masing.
 
 `[PENYAMPAI: SAHKAN]`
 
-**Slaid 23–24 — Dedikasi Kehadiran Terbaik**
+**Slaid 23–24 (Muka PDF) — Dedikasi Kehadiran Terbaik**
 
-**[ARAHAN PENTAS: Unit multimedia memaparkan slaid 23 (pembuka) dan slaid 24 (penerima). Petugas hadiah bersedia.]**
+**[ARAHAN PENTAS: Unit multimedia memaparkan muka PDF 23–24 (Slaid HTML 18). Petugas hadiah bersedia.]**
 
 **MC2:**
 
@@ -165,9 +167,9 @@ Dipersilakan kembali ke tempat masing-masing.
 
 `[PENYAMPAI: SAHKAN]`
 
-**Slaid 25–26 — Inspirasi PBD Terbaik**
+**Slaid 25–26 (Muka PDF) — Inspirasi PBD Terbaik**
 
-**[ARAHAN PENTAS: Unit multimedia memaparkan slaid 25 (pembuka) dan slaid 26 (penerima). Penyampai hadiah bersedia.]**
+**[ARAHAN PENTAS: Unit multimedia memaparkan muka PDF 25–26 (Slaid HTML 19). Penyampai hadiah bersedia.]**
 
 **MC2:**
 
@@ -196,9 +198,9 @@ Dipersilakan kembali ke tempat masing-masing.
 
 `[PENYAMPAI: SAHKAN]`
 
-**Slaid 27–28 — Cemerlang UPKK 2025**
+**Slaid 27–28 (Muka PDF) — Cemerlang UPKK 2025**
 
-**[ARAHAN PENTAS: Unit multimedia memaparkan slaid 27 (pembuka) dan slaid 28 (penerima). Pastikan hadiah disusun mengikut pencapaian.]**
+**[ARAHAN PENTAS: Unit multimedia memaparkan muka PDF 27–28 (Slaid HTML 20). Pastikan hadiah disusun mengikut pencapaian.]**
 
 **MC2:**
 
@@ -243,9 +245,9 @@ Dipersilakan semua penerima kembali ke tempat masing-masing.
 
 `[PENYAMPAI: SAHKAN]`
 
-**Slaid 29–30 — Cemerlang PSRA 2026 (Mumtaz PSRA)**
+**Slaid 29–30 (Muka PDF) — Cemerlang PSRA 2026 (Mumtaz PSRA)**
 
-**[ARAHAN PENTAS: Unit multimedia memaparkan slaid 29 (pembuka) dan slaid 30 (Mumtaz PSRA). Pastikan kategori Mumtaz PSRA 2026 dipaparkan.]**
+**[ARAHAN PENTAS: Unit multimedia memaparkan muka PDF 29–30 (Slaid HTML 21). Pastikan kategori Mumtaz PSRA 2026 dipaparkan.]**
 
 **MC2:**
 
@@ -270,9 +272,9 @@ Dipersilakan kembali ke tempat masing-masing.
 
 `[PENYAMPAI: SAHKAN]`
 
-**Slaid 31 — Jayyid Jiddan PSRA 2026**
+**Slaid 31 (Muka PDF) — Jayyid Jiddan PSRA 2026**
 
-**[ARAHAN PENTAS: Unit multimedia memaparkan slaid 31. Pastikan tajuk kategori Jayyid Jiddan PSRA 2026 dipaparkan.]**
+**[ARAHAN PENTAS: Unit multimedia memaparkan muka PDF 31 (Slaid HTML 21). Pastikan tajuk kategori Jayyid Jiddan PSRA 2026 dipaparkan.]**
 
 **MC2:**
 
@@ -301,9 +303,9 @@ Dipersilakan kembali ke tempat masing-masing.
 
 `[PENYAMPAI: SAHKAN]`
 
-**Slaid 32–33 — Bintang Kokurikulum**
+**Slaid 32–33 (Muka PDF) — Bintang Kokurikulum**
 
-**[ARAHAN PENTAS: Unit multimedia memaparkan slaid 32 (pembuka) dan slaid 33 (penerima). Petugas hadiah menyediakan hadiah mengikut urutan penerima.]**
+**[ARAHAN PENTAS: Unit multimedia memaparkan muka PDF 32–33 (Slaid HTML 22). Petugas hadiah menyediakan hadiah mengikut urutan penerima.]**
 
 **MC2:**
 
@@ -347,7 +349,7 @@ Tahniah diucapkan kepada semua murid yang telah menerima anugerah dalam pelbagai
 
 Semoga segala pencapaian ini menjadi dorongan untuk terus menuntut ilmu, memperbaiki diri dan berusaha mencapai kejayaan pada masa hadapan.
 
-**[ARAHAN PENTAS: Unit hadiah memastikan semua hadiah telah diserahkan. Unit multimedia bersedia menukar paparan daripada slaid 33 kepada paparan persembahan murid (tiada slaid khusus; kekal pada slaid terakhir atau kembali ke slaid 1 `[SAHKAN]`). MC2 menyelesaikan blok pengacaraan.]**
+**[ARAHAN PENTAS: Unit hadiah memastikan semua hadiah telah diserahkan. Unit multimedia bersedia menukar paparan daripada muka PDF 33 (Slaid HTML 22) kepada paparan persembahan murid (tiada slaid khusus; kekal pada Slaid HTML 22 atau kembali ke Slaid HTML 1 `[SAHKAN]`). MC2 menyelesaikan blok pengacaraan.]**
 
 #### Peralihan MC2 kepada MC1
 

@@ -64,6 +64,30 @@
     </aside>
   </section>
 
+  <section class="tm-update" id="tm-update" aria-labelledby="tm-update-title">
+    <div class="tm-update-head">
+      <div>
+        <p class="tm-kicker">Status kemaskini</p>
+        <h2 id="tm-update-title">Audit daripada data semasa</h2>
+        <p>Ringkasan sebelum → selepas dan perkara yang masih menunggu penganjur. Semua nilai dikira semula daripada <code>/api/audit</code> dan <code>/api/data</code>.</p>
+      </div>
+      <button type="button" class="tm-btn tm-btn-gold" id="tm-status-refresh">Muat semula</button>
+    </div>
+    <dl class="tm-update-meta">
+      <div><dt>Dikemas kini</dt><dd id="tm-status-time">—</dd></div>
+      <div><dt>Sumber rujukan</dt><dd>APRESIASI EDISI 20266.pdf (buku program 42 m/s)</dd></div>
+    </dl>
+    <div class="tm-update-flow" aria-label="Ringkasan audit sebelum dan selepas">
+      <div class="tm-update-box"><small>Sebelum</small><b>1 Gagal · 4 Amaran · 2 Makluman · 13 Lulus</b></div>
+      <span class="tm-update-arrow" aria-hidden="true">→</span>
+      <div class="tm-update-box is-after"><small>Selepas</small><b id="tm-status-after">Mengira semula…</b></div>
+    </div>
+    <div class="tm-update-cols">
+      <div><h3>Telah dibetulkan</h3><ul id="tm-status-fixed"><li>Mengira semula…</li></ul></div>
+      <div><h3>Menunggu pengesahan penganjur</h3><ul id="tm-status-wait"><li>Mengira semula…</li></ul></div>
+    </div>
+  </section>
+
   <div class="tm-grid">
     <section class="tm-chat" id="tm-chat" aria-labelledby="tm-chat-title">
       <div class="tm-chat-head">

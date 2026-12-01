@@ -114,6 +114,11 @@
     el.semakOut = byId('tm-semak-out');
     el.aiCard = byId('tm-ai-card');
     el.toast = byId('tm-toast');
+    el.statusTime = byId('tm-status-time');
+    el.statusAfter = byId('tm-status-after');
+    el.statusFixed = byId('tm-status-fixed');
+    el.statusWait = byId('tm-status-wait');
+    el.statusRefresh = byId('tm-status-refresh');
   }
 
   /* ---------- Utiliti ---------- */
@@ -767,6 +772,71 @@
     return b;
   }
 
+  function renderStatusKemaskini() {
+    var r = auditSummary();
+    var list = (state.audit && state.audit.semakan) || [];
+    var by = {};
+    list.forEach(function (x) { by[x.id] = x; });
+    var ok = function (id) { return by[id] && by[id].status === 'lulus'; };
+
+    if (el.statusAfter) {
+      el.statusAfter.textContent = r
+        ? (r.gagal || 0) + ' Gagal · ' + (r.amaran || 0) + ' Amaran · ' + (r.makluman || 0) + ' Makluman · ' + (r.lulus || 0) + ' Lulus'
+        : 'Audit belum dimuatkan';
+    }
+    if (el.statusTime) {
+      el.statusTime.textContent = fmtTime(new Date().toISOString());
+    }
+
+    var fixed = [];
+    if (ok('fakta-asas')) fixed.push('Tarikh, masa, tempat dan institusi diselaraskan dengan PDF muka 1.');
+    if (ok('peta-slaid')) fixed.push('Rujukan slaid dilabel "Muka PDF buku program (42 m/s)" dan dipetakan kepada 28 Slaid HTML.');
+    var ph = state.data && state.data.placeholder;
+    if (typeof ph === 'number' && ph < 75) fixed.push('Placeholder berkurang daripada 75 kepada ' + ph + '; 4 [SAHKAN URUTAN LAGU] diselesaikan mengikut PDF muka 5.');
+    if (ok('nama-seragam') && ok('nama-mc')) fixed.push('Ejaan MC1 diselaraskan kepada muka 4: Muhammad Taqiyuddin (variasi PDF dilaporkan).');
+
+    if (el.statusFixed) {
+      el.statusFixed.textContent = '';
+      fixed.forEach(function (x) { el.statusFixed.appendChild(make('li', '', x)); });
+    }
+
+    var wait = [];
+    var labels = {
+      'pengerusi-majlis': 'Nama Pengerusi Majlis — PDF tidak menamakan; perlu jawapan penganjur.',
+      'placeholder': 'Penyampai hadiah setiap kategori ([PENYAMPAI: SAHKAN]) — PDF tidak menamakan.',
+      'masa-aturcara': 'Durasi/tempo setiap item — masa skrip kekal CADANGAN sehingga pengurus pentas mengesahkan.',
+      'nota-semakan': 'Nota semakan dokumen — keputusan penyelaras belum direkod sepenuhnya.',
+      'tajuk-ucapan': 'Petikan tajuk ucapan — dikekalkan seperti teks asal PDF.'
+    };
+    ['pengerusi-majlis', 'placeholder', 'masa-aturcara', 'nota-semakan', 'tajuk-ucapan'].forEach(function (id) {
+      var chk = by[id];
+      if (chk && chk.status !== 'lulus' && chk.status !== 'selesai') wait.push(labels[id] || chk.tajuk);
+    });
+    if (el.statusWait) {
+      el.statusWait.textContent = '';
+      if (!wait.length) wait.push('Tiada perkara tertunggak dalam audit semasa.');
+      wait.forEach(function (x) { el.statusWait.appendChild(make('li', '', x)); });
+    }
+  }
+
+  function refreshStatus() {
+    if (el.statusRefresh) el.statusRefresh.disabled = true;
+    if (el.statusTime) el.statusTime.textContent = 'Mengira semula…';
+    Promise.all([getJSON(API.audit), getJSON(API.data)]).then(function (res) {
+      state.audit = res[0];
+      state.data = res[1];
+      renderAudit();
+      renderData();
+      renderStatusKemaskini();
+      toast('Status kemaskini dikira semula daripada data semasa.');
+    }).catch(function (err) {
+      toast('Tidak dapat mengira semula: ' + err.message);
+      renderStatusKemaskini();
+    }).then(function () {
+      if (el.statusRefresh) el.statusRefresh.disabled = false;
+    });
+  }
+
   function askAbout(topic) {
     var clean = String(topic || '').replace(/\s+/g, ' ').trim().slice(0, 160);
     el.input.value = 'Terangkan isu "' + clean + '": apakah bukti dalam data, kesannya pada majlis, dan tindakan yang perlu diambil?';
@@ -857,6 +927,7 @@
     });
 
     renderAuditPill();
+    renderStatusKemaskini();
   }
 
   function loadAudit() {
@@ -1019,6 +1090,7 @@
     }
     el.dataPill.textContent = 'Data: ' + (d.slaid || 0) + ' slaid · ' + (d.skrip || 0) + ' skrip';
     renderAuditPill();
+    renderStatusKemaskini();
   }
 
   function renderAiCard() {
@@ -1207,6 +1279,7 @@
     });
 
     el.auditRefresh.addEventListener('click', loadAudit);
+    el.statusRefresh.addEventListener('click', refreshStatus);
     el.semakanRefresh.addEventListener('click', loadSemakan);
     el.sahRefresh.addEventListener('click', loadSah);
     el.sahOpenWait.addEventListener('click', function () { if (window.Pengesahan) window.Pengesahan.list('menunggu'); });

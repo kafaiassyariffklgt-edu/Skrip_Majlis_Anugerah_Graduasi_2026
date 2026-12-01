@@ -115,7 +115,7 @@ def build_sections():
         'no': '4',
         'title': 'Aturcara Majlis',
         'blocks': [
-            {'type': 'note', 'text': 'Masa mula: 2:30 PM. Sumber tidak menyatakan anggaran masa bagi setiap item.'},
+            {'type': 'note', 'text': 'Masa mula: 2.30 petang. Sumber tidak menyatakan anggaran masa bagi setiap item.'},
             {'type': 'steps', 'items': atur},
         ],
     })
@@ -499,7 +499,7 @@ def build_docx(sections):
     t1.bold = True
     t1.font.size = Pt(16)
     t1.font.color.rgb = DARK
-    t2 = cell_text.add_paragraph().add_run('Rabu 2/12/2026 · 2:30 PM · Dewan Imtiyaz')
+    t2 = cell_text.add_paragraph().add_run('Rabu, 2 Disember 2026 · 2.30 petang · Dewan Imtiyaz')
     t2.font.size = Pt(9.5)
     t2.font.color.rgb = GREY
 

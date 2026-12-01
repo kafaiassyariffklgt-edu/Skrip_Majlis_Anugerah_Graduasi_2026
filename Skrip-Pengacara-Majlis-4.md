@@ -10,12 +10,14 @@ majlis: "Majlis Anugerah Kecemerlangan & Graduasi Tahun 2026"
 
 ## B. SKRIP PENUH (SAMBUNGAN)
 
+> **Nota rujukan slaid:** Semua nombor "Slaid" dalam fail ini merujuk **muka PDF buku program `APRESIASI EDISI 20266.pdf` (42 m/s)**, bukan nombor slaid deck HTML. Padanan **Slaid HTML (28 slaid)** ada dalam jadual di hujung `Skrip-Pengacara-Majlis-1.md`.
+
 ### ITEM 15 — PERSEMBAHAN MURID
 
-- **Masa:** 4:17–4:22 PM
+- **Masa:** 4.17–4.22 petang
 - **Durasi:** 5 minit `[CADANGAN]`
 - **Pengacara:** MC1
-- **Slaid:** Tiada slaid khusus (kekal slaid terakhir atau kembali ke Slaid 1 `[SAHKAN]`)
+- **Slaid:** Tiada slaid khusus (kekal Slaid HTML 27 atau kembali ke Slaid HTML 1; tiada muka PDF khusus) `[SAHKAN]`
 - **AV/Cue:** Mikrofon, sistem audio, muzik iringan dan paparan persembahan.
 
 **[ARAHAN PENTAS: MC1 mengambil alih pengacaraan daripada MC2. Unit persembahan memastikan semua murid yang terlibat telah bersedia. Unit multimedia menyediakan paparan yang sesuai.]**
@@ -48,23 +50,23 @@ Terima kasih diucapkan kepada murid-murid atas persembahan sebentar tadi.
 
 Semoga pengalaman dan penglibatan dalam aktiviti seperti ini dapat membantu membina keyakinan serta keberanian dalam diri murid-murid.
 
-**[ARAHAN PENTAS: Pastikan pentas dikosongkan. Unit multimedia memaparkan slaid 34 (pembuka Anugerah Khas & Tokoh).]**
+**[ARAHAN PENTAS: Pastikan pentas dikosongkan. Unit multimedia memaparkan muka PDF 34 (Slaid HTML 23; pembuka Anugerah Khas & Tokoh).]**
 
 **Peralihan:** Seterusnya, MC1 akan mengendalikan **Item 16 — Penyampaian Anugerah Khas Tokoh**.
 
 ### ITEM 16 — PENYAMPAIAN ANUGERAH KHAS TOKOH
 
-- **Masa:** 4:22–4:32 PM
+- **Masa:** 4.22–4.32 petang
 - **Durasi:** 10 minit `[CADANGAN]`
 - **Pengacara:** MC1
-- **Slaid:** 34–38
+- **Slaid:** Muka PDF 34–38 → Slaid HTML 23–24
 - **AV/Cue:** Paparan kategori tokoh, nama penerima, mikrofon dan persediaan penyampaian hadiah.
 
-**[ARAHAN PENTAS: MC1 berada di rostrum. Unit multimedia bersedia memaparkan slaid 34–38 mengikut kategori. Petugas hadiah menyediakan hadiah untuk empat kategori tokoh. Penyampai hadiah perlu disahkan.]**
+**[ARAHAN PENTAS: MC1 berada di rostrum. Unit multimedia bersedia memaparkan muka PDF 34–38 (Slaid HTML 23–24) mengikut kategori. Petugas hadiah menyediakan hadiah untuk empat kategori tokoh. Penyampai hadiah perlu disahkan.]**
 
 #### 16.1 Pengenalan Anugerah Khas Tokoh
 
-**Slaid 34 — Pembuka: Anugerah Khas & Tokoh**
+**Slaid 34 (Muka PDF) — Pembuka: Anugerah Khas & Tokoh**
 
 **MC1:**
 
@@ -76,11 +78,11 @@ Anugerah ini diberikan sebagai pengiktirafan terhadap pencapaian dan keperibadia
 
 Majlis akan menyampaikan empat anugerah khas tokoh pada petang ini.
 
-**[ARAHAN PENTAS: Unit multimedia memaparkan slaid 34.]**
+**[ARAHAN PENTAS: Unit multimedia memaparkan muka PDF 34 (Slaid HTML 23).]**
 
 #### 16.2 Tokoh Akademik
 
-**Slaid 35 — Tokoh Akademik**
+**Slaid 35 (Muka PDF) — Tokoh Akademik**
 
 `[PENYAMPAI: SAHKAN]`
 
@@ -104,7 +106,7 @@ Terima kasih. Dipersilakan kembali ke tempat masing-masing.
 
 #### 16.3 Tokoh Kokurikulum
 
-**Slaid 36 — Tokoh Kokurikulum**
+**Slaid 36 (Muka PDF) — Tokoh Kokurikulum**
 
 `[PENYAMPAI: SAHKAN]`
 
@@ -130,7 +132,7 @@ Terima kasih. Dipersilakan kembali ke tempat masing-masing.
 
 #### 16.4 Tokoh Kepimpinan
 
-**Slaid 37 — Tokoh Kepimpinan**
+**Slaid 37 (Muka PDF) — Tokoh Kepimpinan**
 
 `[PENYAMPAI: SAHKAN]`
 
@@ -154,7 +156,7 @@ Terima kasih. Dipersilakan kembali ke tempat masing-masing.
 
 #### 16.5 Tokoh Sahsiah
 
-**Slaid 38 — Tokoh Sahsiah**
+**Slaid 38 (Muka PDF) — Tokoh Sahsiah**
 
 `[PENYAMPAI: SAHKAN]`
 
@@ -198,21 +200,21 @@ Dengan itu, saya menyerahkan tugas pengacaraan kepada **MC2** untuk mengendalika
 
 Dipersilakan MC2.
 
-**[ARAHAN PENTAS: MC1 berundur daripada rostrum. MC2 mengambil tempat. Unit multimedia memaparkan slaid 39 (pembuka Majlis Graduasi Tahun 6).]**
+**[ARAHAN PENTAS: MC1 berundur daripada rostrum. MC2 mengambil tempat. Unit multimedia memaparkan muka PDF 39 (Slaid HTML 25; pembuka Majlis Graduasi Tahun 6).]**
 
 ### ITEM 17 — PENYAMPAIAN SIJIL GRADUASI TAHUN 6
 
-- **Masa:** 4:32–4:52 PM
+- **Masa:** 4.32–4.52 petang
 - **Durasi:** 20 minit `[CADANGAN]`
 - **Pengacara:** MC2
-- **Slaid:** 39–41 (39 pembuka; 40 murid lelaki; 41 murid perempuan)
+- **Slaid:** Muka PDF 39–41 → Slaid HTML 25–27 (39 pembuka; 40 murid lelaki; 41 murid perempuan)
 - **AV/Cue:** Paparan senarai graduan, mikrofon, muzik latar jika disahkan, sijil graduasi dan persediaan fotografi.
 
 **[ARAHAN PENTAS: MC2 berada di rostrum. Petugas graduasi memastikan 22 sijil disusun mengikut urutan panggilan. Petugas pengurusan jubah memastikan semua graduan memakai jubah dengan kemas. Penyampai sijil perlu disahkan.]**
 
 #### 17.1 Pengenalan Majlis Graduasi
 
-**Slaid 39 — Pembuka: Majlis Graduasi Tahun 6**
+**Slaid 39 (Muka PDF) — Pembuka: Majlis Graduasi Tahun 6**
 
 **MC2:**
 
@@ -228,13 +230,13 @@ Dengan segala hormatnya, majlis menjemput para graduan untuk tampil ke pentas ba
 
 `[SAHKAN URUTAN PANGGILAN]`
 
-**[ARAHAN PENTAS: Penyampai sijil mengambil tempat. Petugas graduasi bersedia mengikut senarai panggilan. Unit multimedia memaparkan slaid 39.]**
+**[ARAHAN PENTAS: Penyampai sijil mengambil tempat. Petugas graduasi bersedia mengikut senarai panggilan. Unit multimedia memaparkan muka PDF 39 (Slaid HTML 25).]**
 
 #### 17.2 Graduan Lelaki
 
-**Slaid 40 — Murid Lelaki**
+**Slaid 40 (Muka PDF) — Murid Lelaki**
 
-**[ARAHAN PENTAS: Unit multimedia menukar paparan kepada slaid 40 sebelum graduan pertama dipanggil.]**
+**[ARAHAN PENTAS: Unit multimedia menukar paparan kepada muka PDF 40 (Slaid HTML 26) sebelum graduan pertama dipanggil.]**
 
 **MC2:**
 
@@ -332,11 +334,11 @@ Terima kasih kepada semua graduan lelaki.
 
 Seterusnya, majlis diteruskan dengan penyampaian sijil graduasi kepada graduan perempuan.
 
-**[ARAHAN PENTAS: Unit multimedia menukar paparan kepada slaid 41 (murid perempuan). Petugas graduasi membuat persediaan untuk kumpulan seterusnya.]**
+**[ARAHAN PENTAS: Unit multimedia menukar paparan kepada muka PDF 41 (Slaid HTML 27; murid perempuan). Petugas graduasi membuat persediaan untuk kumpulan seterusnya.]**
 
 #### 17.3 Graduan Perempuan
 
-**Slaid 41 — Murid Perempuan**
+**Slaid 41 (Muka PDF) — Murid Perempuan**
 
 **MC2:**
 
@@ -448,21 +450,21 @@ Dipersilakan semua graduan untuk kekal di pentas bagi sesi fotografi bersama pih
 
 **[GAMBAR]**
 
-**[ARAHAN PENTAS: Selepas sesi fotografi, petugas membantu graduan turun dari pentas secara teratur. Unit multimedia memaparkan slaid 42.]**
+**[ARAHAN PENTAS: Selepas sesi fotografi, petugas membantu graduan turun dari pentas secara teratur. Unit multimedia memaparkan muka PDF 42 (Slaid HTML 28).]**
 
 **Peralihan:** MC2 akan meneruskan pengacaraan bagi **Item 18 — Jamuan dan Bersurai**.
 
 ### ITEM 18 — JAMUAN DAN BERSURAI
 
-- **Masa:** 4:52–5:00 PM
+- **Masa:** 4.52–5.00 petang
 - **Durasi:** 8 minit `[CADANGAN]`
 - **Pengacara:** MC2
-- **Slaid:** 42 — Sekalung Penghargaan
+- **Slaid:** Muka PDF 42 → Slaid HTML 28 — Sekalung Penghargaan
 - **AV/Cue:** Paparan penghargaan, muzik latar jika diperlukan dan pengumuman jamuan.
 
 #### 18.1 Pengumuman Penutup
 
-**[ARAHAN PENTAS: MC2 berada di rostrum. Pastikan semua tetamu dan graduan berada dalam keadaan teratur. Paparkan slaid 42 — Sekalung Penghargaan.]**
+**[ARAHAN PENTAS: MC2 berada di rostrum. Pastikan semua tetamu dan graduan berada dalam keadaan teratur. Paparkan muka PDF 42 (Slaid HTML 28) — Sekalung Penghargaan.]**
 
 **MC2:**
 
@@ -515,7 +517,7 @@ Sekian, terima kasih.
 | Graduan perempuan | 11 orang |
 | Item 18 — Jamuan dan bersurai | Lengkap |
 | Peralihan MC1 dan MC2 | Lengkap |
-| Cue slaid 34–42 | Disediakan dan disemak dengan PPTX |
+| Cue muka PDF 34–42 (Slaid HTML 23–28) | Disediakan dan disemak dengan buku program |
 
 ---
 

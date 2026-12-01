@@ -35,8 +35,32 @@ SECTION_IDS = {
     "D": "kontingensi",
     "E": "senarai-semak",
     "F": "nota-data",
+    "G": "peta-muka-pdf-slaid-html",
     "PENUTUP": "penutup-dokumen",
 }
+
+# Pemetaan muka PDF buku program (42 m/s) kepada slaid deck HTML (28).
+# Disemak dengan data/slides.json; tiada nombor slaid HTML yang diubah.
+PETA_MUKA_PDF = [
+    {"muka_pdf": "1", "kandungan": "Kulit", "slaid_html": "1"},
+    {"muka_pdf": "2", "kandungan": "Kata aluan Ketua Guru", "slaid_html": "3"},
+    {"muka_pdf": "3", "kandungan": "Kata aluan Ketua Murid", "slaid_html": "4"},
+    {"muka_pdf": "4", "kandungan": "Barisan pentadbir & guru", "slaid_html": "5"},
+    {"muka_pdf": "5", "kandungan": "Aturcara majlis", "slaid_html": "6–7"},
+    {"muka_pdf": "6 / 7", "kandungan": "Jawatankuasa induk / pelaksana", "slaid_html": "8 / 9"},
+    {"muka_pdf": "8–12", "kandungan": "Anugerah Khidmat Bakti: Pengawas", "slaid_html": "10–12"},
+    {"muka_pdf": "13–15", "kandungan": "Ketua Kelas & Penolong", "slaid_html": "13"},
+    {"muka_pdf": "16–18", "kandungan": "Ketua Kebersihan & Penolong", "slaid_html": "14"},
+    {"muka_pdf": "19–22", "kandungan": "Cemerlang Inspirasi Akademik", "slaid_html": "15–17"},
+    {"muka_pdf": "23–24", "kandungan": "Dedikasi Kehadiran Terbaik", "slaid_html": "18"},
+    {"muka_pdf": "25–26", "kandungan": "Inspirasi PBD Terbaik", "slaid_html": "19"},
+    {"muka_pdf": "27–28", "kandungan": "Cemerlang UPKK 2025", "slaid_html": "20"},
+    {"muka_pdf": "29–31", "kandungan": "PSRA 2026 (Mumtaz, Jayyid Jiddan)", "slaid_html": "21"},
+    {"muka_pdf": "32–33", "kandungan": "Bintang Kokurikulum", "slaid_html": "22"},
+    {"muka_pdf": "34–38", "kandungan": "Anugerah Khas & Tokoh (4 tokoh)", "slaid_html": "23–24"},
+    {"muka_pdf": "39–41", "kandungan": "Graduasi Tahun 6 (pembuka, lelaki, perempuan)", "slaid_html": "25–27"},
+    {"muka_pdf": "42", "kandungan": "Sekalung Penghargaan", "slaid_html": "28"},
+]
 
 SUB_IDS = {
     "C1": "kad-cue-mc1",
@@ -658,13 +682,14 @@ def main():
                         "id": seg["id"],
                         "label": ("Pra-majlis" if seg["id"] == "pra-majlis" else f"Item {seg['id'].split('-')[1]}") + " · " + seg["heading"].split("—", 1)[-1].strip(),
                     })
-            elif sec["no"] in ("A", "C", "D", "E", "F", "PENUTUP"):
+            elif sec["no"] in ("A", "C", "D", "E", "F", "G", "PENUTUP"):
                 label = {
                     "A": "A · Jadual Run of Show",
                     "C": "C · Kad Cue MC1 & MC2",
                     "D": "D · Skrip Kontingensi",
                     "E": "E · Senarai Semak",
                     "F": "F · Nota Data Belum Sah",
+                    "G": "G · Pemetaan Muka PDF → Slaid HTML",
                     "PENUTUP": "Penutup Dokumen",
                 }[sec["no"]]
                 jump.append({"fail": f["fail"], "id": sec["id"], "label": label})
@@ -677,6 +702,8 @@ def main():
             "sumber": [p.name for p in FILES],
             "sha256": {p.name: sha256(p) for p in FILES},
             "kiraan": actual,
+            "peta_muka_pdf": PETA_MUKA_PDF,
+            "nota_peta_muka_pdf": "Nombor dalam lima fail skrip ialah muka PDF buku program APRESIASI EDISI 20266.pdf (42 m/s), bukan nombor slaid deck HTML (28).",
         },
         "jump": jump,
         "files": out_files,

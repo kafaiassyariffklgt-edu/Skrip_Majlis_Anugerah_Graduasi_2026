@@ -1070,12 +1070,17 @@ def _ref_numbers(ref):
 
 
 def _check(cid, tajuk, status, keterangan, bukti=None, sumber=None, tindakan=''):
+    clean = []
+    for x in bukti or []:
+        s = compact_space(str(x or ''))
+        if s and s not in clean:
+            clean.append(s)
     return {
         'id': cid,
         'tajuk': tajuk,
         'status': status,
         'keterangan': keterangan,
-        'bukti': bukti or [],
+        'bukti': clean,
         'tindakan': tindakan,
         'sumber': unique(sumber or []),
     }

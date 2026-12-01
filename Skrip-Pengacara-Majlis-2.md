@@ -10,19 +10,21 @@ majlis: "Majlis Anugerah Kecemerlangan & Graduasi Tahun 2026"
 
 ## B. SKRIP PENUH (SAMBUNGAN)
 
+> **Nota rujukan slaid:** Semua nombor "Slaid" dalam fail ini merujuk **muka PDF buku program `APRESIASI EDISI 20266.pdf` (42 m/s)**, bukan nombor slaid deck HTML. Padanan **Slaid HTML (28 slaid)** ada dalam jadual di hujung `Skrip-Pengacara-Majlis-1.md`.
+
 ### ITEM 13 — PENYAMPAIAN HADIAH ANUGERAH KHIDMAT BAKTI
 
-- **Masa:** 3:30–3:50 PM
+- **Masa:** 3.30–3.50 petang
 - **Durasi:** 20 minit `[CADANGAN]`
 - **Pengacara:** MC2
-- **Slaid:** 8–18
+- **Slaid:** Muka PDF 8–18 → Slaid HTML 10–14
 - **AV/Cue:** Paparan kategori anugerah, senarai nama penerima, mikrofon dan muzik latar jika diperlukan.
 
 **[ARAHAN PENTAS: MC2 berada di rostrum. Unit multimedia bersedia memaparkan slaid mengikut kategori. Petugas hadiah dan sijil menyusun hadiah mengikut urutan penerima. Penyampai hadiah belum dikenal pasti.]**
 
 #### 13.1 Pengenalan Anugerah Khidmat Bakti
 
-**Slaid 8 — Pembuka: Khidmat Bakti Kepimpinan (Pengawas)**
+**Slaid 8 (Muka PDF) — Pembuka: Khidmat Bakti Kepimpinan (Pengawas)**
 
 **MC2:**
 
@@ -40,7 +42,7 @@ Penyampaian anugerah ini merangkumi tiga kategori, iaitu Pengawas, Ketua Kelas d
 
 `[PENYAMPAI: SAHKAN]`
 
-**Slaid 9 — Pengawas 3 Mumtaz**
+**Slaid 9 (Muka PDF) — Pengawas 3 Mumtaz**
 
 **MC2:**
 
@@ -62,7 +64,7 @@ Terima kasih. Dipersilakan para penerima kembali ke tempat masing-masing.
 
 `[PENYAMPAI: SAHKAN]`
 
-**Slaid 10 — Pengawas 4 Imtiyaz**
+**Slaid 10 (Muka PDF) — Pengawas 4 Imtiyaz**
 
 **MC2:**
 
@@ -84,7 +86,7 @@ Terima kasih. Dipersilakan para penerima kembali ke tempat masing-masing.
 
 `[PENYAMPAI: SAHKAN]`
 
-**Slaid 11 — Pengawas 5 Imtiyaz**
+**Slaid 11 (Muka PDF) — Pengawas 5 Imtiyaz**
 
 **MC2:**
 
@@ -105,7 +107,7 @@ Terima kasih. Dipersilakan para penerima kembali ke tempat masing-masing.
 
 `[PENYAMPAI: SAHKAN]`
 
-**Slaid 12 — Pengawas 6 Imtiyaz**
+**Slaid 12 (Muka PDF) — Pengawas 6 Imtiyaz**
 
 **MC2:**
 
@@ -137,7 +139,7 @@ Dipersilakan semua penerima kembali ke tempat masing-masing.
 
 **[ARAHAN PENTAS: Unit multimedia memaparkan slaid pembuka kategori Ketua Kelas dan Penolong Ketua Kelas.]**
 
-**Slaid 13 — Pembuka: Ketua Kelas dan Penolong**
+**Slaid 13 (Muka PDF) — Pembuka: Ketua Kelas dan Penolong**
 
 **MC2:**
 
@@ -149,7 +151,7 @@ Anugerah ini diberikan sebagai penghargaan atas tanggungjawab murid dalam memban
 
 `[PENYAMPAI: SAHKAN]`
 
-**Slaid 14 — Ketua Kelas dan Penolong Ketua Kelas (1–3 Mumtaz)**
+**Slaid 14 (Muka PDF) — Ketua Kelas dan Penolong Ketua Kelas (1–3 Mumtaz)**
 
 **MC2:**
 
@@ -182,7 +184,7 @@ Dipersilakan kembali ke tempat masing-masing.
 
 `[PENYAMPAI: SAHKAN]`
 
-**Slaid 15 — Ketua Kelas dan Penolong Ketua Kelas (4–6 Imtiyaz)**
+**Slaid 15 (Muka PDF) — Ketua Kelas dan Penolong Ketua Kelas (4–6 Imtiyaz)**
 
 **MC2:**
 
@@ -215,7 +217,7 @@ Dipersilakan kembali ke tempat masing-masing.
 
 **[ARAHAN PENTAS: Unit multimedia memaparkan slaid pembuka kategori Ketua Kebersihan dan Penolong Ketua Kebersihan.]**
 
-**Slaid 16 — Pembuka: Ketua Kebersihan dan Penolong**
+**Slaid 16 (Muka PDF) — Pembuka: Ketua Kebersihan dan Penolong**
 
 **MC2:**
 
@@ -229,7 +231,7 @@ Penghargaan ini diberikan kepada murid-murid yang memikul tanggungjawab dalam me
 
 `[PENYAMPAI: SAHKAN]`
 
-**Slaid 17 — Ketua Kebersihan dan Penolong (1–3 Mumtaz)**
+**Slaid 17 (Muka PDF) — Ketua Kebersihan dan Penolong (1–3 Mumtaz)**
 
 **MC2:**
 
@@ -262,7 +264,7 @@ Dipersilakan kembali ke tempat masing-masing.
 
 `[PENYAMPAI: SAHKAN]`
 
-**Slaid 18 — Ketua Kebersihan dan Penolong (4–6 Imtiyaz)**
+**Slaid 18 (Muka PDF) — Ketua Kebersihan dan Penolong (4–6 Imtiyaz)**
 
 **MC2:**
 
@@ -293,7 +295,7 @@ Tahniah dan syabas diucapkan kepada seluruh murid yang telah menerima Anugerah K
 
 Semoga tanggungjawab dan pengalaman yang diperoleh menjadi asas kepada pembentukan disiplin, kepimpinan dan sikap amanah dalam kehidupan seharian.
 
-**[ARAHAN PENTAS: Berikan ruang kepada semua penerima terakhir untuk turun dari pentas. Petugas hadiah membuat semakan bahawa semua hadiah telah diserahkan. Unit multimedia bersedia menukar paparan kepada slaid 19.]**
+**[ARAHAN PENTAS: Berikan ruang kepada semua penerima terakhir untuk turun dari pentas. Petugas hadiah membuat semakan bahawa semua hadiah telah diserahkan. Unit multimedia bersedia menukar paparan kepada muka PDF 19 (Slaid HTML 15).]**
 
 #### Penutup Item 13 dan Peralihan
 
@@ -305,7 +307,7 @@ Selesailah sudah penyampaian Anugerah Khidmat Bakti.
 
 Majlis akan diteruskan pula dengan penyampaian **Anugerah Inspirasi Kecemerlangan**, sebagai penghargaan terhadap pencapaian akademik, kehadiran, pentaksiran, peperiksaan dan kegiatan kokurikulum para murid.
 
-**[ARAHAN PENTAS: MC2 kekal sebagai pengacara. Unit multimedia memaparkan slaid 19. Penyampai hadiah bersedia mengikut kategori seterusnya.]**
+**[ARAHAN PENTAS: MC2 kekal sebagai pengacara. Unit multimedia memaparkan muka PDF 19 (Slaid HTML 15). Penyampai hadiah bersedia mengikut kategori seterusnya.]**
 
 **Peralihan:** MC2 akan meneruskan pengacaraan bagi **Item 14 — Penyampaian Hadiah Anugerah Inspirasi Kecemerlangan**.
 

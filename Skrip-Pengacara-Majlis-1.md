@@ -28,32 +28,32 @@ Semua masa, durasi dan pecahan segmen di bawah ialah cadangan kerja, bukan masa 
 
 | Masa relatif | Jam cadangan | Durasi | Segmen | MC | Slaid (Muka PDF → HTML) | AV/Cue | Catatan |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| T-30 hingga T+0 | 2:00–2:30 PM | 30 minit | Pra-majlis dan persediaan tetamu | MC1 | 1 | Muzik latar, mikrofon, paparan muka depan | `[CADANGAN]` Semakan teknikal dan tempat duduk |
-| T+0 hingga T+5 | 2:30–2:35 PM | 5 minit | 1. Ketibaan tetamu jemputan khas | MC1 | 1 | Muzik sambutan, pengumuman ketibaan | Nama tetamu tidak diberikan |
-| T+5 hingga T+7 | 2:35–2:37 PM | 2 minit | 2. Majlis bermula | MC1 | 1 | Mikrofon utama, muzik latar dihentikan | Pembukaan rasmi |
-| T+7 hingga T+10 | 2:37–2:40 PM | 3 minit | 3. Alunan Selawat Nabi | MC1 | Tiada slaid khusus (kekal 1) | Audio selawat | Sediakan fail audio |
-| T+10 hingga T+13 | 2:40–2:43 PM | 3 minit | 4. Alunan Asmaulhusna | MC1 | Tiada slaid khusus (kekal 1) | Audio Asmaulhusna | Sediakan fail audio |
-| T+13 hingga T+16 | 2:43–2:46 PM | 3 minit | 5. Nyanyian lagu Negeri Selangor | MC1 | Tiada slaid khusus (kekal 1) | Audio lagu negeri | `[SAHKAN URUTAN LAGU]` |
-| T+16 hingga T+19 | 2:46–2:49 PM | 3 minit | 6. Nyanyian lagu Negaraku | MC1 | Tiada slaid khusus (kekal 1) | Audio Negaraku | `[SAHKAN URUTAN LAGU]` |
-| T+19 hingga T+27 | 2:49–2:57 PM | 8 minit | 7. Ucapan aluan Pengerusi Majlis dan bacaan doa | MC1 / MC2 | Tiada slaid khusus (kekal 1) | Mikrofon Pengerusi Majlis dan pembaca doa | Nama Pengerusi dan teks doa perlu disahkan |
-| T+27 hingga T+32 | 2:57–3:02 PM | 5 minit | 8. Bacaan ayat suci Al-Quran | MC1 | Tiada slaid khusus (kekal 1) | Mikrofon bacaan Al-Quran | Adik Muhammad Sharill bin Saparang |
-| T+32 hingga T+40 | 3:02–3:10 PM | 8 minit | 9. Ucapan Ketua Guru | MC1 | 2 | Paparan kata aluan Ketua Guru | Ustazah Mufidah binti Masroni |
-| T+40 hingga T+48 | 3:10–3:18 PM | 8 minit | 10. Ucapan Pengerusi JPS | MC1 | Tiada slaid khusus (kekal 1) | Mikrofon ucapan | Encik Shahrulrazi bin Hj. Omar |
-| T+48 hingga T+56 | 3:18–3:26 PM | 8 minit | 11. Ucapan perasmian | MC2 | Tiada slaid khusus (kekal 1) | Mikrofon perasmi | Tuan Kamarul Ariffin Abdul Samad |
-| T+56 hingga T+60 | 3:26–3:30 PM | 4 minit | 12. Tayangan video | MC2 | Tiada slaid khusus (kekal 1) | Mainkan video dan audio | `[TAJUK VIDEO: SAHKAN]`; tajuk serta fail video perlu disahkan |
-| T+60 hingga T+80 | 3:30–3:50 PM | 20 minit | 13. Anugerah Khidmat Bakti | MC2 | 8–18 | Paparan kategori dan nama penerima | `[PENYAMPAI: SAHKAN]` |
-| T+80 hingga T+107 | 3:50–4:17 PM | 27 minit | 14. Anugerah Inspirasi Kecemerlangan | MC2 | 19–33 | Paparan kategori dan nama penerima | `[PENYAMPAI: SAHKAN]` |
-| T+107 hingga T+112 | 4:17–4:22 PM | 5 minit | 15. Persembahan murid | MC1 | Tiada slaid khusus (kekal 1) | Mikrofon dan audio persembahan | `[TAJUK PERSEMBAHAN: SAHKAN]` |
-| T+112 hingga T+122 | 4:22–4:32 PM | 10 minit | 16. Anugerah Khas Tokoh | MC1 | 34–38 | Paparan kategori tokoh | `[PENYAMPAI: SAHKAN]` |
-| T+122 hingga T+142 | 4:32–4:52 PM | 20 minit | 17. Penyampaian sijil graduasi Tahun 6 | MC2 | 39–41 | Paparan senarai graduan, muzik latar jika disahkan | 22 graduan |
-| T+142 hingga T+150 | 4:52–5:00 PM | 8 minit | 18. Jamuan dan bersurai | MC2 | 42 | Paparan penghargaan | Jamuan dan pergerakan tetamu |
+| T-30 hingga T+0 | 2.00–2.30 petang | 30 minit | Pra-majlis dan persediaan tetamu | MC1 | Muka PDF 1 → HTML 1 | Muzik latar, mikrofon, paparan muka depan | `[CADANGAN]` Semakan teknikal dan tempat duduk |
+| T+0 hingga T+5 | 2.30–2.35 petang | 5 minit | 1. Ketibaan tetamu jemputan khas | MC1 | Muka PDF 1 → HTML 1 | Muzik sambutan, pengumuman ketibaan | Nama tetamu tidak diberikan |
+| T+5 hingga T+7 | 2.35–2.37 petang | 2 minit | 2. Majlis bermula | MC1 | Muka PDF 1 → HTML 1 | Mikrofon utama, muzik latar dihentikan | Pembukaan rasmi |
+| T+7 hingga T+10 | 2.37–2.40 petang | 3 minit | 3. Alunan Selawat Nabi | MC1 | Tiada slaid khusus (kekal HTML 1) | Audio selawat | Sediakan fail audio |
+| T+10 hingga T+13 | 2.40–2.43 petang | 3 minit | 4. Alunan Asmaulhusna | MC1 | Tiada slaid khusus (kekal HTML 1) | Audio Asmaulhusna | Sediakan fail audio |
+| T+13 hingga T+16 | 2.43–2.46 petang | 3 minit | 5. Nyanyian lagu Negeri Selangor | MC1 | Tiada slaid khusus (kekal HTML 1) | Audio lagu negeri | Urutan disahkan PDF muka 5: selepas Asmaulhusna |
+| T+16 hingga T+19 | 2.46–2.49 petang | 3 minit | 6. Nyanyian lagu Negaraku | MC1 | Tiada slaid khusus (kekal HTML 1) | Audio Negaraku | Urutan disahkan PDF muka 5: selepas Lagu Negeri Selangor |
+| T+19 hingga T+27 | 2.49–2.57 petang | 8 minit | 7. Ucapan aluan Pengerusi Majlis dan bacaan doa | MC1 / MC2 | Tiada slaid khusus (kekal HTML 1) | Mikrofon Pengerusi Majlis dan pembaca doa | Nama Pengerusi dan teks doa perlu disahkan |
+| T+27 hingga T+32 | 2.57–3.02 petang | 5 minit | 8. Bacaan ayat suci Al-Quran | MC1 | Tiada slaid khusus (kekal HTML 1) | Mikrofon bacaan Al-Quran | Adik Muhammad Sharill bin Saparang |
+| T+32 hingga T+40 | 3.02–3.10 petang | 8 minit | 9. Ucapan Ketua Guru | MC1 | Muka PDF 2 → HTML 3 | Paparan kata aluan Ketua Guru | Ustazah Mufidah binti Masroni |
+| T+40 hingga T+48 | 3.10–3.18 petang | 8 minit | 10. Ucapan Pengerusi JPS | MC1 | Tiada slaid khusus (kekal HTML 1) | Mikrofon ucapan | Encik Shahrulrazi bin Hj. Omar |
+| T+48 hingga T+56 | 3.18–3.26 petang | 8 minit | 11. Ucapan perasmian | MC2 | Tiada slaid khusus (kekal HTML 1) | Mikrofon perasmi | Tuan Kamarul Ariffin Abdul Samad |
+| T+56 hingga T+60 | 3.26–3.30 petang | 4 minit | 12. Tayangan video | MC2 | Tiada slaid khusus (kekal HTML 1) | Mainkan video dan audio | `[TAJUK VIDEO: SAHKAN]`; tajuk serta fail video perlu disahkan |
+| T+60 hingga T+80 | 3.30–3.50 petang | 20 minit | 13. Anugerah Khidmat Bakti | MC2 | Muka PDF 8–18 → HTML 10–14 | Paparan kategori dan nama penerima | `[PENYAMPAI: SAHKAN]` |
+| T+80 hingga T+107 | 3.50–4.17 petang | 27 minit | 14. Anugerah Inspirasi Kecemerlangan | MC2 | Muka PDF 19–33 → HTML 15–22 | Paparan kategori dan nama penerima | `[PENYAMPAI: SAHKAN]` |
+| T+107 hingga T+112 | 4.17–4.22 petang | 5 minit | 15. Persembahan murid | MC1 | Tiada slaid khusus (kekal HTML 1) | Mikrofon dan audio persembahan | `[TAJUK PERSEMBAHAN: SAHKAN]` |
+| T+112 hingga T+122 | 4.22–4.32 petang | 10 minit | 16. Anugerah Khas Tokoh | MC1 | Muka PDF 34–38 → HTML 23–24 | Paparan kategori tokoh | `[PENYAMPAI: SAHKAN]` |
+| T+122 hingga T+142 | 4.32–4.52 petang | 20 minit | 17. Penyampaian sijil graduasi Tahun 6 | MC2 | Muka PDF 39–41 → HTML 25–27 | Paparan senarai graduan, muzik latar jika disahkan | 22 graduan |
+| T+142 hingga T+150 | 4.52–5.00 petang | 8 minit | 18. Jamuan dan bersurai | MC2 | Muka PDF 42 → HTML 28 | Paparan penghargaan | Jamuan dan pergerakan tetamu |
 
 **Semakan jumlah durasi cadangan:**
 
 - Keseluruhan item 1 hingga 18: **150 minit**.
 - Masa mula rasmi: **2.30 petang**.
-- Masa tamat cadangan: **5:00 PM**.
-- Pra-majlis: **30 minit**, bermula 2:00 PM.
+- Masa tamat cadangan: **5.00 petang**.
+- Pra-majlis: **30 minit**, bermula 2.00 petang.
 
 **Nota pelarasan:** Durasi anugerah dan graduasi berkemungkinan memerlukan pelarasan berdasarkan kelancaran panggilan nama, pergerakan penerima, serahan hadiah atau sijil serta sesi fotografi. Tempoh 2 jam 30 minit ialah sasaran perancangan, bukan pengesahan masa tamat rasmi.
 
@@ -61,10 +61,10 @@ Semua masa, durasi dan pecahan segmen di bawah ialah cadangan kerja, bukan masa 
 
 ### PRA-MAJLIS — T-30
 
-- **Masa:** 2:00–2:30 PM
+- **Masa:** 2.00–2.30 petang
 - **Durasi:** 30 minit
 - **Pengacara:** MC1
-- **Slaid:** 1 — Muka depan
+- **Slaid:** Muka PDF 1 → Slaid HTML 1 — Muka depan
 - **AV/Cue:** Paparan muka depan, muzik latar, mikrofon utama dan semakan sistem audio.
 
 **[ARAHAN PENTAS: MC1 bersedia di rostrum. MC2 berada dalam keadaan standby. Pastikan tetamu jemputan khas disambut oleh petugas. Pastikan slaid muka depan dipaparkan.]**
@@ -97,10 +97,10 @@ Dipersilakan para hadirin memberikan perhatian dan bersedia bagi mengikuti perja
 
 ### ITEM 1 — KETIBAAN TETAMU JEMPUTAN KHAS
 
-- **Masa:** 2:30–2:35 PM
+- **Masa:** 2.30–2.35 petang
 - **Durasi:** 5 minit
 - **Pengacara:** MC1
-- **Slaid:** 1 — Muka depan
+- **Slaid:** Muka PDF 1 → Slaid HTML 1 — Muka depan
 - **AV/Cue:** Muzik sambutan dan mikrofon pengacara.
 
 **[ARAHAN PENTAS: MC1 membuat pengumuman apabila menerima isyarat daripada petugas penyambut tetamu. Jangan menyebut nama atau jawatan tetamu yang belum disahkan.]**
@@ -123,10 +123,10 @@ Dipersilakan semua tetamu mengambil tempat masing-masing.
 
 ### ITEM 2 — MAJLIS BERMULA
 
-- **Masa:** 2:35–2:37 PM
+- **Masa:** 2.35–2.37 petang
 - **Durasi:** 2 minit
 - **Pengacara:** MC1
-- **Slaid:** 1 — Muka depan
+- **Slaid:** Muka PDF 1 → Slaid HTML 1 — Muka depan
 - **AV/Cue:** Muzik latar dihentikan. Mikrofon utama dibuka.
 
 **[ARAHAN PENTAS: MC1 berdiri di rostrum. Pastikan keadaan dewan bersedia dan semua tetamu telah mengambil tempat.]**
@@ -151,10 +151,10 @@ Bagi memulakan majlis, kita akan diiringi dengan alunan Selawat Nabi.
 
 ### ITEM 3 — ALUNAN SELAWAT NABI
 
-- **Masa:** 2:37–2:40 PM
+- **Masa:** 2.37–2.40 petang
 - **Durasi:** 3 minit
 - **Pengacara:** MC1
-- **Slaid:** Tiada slaid khusus (kekal Slaid 1)
+- **Slaid:** Tiada slaid khusus (kekal Slaid HTML 1; tiada muka PDF khusus)
 - **AV/Cue:** Mainkan audio Selawat Nabi yang telah disediakan.
 
 **[ARAHAN PENTAS: MC1 memberikan pengenalan ringkas. Unit siaraya memainkan audio selepas cue.]**
@@ -179,10 +179,10 @@ Seterusnya, majlis diteruskan dengan alunan Asmaulhusna.
 
 ### ITEM 4 — ALUNAN ASMAULHUSNA
 
-- **Masa:** 2:40–2:43 PM
+- **Masa:** 2.40–2.43 petang
 - **Durasi:** 3 minit
 - **Pengacara:** MC1
-- **Slaid:** Tiada slaid khusus (kekal Slaid 1)
+- **Slaid:** Tiada slaid khusus (kekal Slaid HTML 1; tiada muka PDF khusus)
 - **AV/Cue:** Mainkan audio Asmaulhusna yang telah disediakan.
 
 **[ARAHAN PENTAS: MC1 memberikan cue kepada unit siaraya.]**
@@ -209,15 +209,15 @@ Kini, majlis diteruskan dengan nyanyian lagu Negeri Selangor.
 
 ### ITEM 5 — NYANYIAN LAGU NEGERI SELANGOR
 
-- **Masa:** 2:43–2:46 PM
+- **Masa:** 2.43–2.46 petang
 - **Durasi:** 3 minit
 - **Pengacara:** MC1
-- **Slaid:** Tiada slaid khusus (kekal Slaid 1)
+- **Slaid:** Tiada slaid khusus (kekal Slaid HTML 1; tiada muka PDF khusus)
 - **AV/Cue:** Audio rasmi lagu Negeri Selangor.
 
-`[SAHKAN URUTAN LAGU]`
+**Urutan disahkan (PDF muka 5):** Selawat Nabi → Asmaulhusna → Lagu Negeri Selangor → Negaraku.
 
-**[ARAHAN PENTAS: MC1 meminta hadirin berdiri. Petugas memastikan audio yang digunakan ialah fail lagu yang betul. Urutan lagu perlu dimuktamadkan oleh Pengerusi Majlis sebelum hari program.]**
+**[ARAHAN PENTAS: MC1 meminta hadirin berdiri. Petugas memastikan audio yang digunakan ialah fail lagu yang betul. Urutan lagu mengikut buku program muka 5: Selawat Nabi → Asmaulhusna → Lagu Negeri Selangor → Negaraku.]**
 
 **MC1:**
 
@@ -241,13 +241,13 @@ Para hadirin diminta kekal berdiri bagi nyanyian lagu kebangsaan, Negaraku.
 
 ### ITEM 6 — NYANYIAN LAGU NEGARAKU
 
-- **Masa:** 2:46–2:49 PM
+- **Masa:** 2.46–2.49 petang
 - **Durasi:** 3 minit
 - **Pengacara:** MC1
-- **Slaid:** Tiada slaid khusus (kekal Slaid 1)
+- **Slaid:** Tiada slaid khusus (kekal Slaid HTML 1; tiada muka PDF khusus)
 - **AV/Cue:** Audio rasmi lagu Negaraku.
 
-`[SAHKAN URUTAN LAGU]`
+**Urutan disahkan (PDF muka 5):** Selawat Nabi → Asmaulhusna → Lagu Negeri Selangor → Negaraku.
 
 **[ARAHAN PENTAS: Pastikan semua hadirin masih berdiri dan audio Negaraku sedia dimainkan.]**
 
@@ -273,10 +273,10 @@ Majlis seterusnya akan diteruskan dengan ucapan aluan Pengerusi Majlis dan bacaa
 
 ### ITEM 7 — UCAPAN ALUAN PENGERUSI MAJLIS DAN BACAAN DOA
 
-- **Masa:** 2:49–2:57 PM
+- **Masa:** 2.49–2.57 petang
 - **Durasi:** 8 minit
 - **Pengacara:** MC1 dan MC2
-- **Slaid:** Tiada slaid khusus (kekal Slaid 1)
+- **Slaid:** Tiada slaid khusus (kekal Slaid HTML 1; tiada muka PDF khusus)
 - **AV/Cue:** Mikrofon untuk Pengerusi Majlis dan mikrofon pembaca doa.
 
 **[ARAHAN PENTAS: MC1 berada di rostrum. MC2 bersedia di tempat yang ditetapkan untuk membaca doa. Nama Pengerusi Majlis belum diberikan dalam sumber.]**
@@ -325,10 +325,10 @@ Majlis merakamkan ucapan terima kasih kepada MC2 atas pimpinan bacaan doa sebent
 
 ### ITEM 8 — BACAAN AYAT SUCI AL-QURAN
 
-- **Masa:** 2:57–3:02 PM
+- **Masa:** 2.57–3.02 petang
 - **Durasi:** 5 minit
 - **Pengacara:** MC1
-- **Slaid:** Tiada slaid khusus (kekal Slaid 1)
+- **Slaid:** Tiada slaid khusus (kekal Slaid HTML 1; tiada muka PDF khusus)
 - **AV/Cue:** Mikrofon bacaan Al-Quran dan audio sokongan jika diperlukan.
 
 **[ARAHAN PENTAS: Pastikan pembaca Al-Quran bersedia di tempat yang ditetapkan. Sediakan mikrofon yang sesuai. Surah dan ayat belum dinyatakan dalam sumber.]**
@@ -357,13 +357,13 @@ Semoga bacaan tersebut memberikan manfaat dan peringatan kepada kita semua.
 
 ### ITEM 9 — UCAPAN KETUA GURU
 
-- **Masa:** 3:02–3:10 PM
+- **Masa:** 3.02–3.10 petang
 - **Durasi:** 8 minit
 - **Pengacara:** MC1
-- **Slaid:** 2 — Kata aluan Ketua Guru
-- **AV/Cue:** Paparkan slaid 2. Sediakan mikrofon ucapan.
+- **Slaid:** Muka PDF 2 → Slaid HTML 3 — Kata aluan Ketua Guru
+- **AV/Cue:** Paparkan muka PDF 2 (Slaid HTML 3). Sediakan mikrofon ucapan.
 
-**[ARAHAN PENTAS: Unit multimedia memaparkan slaid 2. Pastikan Ustazah Mufidah binti Masroni bersedia untuk menyampaikan ucapan.]**
+**[ARAHAN PENTAS: Unit multimedia memaparkan muka PDF 2 (Slaid HTML 3). Pastikan Ustazah Mufidah binti Masroni bersedia untuk menyampaikan ucapan.]**
 
 **MC1:**
 
@@ -387,10 +387,10 @@ Majlis merakamkan ucapan terima kasih kepada Ustazah Mufidah binti Masroni atas 
 
 ### ITEM 10 — UCAPAN PENGERUSI JPS
 
-- **Masa:** 3:10–3:18 PM
+- **Masa:** 3.10–3.18 petang
 - **Durasi:** 8 minit
 - **Pengacara:** MC1
-- **Slaid:** Tiada slaid khusus (kekal Slaid 1)
+- **Slaid:** Tiada slaid khusus (kekal Slaid HTML 1; tiada muka PDF khusus)
 - **AV/Cue:** Mikrofon ucapan.
 
 **[ARAHAN PENTAS: Unit multimedia mengekalkan paparan yang sesuai. Pastikan Encik Shahrulrazi bin Hj. Omar bersedia untuk menyampaikan ucapan.]**
@@ -425,10 +425,10 @@ Dipersilakan MC2.
 
 ### ITEM 11 — UCAPAN PERASMIAN
 
-- **Masa:** 3:18–3:26 PM
+- **Masa:** 3.18–3.26 petang
 - **Durasi:** 8 minit
 - **Pengacara:** MC2
-- **Slaid:** Tiada slaid khusus (kekal Slaid 1)
+- **Slaid:** Tiada slaid khusus (kekal Slaid HTML 1; tiada muka PDF khusus)
 - **AV/Cue:** Mikrofon perasmi.
 
 Tuan Kamarul Ariffin Abdul Samad
@@ -457,10 +457,10 @@ Majlis merakamkan setinggi-tinggi penghargaan dan ucapan terima kasih kepada Tua
 
 ### ITEM 12 — TAYANGAN VIDEO
 
-- **Masa:** 3:26–3:30 PM
+- **Masa:** 3.26–3.30 petang
 - **Durasi:** 4 minit
 - **Pengacara:** MC2
-- **Slaid:** Tiada slaid khusus (kekal Slaid 1)
+- **Slaid:** Tiada slaid khusus (kekal Slaid HTML 1; tiada muka PDF khusus)
 - **AV/Cue:** Projektor, sistem audio dan fail video yang telah disahkan. Tajuk video: `[TAJUK VIDEO: SAHKAN]`.
 
 **[ARAHAN PENTAS: Unit multimedia memastikan fail video yang betul telah dibuka. Pastikan audio dan paparan projektor berfungsi. MC2 menunggu isyarat daripada unit multimedia sebelum memulakan tayangan.]**
@@ -475,7 +475,7 @@ Dipersilakan para hadirin memberikan perhatian kepada tayangan yang akan diperse
 
 **[ARAHAN PENTAS: UNIT MULTIMEDIA MEMULAKAN TAYANGAN VIDEO. MC2 tidak bercakap sepanjang tayangan berlangsung.]**
 
-**[ARAHAN PENTAS: Setelah video selesai, unit multimedia menghentikan tayangan dan mengembalikan paparan kepada slaid 8 (pembuka Anugerah Khidmat Bakti).]**
+**[ARAHAN PENTAS: Setelah video selesai, unit multimedia menghentikan tayangan dan mengembalikan paparan kepada muka PDF 8 (Slaid HTML 10; pembuka Anugerah Khidmat Bakti).]**
 
 **MC2:**
 
@@ -488,5 +488,32 @@ Kita kini akan memasuki acara penyampaian anugerah sebagai penghargaan terhadap 
 **Peralihan:** Saya, MC2, akan meneruskan pengacaraan bagi **Item 13 — Penyampaian Hadiah Anugerah Khidmat Bakti**.
 
 ---
+
+---
+
+## G. PEMETAAN MUKA PDF → SLAID HTML (28)
+
+**Nota:** Semua nombor "Slaid" dalam lima fail skrip merujuk **muka PDF buku program `APRESIASI EDISI 20266.pdf` (42 m/s)**, bukan nombor slaid deck HTML. Deck HTML semasa mempunyai 28 slaid. Jadual ini memetakan muka PDF kepada slaid HTML berdasarkan `data/slides.json`; ia bukan nombor slaid HTML.
+
+| Muka PDF | Kandungan | Slaid HTML |
+| --- | --- | --- |
+| 1 | Kulit | 1 |
+| 2 | Kata aluan Ketua Guru | 3 |
+| 3 | Kata aluan Ketua Murid | 4 |
+| 4 | Barisan pentadbir & guru | 5 |
+| 5 | Aturcara majlis | 6–7 |
+| 6 / 7 | Jawatankuasa induk / pelaksana | 8 / 9 |
+| 8–12 | Anugerah Khidmat Bakti: Pengawas | 10–12 |
+| 13–15 | Ketua Kelas & Penolong | 13 |
+| 16–18 | Ketua Kebersihan & Penolong | 14 |
+| 19–22 | Cemerlang Inspirasi Akademik | 15–17 |
+| 23–24 | Dedikasi Kehadiran Terbaik | 18 |
+| 25–26 | Inspirasi PBD Terbaik | 19 |
+| 27–28 | Cemerlang UPKK 2025 | 20 |
+| 29–31 | PSRA 2026 (Mumtaz, Jayyid Jiddan) | 21 |
+| 32–33 | Bintang Kokurikulum | 22 |
+| 34–38 | Anugerah Khas & Tokoh (4 tokoh) | 23–24 |
+| 39–41 | Graduasi Tahun 6 (pembuka, lelaki, perempuan) | 25–27 |
+| 42 | Sekalung Penghargaan | 28 |
 
 **TAMAT FAIL 1/5.** Bersambung ke `Skrip-Pengacara-Majlis-2.md` (Item 13 — Anugerah Khidmat Bakti).
