@@ -1278,7 +1278,11 @@
       b.addEventListener('click', function () { setTab(b.dataset.tab); });
     });
 
-    el.auditRefresh.addEventListener('click', loadAudit);
+    el.auditRefresh.addEventListener('click', function () {
+      loadAudit();
+      loadData();
+      renderStatusKemaskini();
+    });
     el.statusRefresh.addEventListener('click', refreshStatus);
     el.semakanRefresh.addEventListener('click', loadSemakan);
     el.sahRefresh.addEventListener('click', loadSah);

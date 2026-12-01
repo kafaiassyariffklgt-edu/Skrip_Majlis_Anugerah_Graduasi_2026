@@ -14,8 +14,8 @@
       "Skrip-Pengacara-Majlis-1.md": "401d56ac6d482cbb3022f3650e992de9c533bb0ed50825a1f9f153cddca4f31d",
       "Skrip-Pengacara-Majlis-2.md": "3c7cb9d99d0fda3db0a33a07fb56387f792223b1964769124a319537054ef3f4",
       "Skrip-Pengacara-Majlis-3.md": "4d11740a0344ed79be0d355d6d8eb4671493fb7a103a785c22ecb85ca821829e",
-      "Skrip-Pengacara-Majlis-4.md": "12d9e32caae4f7bd1ccd8cde4398f706403da11f36240690695db39a9ca45c87",
-      "Skrip-Pengacara-Majlis-5.md": "1225a38e0c4491ce2f9d613ab45a6fc13cfc7be8adb5bbb9658795b8ba1d7406"
+      "Skrip-Pengacara-Majlis-4.md": "e71c5edb63f2177dd9ac3f611c9e7c7be79b4a9e500ca8bd1a28464c3351084b",
+      "Skrip-Pengacara-Majlis-5.md": "6bbcf6cb6b24298e28b0d58eb2b2712ab65fc4c44825ebb8af6a78b5f617f6a4"
     },
     "kiraan": {
       "item_headings": 18,
@@ -23,14 +23,14 @@
       "graduates": 22,
       "check_E1": 67,
       "check_F3": 16,
-      "mc1_labels": 35,
+      "mc1_labels": 33,
       "mc2_labels": 74,
       "mc1_special": 1,
       "mc2_special": 1,
       "stage_1": 41,
       "stage_2": 16,
       "stage_3": 22,
-      "stage_4": 24,
+      "stage_4": 23,
       "stage_5": 12,
       "f_table_rows": 29
     },
@@ -3022,14 +3022,14 @@
                 },
                 {
                   "t": "h4",
-                  "text": "16.2 Tokoh Akademik",
+                  "text": "16.2 Anugerah Tokoh Akademik dan Anugerah Tokoh Kokurikulum",
                   "id": null,
                   "mc": "NEUTRAL"
                 },
                 {
                   "t": "slide",
                   "mc": "NEUTRAL",
-                  "text": "**Slaid 35 (Muka PDF) — Tokoh Akademik**"
+                  "text": "**Slaid 35–36 (Muka PDF) — Tokoh Akademik & Tokoh Kokurikulum**"
                 },
                 {
                   "t": "p",
@@ -3041,17 +3041,26 @@
                   "mc": "MC1",
                   "caption": null,
                   "paras": [
-                    "Kita mulakan dengan Anugerah Tokoh Akademik.",
-                    "Anugerah ini diberikan sebagai pengiktirafan terhadap pencapaian murid dalam bidang akademik.",
-                    "Dengan segala hormatnya, dipersilakan penerima Anugerah Tokoh Akademik:",
-                    "Adik **Muhammad Thaqif Soleh bin Muhammad Hafizi** — 6 Imtiyaz.",
-                    "Tahniah diucapkan."
+                    "Hadirin yang dihormati sekalian,",
+                    "Majlis kita kini melangkah ke penyampaian dua anugerah istimewa yang mengiktiraf keseimbangan kecemerlangan murid, iaitu Anugerah Tokoh Akademik dan Anugerah Tokoh Kokurikulum.",
+                    "Kedua-dua anugerah ini diberikan sebagai penghargaan kepada murid yang bukan sahaja tekun dan cemerlang dalam pelajaran, malah aktif, bersemangat, dan menyerlah dalam penglibatan kokurikulum.",
+                    "Penerima kedua-dua anugerah ini berasal dari Selangor dan dilahirkan pada 30 Ogos 2014 di Hospital Serdang.",
+                    "Beliau merupakan anak sulung daripada tiga orang adik-beradik, cahaya mata kepada pasangan Muhammad Hafizi bin Abd Rahman dan Nadzirah binti Razali.",
+                    "Sebagai anak sulung, beliau mempamerkan kematangan dan disiplin diri yang tinggi dalam menguruskan masa.",
+                    "Dalam bidang akademik, kecemerlangannya terserlah melalui pencapaian cemerlang 9A dalam UPKK serta keputusan Mumtaz dalam PSRA.",
+                    "Kejayaan ini lahir daripada ketekunan belajar, fokus di dalam kelas, serta kesungguhan menguasai ilmu secara berterusan.",
+                    "Sementara itu, dalam bidang kokurikulum, beliau telah mengharumkan nama sekolah dan negeri melalui pencapaian luar biasa dalam acara tulisan jawi.",
+                    "Beliau berjaya meraih johan di peringkat daerah, seterusnya dinobatkan sebagai johan di peringkat negeri, sebelum terpilih menjadi wakil Selangor ke peringkat kebangsaan.",
+                    "Kejayaan ini membuktikan ketekunan latihan, ketelitian seni tulisan, serta semangat juang yang tinggi dalam memartabatkan warisan tulisan jawi.",
+                    "Keseimbangan antara kecemerlangan akademik dan pencapaian kokurikulum menjadikan beliau contoh murid yang holistik dan berdaya saing.",
+                    "Dengan penuh rasa bangga dan sukacitanya, majlis mempersilakan **Muhammad Thaqif Soleh bin Muhammad Hafizi** tampil ke pentas untuk menerima **Anugerah Tokoh Akademik** dan **Anugerah Tokoh Kokurikulum**.",
+                    "Majlis dengan segala hormatnya mempersilakan."
                   ]
                 },
                 {
                   "t": "stage",
                   "mc": "MC1",
-                  "text": "**[ARAHAN PENTAS: Penerima naik ke pentas. Penyampai menyerahkan anugerah. Jurugambar mengambil gambar.]**",
+                  "text": "**[ARAHAN PENTAS: Penerima naik ke pentas. Unit multimedia memaparkan muka PDF 35–36 (Slaid HTML 24). Penyampai menyerahkan kedua-dua anugerah. Jurugambar mengambil gambar.]**",
                   "keep": false
                 },
                 {
@@ -3059,55 +3068,12 @@
                   "mc": "MC1",
                   "caption": null,
                   "paras": [
-                    "Terima kasih. Dipersilakan kembali ke tempat masing-masing."
+                    "Tahniah diucapkan. Terima kasih. Dipersilakan kembali ke tempat masing-masing."
                   ]
                 },
                 {
                   "t": "h4",
-                  "text": "16.3 Tokoh Kokurikulum",
-                  "id": null,
-                  "mc": "NEUTRAL"
-                },
-                {
-                  "t": "slide",
-                  "mc": "NEUTRAL",
-                  "text": "**Slaid 36 (Muka PDF) — Tokoh Kokurikulum**"
-                },
-                {
-                  "t": "p",
-                  "mc": "NEUTRAL",
-                  "text": "`[PENYAMPAI: SAHKAN]`"
-                },
-                {
-                  "t": "speech",
-                  "mc": "MC1",
-                  "caption": null,
-                  "paras": [
-                    "Seterusnya, Anugerah Tokoh Kokurikulum.",
-                    "Anugerah ini merupakan pengiktirafan terhadap penglibatan dan pencapaian murid dalam bidang kokurikulum.",
-                    "Penerima anugerah ini juga merupakan wakil Selangor ke peringkat MIISRA Kebangsaan.",
-                    "Dengan segala hormatnya, dipersilakan penerima Anugerah Tokoh Kokurikulum:",
-                    "Adik **Muhammad Thaqif Soleh bin Muhammad Hafizi** — 6 Imtiyaz.",
-                    "Tahniah diucapkan."
-                  ]
-                },
-                {
-                  "t": "stage",
-                  "mc": "MC1",
-                  "text": "**[ARAHAN PENTAS: Penerima naik ke pentas. Penyampai menyerahkan anugerah. Jurugambar mengambil gambar.]**",
-                  "keep": false
-                },
-                {
-                  "t": "speech",
-                  "mc": "MC1",
-                  "caption": null,
-                  "paras": [
-                    "Terima kasih. Dipersilakan kembali ke tempat masing-masing."
-                  ]
-                },
-                {
-                  "t": "h4",
-                  "text": "16.4 Tokoh Kepimpinan",
+                  "text": "16.3 Tokoh Kepimpinan",
                   "id": null,
                   "mc": "NEUTRAL"
                 },
@@ -3126,11 +3092,18 @@
                   "mc": "MC1",
                   "caption": null,
                   "paras": [
-                    "Majlis diteruskan dengan Anugerah Tokoh Kepimpinan.",
-                    "Anugerah ini diberikan sebagai pengiktirafan terhadap keupayaan murid dalam memikul tanggungjawab dan memperlihatkan ciri-ciri kepimpinan.",
-                    "Dengan segala hormatnya, dipersilakan penerima Anugerah Tokoh Kepimpinan:",
-                    "Adik **Ariqa Fatina binti Muhd Sabri** — 6 Imtiyaz.",
-                    "Tahniah diucapkan."
+                    "Hadirin yang dihormati sekalian,",
+                    "Majlis kita kini diteruskan lagi ke salah satu segmen yang amat bermakna, iaitu penyampaian Anugerah Tokoh Kepimpinan.",
+                    "Pengiktirafan ini dizahirkan sebagai penghargaan kepada murid yang mempamerkan daya kepimpinan yang matang, sikap bertanggungjawab yang tinggi, serta keupayaan menjadi suri teladan kepada rakan-rakan sejawat.",
+                    "Penerima Anugerah Tokoh Kepimpinan pada kali ini merupakan anak jati Banting, Selangor, yang dilahirkan pada 17 Jun 2014 di Hospital Pusrawi Kuala Lumpur.",
+                    "Beliau membesar sebagai anak sulung daripada dua orang adik-beradik dalam keluarga yang penuh kasih sayang, hasil asuhan dan bimbingan Muhd Sabri bin Othman serta Siti Rasyidah binti Mustajap.",
+                    "Sebagai anak sulung, beliau memikul kematangan dan rasa tanggungjawab yang tinggi dalam menguruskan diri serta membimbing adik-beradik di rumah.",
+                    "Nilai kepimpinan semula jadi ini dibawa ke sekolah melalui amanah penting yang digalas sebagai pengawas sekolah.",
+                    "Sepanjang menjalankan tugas sebagai pengawas, beliau mempamerkan komitmen yang tekal, ketegasan yang berhemah, serta sikap adil dalam membantu mengekalkan disiplin dan memastikan kelancaran peraturan sekolah.",
+                    "Keperibadiannya yang mudah didekati dan berwibawa menjadikan beliau contoh teladan yang dihormati oleh para guru serta disenangi oleh rakan sebaya.",
+                    "Sesungguhnya, gabungan kematangan diri, semangat amanah, dan kepimpinan yang berhikmah menjadikan beliau amat layak menerima pengiktirafan ini.",
+                    "Dengan penuh rasa bangga dan sukacitanya, majlis mempersilakan **Ariqa Fatina binti Muhd Sabri** tampil ke pentas bagi menerima **Anugerah Tokoh Kepimpinan**.",
+                    "Majlis dengan segala hormatnya mempersilakan."
                   ]
                 },
                 {
@@ -3144,12 +3117,12 @@
                   "mc": "MC1",
                   "caption": null,
                   "paras": [
-                    "Terima kasih. Dipersilakan kembali ke tempat masing-masing."
+                    "Tahniah diucapkan. Terima kasih. Dipersilakan kembali ke tempat masing-masing."
                   ]
                 },
                 {
                   "t": "h4",
-                  "text": "16.5 Tokoh Sahsiah",
+                  "text": "16.4 Tokoh Sahsiah",
                   "id": null,
                   "mc": "NEUTRAL"
                 },
@@ -3191,7 +3164,7 @@
                 },
                 {
                   "t": "h4",
-                  "text": "16.6 Penutup Anugerah Khas Tokoh",
+                  "text": "16.5 Penutup Anugerah Khas Tokoh",
                   "id": null,
                   "mc": "NEUTRAL"
                 },
@@ -4553,8 +4526,8 @@
                   "text": "Senarai Bintang Kokurikulum disemak."
                 },
                 {
-                  "id": "E1-88a20a500b",
-                  "text": "Empat penerima Anugerah Khas Tokoh disahkan."
+                  "id": "E1-e1f813b5bb",
+                  "text": "Empat anugerah khas tokoh (tiga penerima) disahkan."
                 },
                 {
                   "id": "E1-4df8ab9eef",

@@ -235,7 +235,7 @@ Senarai ini perlu disemak oleh jawatankuasa sebelum tetamu mula memenuhi Dewan I
 - [ ] Senarai UPKK 2025 disemak.
 - [x] Senarai Mumtaz dan Jayyid Jiddan PSRA disahkan: Mumtaz 2 penerima, Jayyid Jiddan 6 penerima.
 - [ ] Senarai Bintang Kokurikulum disemak.
-- [ ] Empat penerima Anugerah Khas Tokoh disahkan.
+- [ ] Empat anugerah khas tokoh (tiga penerima) disahkan.
 - [ ] Kesemua 22 nama graduan disemak.
 
 #### 4. Hadiah dan sijil

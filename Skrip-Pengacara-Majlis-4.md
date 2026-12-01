@@ -80,57 +80,49 @@ Majlis akan menyampaikan empat anugerah khas tokoh pada petang ini.
 
 **[ARAHAN PENTAS: Unit multimedia memaparkan muka PDF 34 (Slaid HTML 23).]**
 
-#### 16.2 Tokoh Akademik
+#### 16.2 Anugerah Tokoh Akademik dan Anugerah Tokoh Kokurikulum
 
-**Slaid 35 (Muka PDF) — Tokoh Akademik**
-
-`[PENYAMPAI: SAHKAN]`
-
-**MC1:**
-
-Kita mulakan dengan Anugerah Tokoh Akademik.
-
-Anugerah ini diberikan sebagai pengiktirafan terhadap pencapaian murid dalam bidang akademik.
-
-Dengan segala hormatnya, dipersilakan penerima Anugerah Tokoh Akademik:
-
-Adik **Muhammad Thaqif Soleh bin Muhammad Hafizi** — 6 Imtiyaz.
-
-Tahniah diucapkan.
-
-**[ARAHAN PENTAS: Penerima naik ke pentas. Penyampai menyerahkan anugerah. Jurugambar mengambil gambar.]**
-
-**MC1:**
-
-Terima kasih. Dipersilakan kembali ke tempat masing-masing.
-
-#### 16.3 Tokoh Kokurikulum
-
-**Slaid 36 (Muka PDF) — Tokoh Kokurikulum**
+**Slaid 35–36 (Muka PDF) — Tokoh Akademik & Tokoh Kokurikulum**
 
 `[PENYAMPAI: SAHKAN]`
 
 **MC1:**
 
-Seterusnya, Anugerah Tokoh Kokurikulum.
+Hadirin yang dihormati sekalian,
 
-Anugerah ini merupakan pengiktirafan terhadap penglibatan dan pencapaian murid dalam bidang kokurikulum.
+Majlis kita kini melangkah ke penyampaian dua anugerah istimewa yang mengiktiraf keseimbangan kecemerlangan murid, iaitu Anugerah Tokoh Akademik dan Anugerah Tokoh Kokurikulum.
 
-Penerima anugerah ini juga merupakan wakil Selangor ke peringkat MIISRA Kebangsaan.
+Kedua-dua anugerah ini diberikan sebagai penghargaan kepada murid yang bukan sahaja tekun dan cemerlang dalam pelajaran, malah aktif, bersemangat, dan menyerlah dalam penglibatan kokurikulum.
 
-Dengan segala hormatnya, dipersilakan penerima Anugerah Tokoh Kokurikulum:
+Penerima kedua-dua anugerah ini berasal dari Selangor dan dilahirkan pada 30 Ogos 2014 di Hospital Serdang.
 
-Adik **Muhammad Thaqif Soleh bin Muhammad Hafizi** — 6 Imtiyaz.
+Beliau merupakan anak sulung daripada tiga orang adik-beradik, cahaya mata kepada pasangan Muhammad Hafizi bin Abd Rahman dan Nadzirah binti Razali.
 
-Tahniah diucapkan.
+Sebagai anak sulung, beliau mempamerkan kematangan dan disiplin diri yang tinggi dalam menguruskan masa.
 
-**[ARAHAN PENTAS: Penerima naik ke pentas. Penyampai menyerahkan anugerah. Jurugambar mengambil gambar.]**
+Dalam bidang akademik, kecemerlangannya terserlah melalui pencapaian cemerlang 9A dalam UPKK serta keputusan Mumtaz dalam PSRA.
+
+Kejayaan ini lahir daripada ketekunan belajar, fokus di dalam kelas, serta kesungguhan menguasai ilmu secara berterusan.
+
+Sementara itu, dalam bidang kokurikulum, beliau telah mengharumkan nama sekolah dan negeri melalui pencapaian luar biasa dalam acara tulisan jawi.
+
+Beliau berjaya meraih johan di peringkat daerah, seterusnya dinobatkan sebagai johan di peringkat negeri, sebelum terpilih menjadi wakil Selangor ke peringkat kebangsaan.
+
+Kejayaan ini membuktikan ketekunan latihan, ketelitian seni tulisan, serta semangat juang yang tinggi dalam memartabatkan warisan tulisan jawi.
+
+Keseimbangan antara kecemerlangan akademik dan pencapaian kokurikulum menjadikan beliau contoh murid yang holistik dan berdaya saing.
+
+Dengan penuh rasa bangga dan sukacitanya, majlis mempersilakan **Muhammad Thaqif Soleh bin Muhammad Hafizi** tampil ke pentas untuk menerima **Anugerah Tokoh Akademik** dan **Anugerah Tokoh Kokurikulum**.
+
+Majlis dengan segala hormatnya mempersilakan.
+
+**[ARAHAN PENTAS: Penerima naik ke pentas. Unit multimedia memaparkan muka PDF 35–36 (Slaid HTML 24). Penyampai menyerahkan kedua-dua anugerah. Jurugambar mengambil gambar.]**
 
 **MC1:**
 
-Terima kasih. Dipersilakan kembali ke tempat masing-masing.
+Tahniah diucapkan. Terima kasih. Dipersilakan kembali ke tempat masing-masing.
 
-#### 16.4 Tokoh Kepimpinan
+#### 16.3 Tokoh Kepimpinan
 
 **Slaid 37 (Muka PDF) — Tokoh Kepimpinan**
 
@@ -138,23 +130,37 @@ Terima kasih. Dipersilakan kembali ke tempat masing-masing.
 
 **MC1:**
 
-Majlis diteruskan dengan Anugerah Tokoh Kepimpinan.
+Hadirin yang dihormati sekalian,
 
-Anugerah ini diberikan sebagai pengiktirafan terhadap keupayaan murid dalam memikul tanggungjawab dan memperlihatkan ciri-ciri kepimpinan.
+Majlis kita kini diteruskan lagi ke salah satu segmen yang amat bermakna, iaitu penyampaian Anugerah Tokoh Kepimpinan.
 
-Dengan segala hormatnya, dipersilakan penerima Anugerah Tokoh Kepimpinan:
+Pengiktirafan ini dizahirkan sebagai penghargaan kepada murid yang mempamerkan daya kepimpinan yang matang, sikap bertanggungjawab yang tinggi, serta keupayaan menjadi suri teladan kepada rakan-rakan sejawat.
 
-Adik **Ariqa Fatina binti Muhd Sabri** — 6 Imtiyaz.
+Penerima Anugerah Tokoh Kepimpinan pada kali ini merupakan anak jati Banting, Selangor, yang dilahirkan pada 17 Jun 2014 di Hospital Pusrawi Kuala Lumpur.
 
-Tahniah diucapkan.
+Beliau membesar sebagai anak sulung daripada dua orang adik-beradik dalam keluarga yang penuh kasih sayang, hasil asuhan dan bimbingan Muhd Sabri bin Othman serta Siti Rasyidah binti Mustajap.
+
+Sebagai anak sulung, beliau memikul kematangan dan rasa tanggungjawab yang tinggi dalam menguruskan diri serta membimbing adik-beradik di rumah.
+
+Nilai kepimpinan semula jadi ini dibawa ke sekolah melalui amanah penting yang digalas sebagai pengawas sekolah.
+
+Sepanjang menjalankan tugas sebagai pengawas, beliau mempamerkan komitmen yang tekal, ketegasan yang berhemah, serta sikap adil dalam membantu mengekalkan disiplin dan memastikan kelancaran peraturan sekolah.
+
+Keperibadiannya yang mudah didekati dan berwibawa menjadikan beliau contoh teladan yang dihormati oleh para guru serta disenangi oleh rakan sebaya.
+
+Sesungguhnya, gabungan kematangan diri, semangat amanah, dan kepimpinan yang berhikmah menjadikan beliau amat layak menerima pengiktirafan ini.
+
+Dengan penuh rasa bangga dan sukacitanya, majlis mempersilakan **Ariqa Fatina binti Muhd Sabri** tampil ke pentas bagi menerima **Anugerah Tokoh Kepimpinan**.
+
+Majlis dengan segala hormatnya mempersilakan.
 
 **[ARAHAN PENTAS: Penerima naik ke pentas. Penyampai menyerahkan anugerah. Jurugambar mengambil gambar.]**
 
 **MC1:**
 
-Terima kasih. Dipersilakan kembali ke tempat masing-masing.
+Tahniah diucapkan. Terima kasih. Dipersilakan kembali ke tempat masing-masing.
 
-#### 16.5 Tokoh Sahsiah
+#### 16.4 Tokoh Sahsiah
 
 **Slaid 38 (Muka PDF) — Tokoh Sahsiah**
 
@@ -178,7 +184,7 @@ Tahniah diucapkan.
 
 Terima kasih. Dipersilakan kembali ke tempat masing-masing.
 
-#### 16.6 Penutup Anugerah Khas Tokoh
+#### 16.5 Penutup Anugerah Khas Tokoh
 
 **MC1:**
 

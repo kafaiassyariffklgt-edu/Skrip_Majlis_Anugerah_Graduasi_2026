@@ -8,6 +8,34 @@ const path = require('path');
 const ROOT = __dirname;
 process.chdir(ROOT);
 
+/* Cari git walaupun PATH belum dikemas kini selepas pemasangan (Windows). */
+function resolveGit() {
+  const candidates = [process.env.GIT_BIN, 'git'];
+  if (process.platform === 'win32') {
+    const pf = process.env.ProgramFiles || 'C:\\Program Files';
+    const pf86 = process.env['ProgramFiles(x86)'] || 'C:\\Program Files (x86)';
+    const local = process.env.LOCALAPPDATA || '';
+    candidates.push(
+      path.join(pf, 'Git', 'cmd', 'git.exe'),
+      path.join(pf86, 'Git', 'cmd', 'git.exe'),
+      path.join(local, 'Programs', 'Git', 'cmd', 'git.exe')
+    );
+  }
+  for (const bin of candidates) {
+    if (!bin) continue;
+    try {
+      execFileSync(bin, ['--version'], {
+        stdio: 'ignore',
+        env: { ...process.env, GIT_TERMINAL_PROMPT: '0' }
+      });
+      return bin;
+    } catch {}
+  }
+  return null;
+}
+
+const GIT = resolveGit();
+
 function die(m) {
   console.error('\n❌ ' + m);
   process.exit(1);
@@ -96,9 +124,10 @@ function git(args, { auth = false, soft = false } = {}) {
   const a = auth ? ['-c', 'http.extraheader=' + AUTH, ...args] : args;
 
   try {
-    return execFileSync('git', a, {
+    return execFileSync(GIT, a, {
       encoding: 'utf8',
-      stdio: ['ignore', 'pipe', 'pipe']
+      stdio: ['ignore', 'pipe', 'pipe'],
+      env: { ...process.env, GIT_TERMINAL_PROMPT: '0' }
     }).trim();
   } catch (e) {
     if (soft) return null;
@@ -110,10 +139,8 @@ function git(args, { auth = false, soft = false } = {}) {
   }
 }
 
-try {
-  git(['--version']);
-} catch {
-  die('Git tidak dipasang. Muat turun di https://git-scm.com');
+if (!GIT) {
+  die('Git tidak dipasang. Pasang dengan: winget install --id Git.Git -e');
 }
 
 /* ---------- 3. Fail/pattern sulit ----------
@@ -166,15 +193,23 @@ if (!git(['rev-parse', '--verify', 'HEAD'], { soft: true })) {
   git(['symbolic-ref', 'HEAD', 'refs/heads/' + BRANCH], { soft: true });
 }
 
-if (E.GIT_NAME) git(['config', 'user.name', E.GIT_NAME]);
-if (E.GIT_EMAIL) git(['config', 'user.email', E.GIT_EMAIL]);
+const emailOk = v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(v || '').trim());
+const currentName = git(['config', 'user.name'], { soft: true });
+const currentEmail = git(['config', 'user.email'], { soft: true });
 
-if (
-  !git(['config', 'user.name'], { soft: true }) ||
-  !git(['config', 'user.email'], { soft: true })
-) {
-  die('Isi GIT_NAME dan GIT_EMAIL dalam .env, atau set git config --global user.name/user.email.');
+let gitName = (E.GIT_NAME || '').trim() || currentName || E.GITHUB_USER;
+let gitEmail = (E.GIT_EMAIL || '').trim();
+
+if (gitEmail && !emailOk(gitEmail)) {
+  console.log(`⚠️  GIT_EMAIL tidak sah ("${gitEmail}") — guna alamat noreply GitHub.`);
+  gitEmail = '';
 }
+if (!emailOk(gitEmail)) {
+  gitEmail = emailOk(currentEmail) ? currentEmail : `${E.GITHUB_USER}@users.noreply.github.com`;
+}
+
+git(['config', 'user.name', gitName]);
+git(['config', 'user.email', gitEmail]);
 
 git(['remote', 'remove', 'origin'], { soft: true });
 git(['remote', 'add', 'origin', REMOTE]);
