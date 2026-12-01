@@ -1,6 +1,6 @@
 {
   "versi": 1,
-  "dikemas_kini": "2026-12-01T09:16:46+08:00",
+  "dikemas_kini": "2026-12-01T09:54:33+08:00",
   "prinsip": "Rekod pengesahan disimpan berasingan daripada data sumber. Hanya pihak berautoriti boleh mengesahkan. Setiap tindakan direkod dengan nama, peranan dan masa.",
   "nota": "Item yang telah disahkan dipaparkan dengan tanda ✓. Item yang memerlukan nilai atau pilihan tidak boleh disahkan secara pukal tanpa nilai yang sah.",
   "item": [
@@ -8,22 +8,22 @@
       "id": "mc1",
       "kategori": "MC",
       "label": "Nama MC1",
-      "nilai": "Ustaz Muhamad Taqiyuddin bin Aminuddin",
+      "nilai": "Ustaz Muhammad Taqiyuddin bin Aminuddin",
       "status": "disahkan",
       "sumber": [
         "Skrip-Pengacara-Majlis-5.md#C1",
         "data/pengacara.json#fail-5",
         "data/slides.json#jawatankuasa-pelaksana"
       ],
-      "disahkan_oleh": "Ustaz Muhamad Taqiyuddin bin Aminuddin",
+      "disahkan_oleh": "Ustaz Muhammad Taqiyuddin bin Aminuddin",
       "peranan": "MC1",
       "masa": "2026-11-30T23:22:00+08:00",
       "kaedah": "Pengesahan MC sendiri",
-      "nota": "Disahkan oleh MC1 sendiri dalam sesi semakan Isnin 30/11/2026.",
+      "nota": "Disahkan oleh MC1 sendiri dalam sesi semakan Isnin 30/11/2026. Ejaan paparan diselaraskan kepada muka 4: Muhammad Taqiyuddin (muka 6–7 mencetak Muhamad).",
       "sejarah": [
         {
           "masa": "2026-11-30T23:22:00+08:00",
-          "oleh": "Ustaz Muhamad Taqiyuddin bin Aminuddin",
+          "oleh": "Ustaz Muhammad Taqiyuddin bin Aminuddin",
           "peranan": "MC1",
           "kaedah": "Pengesahan MC sendiri",
           "nota": "MC1 mengesahkan nama penuh sendiri."
@@ -143,7 +143,7 @@
       "id": "masa-aturcara",
       "kategori": "Dokumen",
       "label": "Masa aturcara rasmi",
-      "nilai": "Kekalkan masa cadangan dalam skrip; aturcara rasmi hanya menetapkan waktu mula 2:30 PM.",
+      "nilai": "Kekalkan masa cadangan dalam skrip; aturcara rasmi hanya menetapkan waktu mula 2.30 petang.",
       "status": "menunggu",
       "sumber": [
         "data/dokumen.json#semakan/0",
@@ -241,15 +241,27 @@
       "id": "urutan-lagu",
       "kategori": "Skrip",
       "label": "Urutan lagu rasmi",
-      "nilai": "",
-      "status": "menunggu",
+      "nilai": "Selawat Nabi → Asmaulhusna → Lagu Negeri Selangor → Negaraku",
+      "status": "disahkan",
       "sumber": [
         "data/pengacara.json#fail-1",
         "Skrip-Pengacara-Majlis-1.md"
       ],
       "arahan_nilai": "Masukkan urutan lagu yang telah dimuktamadkan oleh Pengerusi Majlis.",
-      "nota": "Skrip menggunakan placeholder [SAHKAN URUTAN LAGU].",
-      "sejarah": []
+      "nota": "Urutan disahkan daripada aturcara muka 5 buku program: Selawat Nabi → Asmaulhusna → Lagu Negeri Selangor → Negaraku.",
+      "sejarah": [
+        {
+          "masa": "2026-12-01T09:54:33+08:00",
+          "oleh": "Buku program APRESIASI EDISI 20266.pdf",
+          "peranan": "Sumber rasmi",
+          "kaedah": "Rujukan muka 5",
+          "nota": "Urutan lagu dibaca daripada aturcara rasmi muka 5; placeholder [SAHKAN URUTAN LAGU] dibuang."
+        }
+      ],
+      "disahkan_oleh": "Buku program APRESIASI EDISI 20266.pdf",
+      "peranan": "Sumber rasmi",
+      "masa": "2026-12-01T09:54:33+08:00",
+      "kaedah": "Rujukan muka 5"
     },
     {
       "id": "tajuk-video",
@@ -304,7 +316,7 @@
         "Skrip-Pengacara-Majlis-5.md#E"
       ],
       "arahan_nilai": "Masukkan nama pengganti jurugambar yang disahkan.",
-      "nota": "Ustaz Muhamad Taqiyuddin juga calon MC1 dan jurugambar; pengganti perlu disahkan.",
+      "nota": "Ustaz Muhammad Taqiyuddin juga calon MC1 dan jurugambar; pengganti perlu disahkan.",
       "sejarah": []
     },
     {

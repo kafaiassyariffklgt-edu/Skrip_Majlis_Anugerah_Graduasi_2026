@@ -4,25 +4,25 @@
       "id": "pembukaan",
       "no": 1,
       "title": "Pembukaan",
-      "masa": "2:30 PM"
+      "masa": "2.30 petang"
     },
     {
       "id": "majlis",
       "no": 2,
       "title": "Aturcara",
-      "masa": "2:30 PM"
+      "masa": "2.30 petang"
     },
     {
       "id": "anugerah",
       "no": 3,
       "title": "Anugerah",
-      "masa": "2:30 PM"
+      "masa": "2.30 petang"
     },
     {
       "id": "graduasi",
       "no": 4,
       "title": "Graduasi & Penutup",
-      "masa": "2:30 PM"
+      "masa": "2.30 petang"
     }
   ],
   "slides": [
@@ -36,8 +36,8 @@
       "title": "Majlis Anugerah Kecemerlangan & Graduasi Tahun 2026",
       "subtitle": "Meraikan kecemerlangan, kepimpinan dan dedikasi murid Tahun 6.",
       "meta": [
-        "Rabu 2/12/2026",
-        "2:30 PM",
+        "Rabu, 2 Disember 2026",
+        "2.30 petang",
         "Dewan Imtiyaz",
         "22 graduan"
       ],
@@ -48,7 +48,7 @@
           "p": [
             "Majlis Anugerah Kecemerlangan & Graduasi Tahun 2026 diadakan di Dewan Imtiyaz, KAFA Integrasi As-Syariff.",
             "Seramai 22 murid Tahun 6 diraikan: 11 murid lelaki dan 11 murid perempuan.",
-            "Sumber kandungan: Rujukan Majlis Anugerah Graduasi 2026."
+            "Sumber kandungan: APRESIASI EDISI 20266.pdf (buku program 42 m/s)."
           ]
         }
       ]
@@ -63,11 +63,15 @@
       "items": [
         {
           "h": "Tarikh",
-          "b": "Rabu 2/12/2026"
+          "b": "2 Disember 2026"
+        },
+        {
+          "h": "Hari",
+          "b": "Rabu"
         },
         {
           "h": "Masa",
-          "b": "2:30 PM"
+          "b": "2.30 petang"
         },
         {
           "h": "Tempat",
@@ -86,7 +90,7 @@
           "b": "22 murid Tahun 6 · 11 lelaki · 11 perempuan"
         }
       ],
-      "nota": "Sumber: Rujukan Majlis Anugerah Graduasi 2026."
+      "nota": "Sumber: APRESIASI EDISI 20266.pdf (buku program 42 m/s)."
     },
     {
       "id": "ucapan-ketua-guru",
@@ -170,7 +174,7 @@
         ],
         [
           "Guru Kelas 3 Mumtaz",
-          "Ustaz Muhamad Taqiyuddin bin Aminuddin"
+          "Ustaz Muhammad Taqiyuddin bin Aminuddin"
         ],
         [
           "GPK Kokurikulum & Guru Kelas 5 Imtiyaz",
@@ -230,7 +234,7 @@
           "who": "Ustazah Mufidah binti Masroni"
         }
       ],
-      "nota": "Masa mula: 2:30 PM. Sumber tidak menyatakan anggaran masa bagi setiap item."
+      "nota": "Masa mula: 2.30 petang. Sumber tidak menyatakan anggaran masa bagi setiap item."
     },
     {
       "id": "aturcara-2",
@@ -283,7 +287,7 @@
           "text": "Jamuan & bersurai"
         }
       ],
-      "nota": "Masa mula: 2:30 PM. Sumber tidak menyatakan anggaran masa bagi setiap item."
+      "nota": "Masa mula: 2.30 petang. Sumber tidak menyatakan anggaran masa bagi setiap item."
     },
     {
       "id": "jawatankuasa-induk",
@@ -336,7 +340,7 @@
         [
           "Juruacara",
           [
-            "Ustaz Muhamad Taqiyuddin bin Aminuddin",
+            "Ustaz Muhammad Taqiyuddin bin Aminuddin",
             "Ustaz Muhammad Aiman bin Mohamad Rafee"
           ]
         ],
@@ -419,7 +423,7 @@
         [
           "Jurugambar",
           [
-            "Ustaz Muhamad Taqiyuddin bin Aminuddin"
+            "Ustaz Muhammad Taqiyuddin bin Aminuddin"
           ]
         ],
         [
