@@ -12,7 +12,7 @@ majlis: "Majlis Anugerah Kecemerlangan & Graduasi Tahun 2026"
 
 ### ITEM 14 — PENYAMPAIAN HADIAH ANUGERAH INSPIRASI KECEMERLANGAN
 
-- **Masa:** 3.50–4.17 petang
+- **Masa:** 3:50–4:17 PM
 - **Durasi:** 27 minit `[CADANGAN]`
 - **Pengacara:** MC2
 - **Slaid:** 19–33
@@ -241,8 +241,6 @@ Dipersilakan semua penerima kembali ke tempat masing-masing.
 
 #### 14.6 Anugerah Mumtaz PSRA 2026
 
-`[SAHKAN: SENARAI MUMTAZ DAN JAYYID JIDDAN SAMA]`
-
 `[PENYAMPAI: SAHKAN]`
 
 **Slaid 29–30 — Cemerlang PSRA 2026 (Mumtaz PSRA)**
@@ -255,30 +253,12 @@ Majlis diteruskan dengan **Anugerah Mumtaz PSRA 2026**.
 
 Anugerah ini diberikan kepada murid yang memperoleh pencapaian cemerlang dalam PSRA.
 
-Kita mulakan dengan penerima yang memperoleh **9A**.
+**Dua penerima Mumtaz PSRA:**
 
-**Kategori 9A**
-
-Adik **Muhammad Thaqif Soleh bin Muhammad Hafizi**, dari Kelas 6 Imtiyaz.
-
-**[ARAHAN PENTAS: Penerima naik ke pentas dan menerima hadiah.]**
-
-Seterusnya, penerima yang memperoleh **8A**.
-
-**Kategori 8A**
-
-1. Adik **Muhammad Adam Hakimie bin Muhd Saifulnazri**, dari Kelas 6 Imtiyaz.
-2. Adik **Nurul Ain Nadzirah binti Mohd Basyirun**, dari Kelas 6 Imtiyaz.
+1. Adik **Muhammad Thaqif Soleh bin Muhammad Hafizi**, dari Kelas 6 Imtiyaz.
+2. Adik **Muhammad Adam Hakimie bin Muhd Saifulnazri**, dari Kelas 6 Imtiyaz.
 
 **[ARAHAN PENTAS: Kedua-dua penerima naik ke pentas dan menerima hadiah.]**
-
-Seterusnya, penerima yang memperoleh **7A**.
-
-**Kategori 7A**
-
-Adik **Ariqa Fatina binti Muhd Sabri**, dari Kelas 6 Imtiyaz.
-
-**[ARAHAN PENTAS: Penerima naik ke pentas dan menerima hadiah.]**
 
 **MC2:**
 
@@ -287,8 +267,6 @@ Tahniah diucapkan kepada semua penerima Anugerah Mumtaz PSRA 2026.
 Dipersilakan kembali ke tempat masing-masing.
 
 #### 14.7 Anugerah Jayyid Jiddan PSRA 2026
-
-`[SAHKAN: SENARAI MUMTAZ DAN JAYYID JIDDAN SAMA]`
 
 `[PENYAMPAI: SAHKAN]`
 
@@ -300,32 +278,16 @@ Dipersilakan kembali ke tempat masing-masing.
 
 Seterusnya, majlis menyampaikan **Anugerah Jayyid Jiddan PSRA 2026**.
 
-Dipersilakan penerima yang telah disenaraikan bagi kategori ini.
+**Enam penerima Jayyid Jiddan PSRA:**
 
-Kita mulakan dengan penerima yang memperoleh **9A**.
+1. Adik **Muhammad Sharill bin Saparang**, dari Kelas 6 Imtiyaz.
+2. Adik **Zulhakimi bin Zulfikri**, dari Kelas 6 Imtiyaz.
+3. Adik **Ariqa Fatina binti Muhd Sabri**, dari Kelas 6 Imtiyaz.
+4. Adik **Noor Hanieza Nadhira binti Noor Hazlyin**, dari Kelas 6 Imtiyaz.
+5. Adik **Nur Syazwani binti Rusman**, dari Kelas 6 Imtiyaz.
+6. Adik **Nurul Ain Nadzirah binti Mohd Basyirun**, dari Kelas 6 Imtiyaz.
 
-**Kategori 9A**
-
-Adik **Muhammad Thaqif Soleh bin Muhammad Hafizi**, dari Kelas 6 Imtiyaz.
-
-**[ARAHAN PENTAS: Penerima naik ke pentas dan menerima hadiah.]**
-
-Seterusnya, penerima yang memperoleh **8A**.
-
-**Kategori 8A**
-
-1. Adik **Muhammad Adam Hakimie bin Muhd Saifulnazri**, dari Kelas 6 Imtiyaz.
-2. Adik **Nurul Ain Nadzirah binti Mohd Basyirun**, dari Kelas 6 Imtiyaz.
-
-**[ARAHAN PENTAS: Kedua-dua penerima naik ke pentas dan menerima hadiah.]**
-
-Seterusnya, penerima yang memperoleh **7A**.
-
-**Kategori 7A**
-
-Adik **Ariqa Fatina binti Muhd Sabri**, dari Kelas 6 Imtiyaz.
-
-**[ARAHAN PENTAS: Penerima naik ke pentas dan menerima hadiah.]**
+**[ARAHAN PENTAS: Semua enam penerima naik ke pentas mengikut urutan dan menerima hadiah.]**
 
 **MC2:**
 
@@ -333,7 +295,7 @@ Tahniah diucapkan kepada semua penerima Anugerah Jayyid Jiddan PSRA 2026.
 
 Dipersilakan kembali ke tempat masing-masing.
 
-**[NOTA DATA: Senarai penerima Mumtaz PSRA dan Jayyid Jiddan PSRA adalah sama dalam sumber yang diberikan. Kedua-dua kategori dikekalkan mengikut aturcara dan tidak digabungkan. Pihak penganjur perlu mengesahkan sama ada pengulangan ini memang disengajakan.]**
+**[NOTA DATA: Senarai PSRA telah disahkan pada Selasa 1/12/2026. Mumtaz PSRA mempunyai 2 penerima; Jayyid Jiddan PSRA mempunyai 6 penerima. Kedua-dua kategori kekal berasingan.]**
 
 #### 14.8 Anugerah Bintang Kokurikulum 2026
 
@@ -393,7 +355,7 @@ Semoga segala pencapaian ini menjadi dorongan untuk terus menuntut ilmu, memperb
 
 Hadirin sekalian,
 
-Majlis seterusnya akan diserikan dengan persembahan daripada murid-murid KAFA Integrasi As-Syarif.
+Majlis seterusnya akan diserikan dengan persembahan daripada murid-murid KAFA Integrasi As-Syariff.
 
 Bagi mengendalikan acara persembahan ini, saya menyerahkan tugas pengacaraan kepada **MC1**.
 

@@ -1,13 +1,31 @@
 {
   "tajuk": "Majlis Anugerah Kecemerlangan & Graduasi Tahun 2026",
-  "peringkat": "KAFA Integrasi As-Syarif · 2 Disember 2026",
+  "peringkat": "KAFA Integrasi As-Syariff · Rabu 2/12/2026",
   "fakta": [
-    ["Tarikh", "2 Disember 2026"],
-    ["Masa", "2.30 petang"],
-    ["Tempat", "Dewan Imtiyaz"],
-    ["Institusi", "KAFA Integrasi As-Syarif"],
-    ["Dirasmikan oleh", "Encik Hilmi Ali bin Daus"],
-    ["Graduan", "22 murid Tahun 6 (11 lelaki, 11 perempuan)"]
+    [
+      "Tarikh",
+      "Rabu 2/12/2026"
+    ],
+    [
+      "Masa",
+      "2:30 PM"
+    ],
+    [
+      "Tempat",
+      "Dewan Imtiyaz"
+    ],
+    [
+      "Institusi",
+      "KAFA Integrasi As-Syariff"
+    ],
+    [
+      "Dirasmikan oleh",
+      "Tuan Kamarul Ariffin Abdul Samad"
+    ],
+    [
+      "Graduan",
+      "22 murid Tahun 6 (11 lelaki, 11 perempuan)"
+    ]
   ],
   "dokumen": [
     {
@@ -25,32 +43,12 @@
   ],
   "halaman": "majlis-anugerah-2026.html",
   "checklist": "checklist.html",
-  "nota": "Dokumentasi disusun daripada Rujukan_Majlis_Anugerah_Graduasi_2026.md. Beberapa butiran memerlukan pengesahan penyelaras; lihat nota semakan.",
+  "nota": "Dokumentasi disusun daripada Rujukan_Majlis_Anugerah_Graduasi_2026.md. Perasmi, senarai PSRA, ejaan rasmi As-Syariff dan dasar pengawas Tahun 1/2 telah disahkan pada Selasa 1/12/2026; nota semakan yang tinggal ialah isu terbuka.",
   "semakan": [
     {
-      "slide": "1 & 5",
-      "isu": "Nama perasmi berbeza: muka depan 'Encik Hilmi Ali bin Daus'; aturcara Item 11 'Tuan Kamarul Ariffin Abdul Samad'.",
-      "tindakan": "Sahkan nama perasmi rasmi sebelum majlis; selaraskan muka depan, aturcara dan skrip."
-    },
-    {
-      "slide": "Pelbagai",
-      "isu": "Teks paparan menggunakan 'As-Syarif', tetapi fail logo dan teks alt menggunakan 'As-Syariff'.",
-      "tindakan": "Sahkan ejaan rasmi; selaraskan teks, logo dan nama fail."
-    },
-    {
-      "slide": "28, 30, 31",
-      "isu": "Senarai penerima UPKK, Mumtaz PSRA dan Jayyid Jiddan PSRA sama sepenuhnya (4 nama, gred 9A/8A/7A).",
-      "tindakan": "Sahkan sama ada senarai Jayyid Jiddan sepatutnya berbeza; jangan gabungkan atau reka nama."
-    },
-    {
       "slide": "5",
-      "isu": "Aturcara rasmi hanya menyatakan waktu mula 2.30 petang; tiada anggaran masa setiap item, manakala skrip pengacara menggunakan masa cadangan.",
+      "isu": "Aturcara rasmi hanya menyatakan waktu mula 2:30 PM; tiada anggaran masa setiap item, manakala skrip pengacara menggunakan masa cadangan.",
       "tindakan": "Kekalkan aturcara tanpa masa rekaan; masa cadangan dalam skrip pengacara perlu disahkan penyelaras."
-    },
-    {
-      "slide": "8–12",
-      "isu": "Tiada senarai pengawas untuk 1 Mumtaz dan 2 Mumtaz dalam sumber.",
-      "tindakan": "Ditanda 'Tiada senarai dalam sumber'; sahkan dengan guru kelas."
     },
     {
       "slide": "2, 3",

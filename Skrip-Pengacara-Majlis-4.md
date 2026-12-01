@@ -12,7 +12,7 @@ majlis: "Majlis Anugerah Kecemerlangan & Graduasi Tahun 2026"
 
 ### ITEM 15 — PERSEMBAHAN MURID
 
-- **Masa:** 4.17–4.22 petang
+- **Masa:** 4:17–4:22 PM
 - **Durasi:** 5 minit `[CADANGAN]`
 - **Pengacara:** MC1
 - **Slaid:** Tiada slaid khusus (kekal slaid terakhir atau kembali ke Slaid 1 `[SAHKAN]`)
@@ -26,7 +26,7 @@ majlis: "Majlis Anugerah Kecemerlangan & Graduasi Tahun 2026"
 
 Hadirin yang dihormati,
 
-Majlis diteruskan dengan persembahan daripada murid-murid KAFA Integrasi As-Syarif.
+Majlis diteruskan dengan persembahan daripada murid-murid KAFA Integrasi As-Syariff.
 
 Dipersilakan para hadirin memberikan perhatian dan menikmati persembahan yang akan disampaikan.
 
@@ -54,7 +54,7 @@ Semoga pengalaman dan penglibatan dalam aktiviti seperti ini dapat membantu memb
 
 ### ITEM 16 — PENYAMPAIAN ANUGERAH KHAS TOKOH
 
-- **Masa:** 4.22–4.32 petang
+- **Masa:** 4:22–4:32 PM
 - **Durasi:** 10 minit `[CADANGAN]`
 - **Pengacara:** MC1
 - **Slaid:** 34–38
@@ -192,7 +192,7 @@ Semoga pengiktirafan ini menjadi dorongan untuk terus berusaha, memperkukuh pote
 
 Hadirin yang dihormati,
 
-Kini tibalah kita kepada acara yang dinanti-nantikan, iaitu Majlis Graduasi Tahun 6 KAFA Integrasi As-Syarif bagi tahun 2026.
+Kini tibalah kita kepada acara yang dinanti-nantikan, iaitu Majlis Graduasi Tahun 6 KAFA Integrasi As-Syariff bagi tahun 2026.
 
 Dengan itu, saya menyerahkan tugas pengacaraan kepada **MC2** untuk mengendalikan **Item 17 — Penyampaian Sijil Graduasi Tahun 6**.
 
@@ -202,7 +202,7 @@ Dipersilakan MC2.
 
 ### ITEM 17 — PENYAMPAIAN SIJIL GRADUASI TAHUN 6
 
-- **Masa:** 4.32–4.52 petang
+- **Masa:** 4:32–4:52 PM
 - **Durasi:** 20 minit `[CADANGAN]`
 - **Pengacara:** MC2
 - **Slaid:** 39–41 (39 pembuka; 40 murid lelaki; 41 murid perempuan)
@@ -218,7 +218,7 @@ Dipersilakan MC2.
 
 Hadirin yang dihormati,
 
-Kini kita sampai kepada acara penyampaian sijil graduasi bagi murid-murid Tahun 6 KAFA Integrasi As-Syarif.
+Kini kita sampai kepada acara penyampaian sijil graduasi bagi murid-murid Tahun 6 KAFA Integrasi As-Syariff.
 
 Pada tahun ini, seramai 22 orang murid Tahun 6, terdiri daripada 11 orang murid lelaki dan 11 orang murid perempuan, akan diraikan dalam Majlis Graduasi Tahun 2026.
 
@@ -434,11 +434,11 @@ Graduan perempuan kesebelas dan terakhir (22/22):
 
 Alhamdulillah.
 
-Selesailah sudah penyampaian sijil graduasi kepada 22 orang murid Tahun 6 KAFA Integrasi As-Syarif bagi tahun 2026.
+Selesailah sudah penyampaian sijil graduasi kepada 22 orang murid Tahun 6 KAFA Integrasi As-Syariff bagi tahun 2026.
 
 Setinggi-tinggi tahniah diucapkan kepada semua graduan.
 
-Semoga segala ilmu dan pengalaman yang diperoleh sepanjang berada di KAFA Integrasi As-Syarif menjadi bekalan yang bermanfaat untuk melangkah ke alam pendidikan seterusnya.
+Semoga segala ilmu dan pengalaman yang diperoleh sepanjang berada di KAFA Integrasi As-Syariff menjadi bekalan yang bermanfaat untuk melangkah ke alam pendidikan seterusnya.
 
 **[ARAHAN PENTAS: SEMUA GRADUAN BERKUMPUL DI ATAS PENTAS UNTUK GAMBAR BERAMAI-RAMAI. Jurugambar mengambil gambar rasmi. Petugas membantu menyusun graduan mengikut kesesuaian ruang.]**
 
@@ -454,7 +454,7 @@ Dipersilakan semua graduan untuk kekal di pentas bagi sesi fotografi bersama pih
 
 ### ITEM 18 — JAMUAN DAN BERSURAI
 
-- **Masa:** 4.52–5.00 petang
+- **Masa:** 4:52–5:00 PM
 - **Durasi:** 8 minit `[CADANGAN]`
 - **Pengacara:** MC2
 - **Slaid:** 42 — Sekalung Penghargaan
@@ -468,7 +468,7 @@ Dipersilakan semua graduan untuk kekal di pentas bagi sesi fotografi bersama pih
 
 Hadirin yang dihormati,
 
-Dengan berakhirnya penyampaian sijil graduasi sebentar tadi, maka sampailah kita ke penghujung Majlis Anugerah Kecemerlangan dan Graduasi Tahun 2026 KAFA Integrasi As-Syarif.
+Dengan berakhirnya penyampaian sijil graduasi sebentar tadi, maka sampailah kita ke penghujung Majlis Anugerah Kecemerlangan dan Graduasi Tahun 2026 KAFA Integrasi As-Syariff.
 
 Pihak majlis merakamkan setinggi-tinggi penghargaan dan ucapan terima kasih kepada semua tetamu jemputan, pihak pengurusan, guru-guru, ibu bapa serta semua pihak yang telah memberikan kerjasama dalam menjayakan majlis ini.
 

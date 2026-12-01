@@ -1,9 +1,9 @@
 # Majlis Anugerah Kecemerlangan & Graduasi 2026
 
-Laman statik vanila (HTML/CSS/ES modules) untuk **Majlis Anugerah Kecemerlangan & Graduasi Tahun 2026**, KAFA Integrasi As-Syarif.
+Laman statik vanila (HTML/CSS/ES modules) untuk **Majlis Anugerah Kecemerlangan & Graduasi Tahun 2026**, KAFA Integrasi As-Syariff.
 
-- **Tarikh:** 2 Disember 2026
-- **Masa:** 2.30 petang
+- **Tarikh:** Rabu 2/12/2026
+- **Masa:** 2:30 PM
 - **Tempat:** Dewan Imtiyaz
 - **Graduan:** 22 murid Tahun 6 (11 lelaki, 11 perempuan)
 - **Slaid:** 28 slaid dalam 4 sesi
@@ -30,7 +30,7 @@ Menu sisi mempunyai tiga bahagian boleh buka/tutup:
 2. **Semua slaid** — carian dan senarai semua slaid mengikut sesi.
 3. **Skrip pengacara majlis** — pautan ke halaman `pengacara.html`, kelima-lima fail skrip, jadual run of show dan senarai semak E1/F3. Ini halaman bacaan berasingan, bukan slaid baharu.
 
-“Menu majlis”, “Semua slaid” dan “Skrip pengacara majlis” bermula dalam keadaan tertutup. Klik salah satu untuk membuka. Panel tema dibuka melalui `07 Tetapan` atau butang gear. Tema terbina ialah **Zamrud** (lalai), **Nilam**, **Delima**, **Gading**, **Sutera**, **Kabut**, **Lupin**, **Zaitun** dan **Mutiara** — sembilan tema, termasuk lima tema cerah yang tenang dan minimalis.
+“Menu majlis”, “Semua slaid” dan “Skrip pengacara majlis” bermula dalam keadaan tertutup. Klik salah satu untuk membuka. Panel tema dibuka melalui `07 Tetapan` atau butang gear. Tema terbina ialah **Nilam** (lalai), **Zamrud**, **Delima**, **Gading**, **Sutera**, **Kabut**, **Lupin**, **Zaitun** dan **Mutiara** — sembilan tema, termasuk lima tema cerah yang tenang dan minimalis.
 
 Pilihan tema dikongsi oleh slaid, dokumentasi dan check-list melalui kunci `localStorage` yang sama: `majlis-theme`. Anda juga boleh menambah **tema adat** tanpa had: tema ke-10, ke-11, ke-12 dan seterusnya. Buka `07 Tetapan` (atau butang “＋ Tema baharu” di dokumentasi/check-list), masukkan nama serta tiga warna (latar, panel, aksen), kemudian tekan **Tambah & guna**. Tema adat disimpan dalam kunci `majlis-tema-adat` pada pelayar ini dan boleh dibuang dengan butang × pada kad tema.
 
@@ -72,12 +72,13 @@ Suntingan ini **tidak** mengubah `data/slides.json` atau `data/dokumen.json`. Gu
 ## Struktur projek
 
 - `data/slides.json` — semua kandungan slaid dan data majlis.
-- `data/dokumen.json` - metadata dokumentasi, pautan muat turun dan 6 nota semakan terbuka.
+- `data/dokumen.json` - metadata dokumentasi, pautan muat turun dan 2 nota semakan terbuka.
 - `data/fx.json` — tetapan gerakan, navigasi dan UI (ripple, tilt, sidebar, label).
 - `data/pengacara.json` — hasil parse lima fail skrip pengacara; dibaca oleh `pengacara.html`.
 - `Skrip-Pengacara-Majlis-1.md` … `-5.md` — sumber kanonik teks pengacara (draf asas yang boleh dikemas kini dari semasa ke semasa).
 - `js/render.js` — pendaftar jenis slaid.
 - `js/tema.js` — enjin tema kongsi: 9 tema terbina, tema adat tanpa had, pemasangan awal sebelum CSS.
+- `css/tema-warna.css` - token warna 9 tema untuk halaman yang tidak memuatkan `css/style.css` (contohnya `Pembantu_AI_Majlis.html`).
 - `js/main.js` — memuatkan data dan menyambungkan nav, sidebar, tetapan, paparan bersih dan dialog dokumentasi.
 - `serve.py` — pelayan setempat 127.0.0.1 untuk Tanya Majlis: API status, chat, audit, semakan, data dan `npm run semak`.
 - `tanya.html`, `css/tanya.css`, `js/tanya.js` — chat data, jejak alat, petikan sumber dan rail audit deterministik.
@@ -173,13 +174,14 @@ Di Windows, `push.bat` boleh digunakan. `.env` sudah dimasukkan dalam `.gitignor
 
 Selepas push, aktifkan GitHub Pages pada **Settings → Pages → Deploy from branch → main / root**.
 
-## Nota sumber yang belum disahkan
+## Nota sumber dan keputusan pengesahan
 
-Nota ini dikekalkan dalam `data/dokumen.json` (`semakan`) dan dipaparkan dalam dokumentasi:
+Keputusan yang telah disahkan dan nota yang masih terbuka:
 
-- Nama perasmi berbeza antara muka depan (`Encik Hilmi Ali bin Daus`) dan aturcara (`Tuan Kamarul Ariffin Abdul Samad`).
-- Sumber hanya menyatakan waktu mula **2.30 petang**; tiada masa bagi setiap item aturcara.
-- Tiada pengawas disenaraikan untuk **1 & 2 Mumtaz**.
-- Ejaan `As-Syarif` / `As-Syariff` dan beberapa butiran lain memerlukan pengesahan pihak sekolah.
+- Perasmi rasmi: **Tuan Kamarul Ariffin Abdul Samad** (disahkan Selasa 1/12/2026).
+- Ejaan rasmi institusi: **As-Syariff** (dua F), disahkan Selasa 1/12/2026.
+- Pengawas hanya dilantik mulai Tahun 3; **1 & 2 Mumtaz tiada pengawas** (dasar sekolah).
+- Sumber hanya menyatakan waktu mula **2:30 PM**; tiada masa bagi setiap item aturcara.
+- Tajuk majlis dalam petikan ucapan masih berbeza daripada tajuk rasmi dan perlu keputusan penyelaras.
 
 Jangan “betulkan” perkara ini secara senyap; sahkan dengan penyelaras majlis terlebih dahulu.

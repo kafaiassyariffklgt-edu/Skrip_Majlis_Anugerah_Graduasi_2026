@@ -8,10 +8,10 @@ majlis: "Majlis Anugerah Kecemerlangan & Graduasi Tahun 2026"
 
 # SKRIP PENGACARA MAJLIS ANUGERAH KECEMERLANGAN & GRADUASI TAHUN 2026
 
-**KAFA Integrasi As-Syarif**
+**KAFA Integrasi As-Syariff**
 
-- **Tarikh:** 2 Disember 2026 (Rabu)
-- **Masa:** 2.30 petang
+- **Tarikh:** Rabu 2/12/2026
+- **Masa:** 2:30 PM
 - **Tempat:** Dewan Imtiyaz
 
 # BAHAGIAN 1/5
@@ -22,38 +22,38 @@ Semua masa, durasi dan pecahan segmen di bawah ialah cadangan kerja, bukan masa 
 
 `[CADANGAN: SAHKAN DURASI SEBENAR MAJLIS]`
 
-**Andaian tempoh:** 2 jam 30 minit, bermula 2.30 petang dan berakhir 5.00 petang. Masa pra-majlis T-30 ialah persediaan sebelum waktu mula rasmi dan tidak termasuk dalam 2 jam 30 minit tersebut.
+**Andaian tempoh:** 2 jam 30 minit, bermula 2:30 PM dan berakhir 5:00 PM. Masa pra-majlis T-30 ialah persediaan sebelum waktu mula rasmi dan tidak termasuk dalam 2 jam 30 minit tersebut.
 
 **Nota slaid:** Nombor slaid merujuk deck PPTX 42 slaid (`Copy_of_BP_APRESIASI_EDISI_7.pptx`). Segmen yang tiada slaid khusus dalam deck (lagu, doa, bacaan Al-Quran, ucapan Pengerusi JPS, perasmian, video dan persembahan) ditulis "Tiada slaid khusus"; paparan yang dikekalkan ialah Slaid 1 (muka depan) `[SAHKAN]`.
 
 | Masa relatif | Jam cadangan | Durasi | Segmen | MC | Slaid | AV/Cue | Catatan |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| T-30 hingga T+0 | 2.00–2.30 petang | 30 minit | Pra-majlis dan persediaan tetamu | MC1 | 1 | Muzik latar, mikrofon, paparan muka depan | `[CADANGAN]` Semakan teknikal dan tempat duduk |
-| T+0 hingga T+5 | 2.30–2.35 petang | 5 minit | 1. Ketibaan tetamu jemputan khas | MC1 | 1 | Muzik sambutan, pengumuman ketibaan | Nama tetamu tidak diberikan |
-| T+5 hingga T+7 | 2.35–2.37 petang | 2 minit | 2. Majlis bermula | MC1 | 1 | Mikrofon utama, muzik latar dihentikan | Pembukaan rasmi |
-| T+7 hingga T+10 | 2.37–2.40 petang | 3 minit | 3. Alunan Selawat Nabi | MC1 | Tiada slaid khusus (kekal 1) | Audio selawat | Sediakan fail audio |
-| T+10 hingga T+13 | 2.40–2.43 petang | 3 minit | 4. Alunan Asmaulhusna | MC1 | Tiada slaid khusus (kekal 1) | Audio Asmaulhusna | Sediakan fail audio |
-| T+13 hingga T+16 | 2.43–2.46 petang | 3 minit | 5. Nyanyian lagu Negeri Selangor | MC1 | Tiada slaid khusus (kekal 1) | Audio lagu negeri | `[SAHKAN URUTAN LAGU]` |
-| T+16 hingga T+19 | 2.46–2.49 petang | 3 minit | 6. Nyanyian lagu Negaraku | MC1 | Tiada slaid khusus (kekal 1) | Audio Negaraku | `[SAHKAN URUTAN LAGU]` |
-| T+19 hingga T+27 | 2.49–2.57 petang | 8 minit | 7. Ucapan aluan Pengerusi Majlis dan bacaan doa | MC1 / MC2 | Tiada slaid khusus (kekal 1) | Mikrofon Pengerusi Majlis dan pembaca doa | Nama Pengerusi dan teks doa perlu disahkan |
-| T+27 hingga T+32 | 2.57–3.02 petang | 5 minit | 8. Bacaan ayat suci Al-Quran | MC1 | Tiada slaid khusus (kekal 1) | Mikrofon bacaan Al-Quran | Adik Muhammad Sharill bin Saparang |
-| T+32 hingga T+40 | 3.02–3.10 petang | 8 minit | 9. Ucapan Ketua Guru | MC1 | 2 | Paparan kata aluan Ketua Guru | Ustazah Mufidah binti Masroni |
-| T+40 hingga T+48 | 3.10–3.18 petang | 8 minit | 10. Ucapan Pengerusi JPS | MC1 | Tiada slaid khusus (kekal 1) | Mikrofon ucapan | Encik Shahrulrazi bin Hj. Omar |
-| T+48 hingga T+56 | 3.18–3.26 petang | 8 minit | 11. Ucapan perasmian | MC2 | Tiada slaid khusus (kekal 1) | Mikrofon perasmi | `[SAHKAN NAMA PERASMI]` |
-| T+56 hingga T+60 | 3.26–3.30 petang | 4 minit | 12. Tayangan video | MC2 | Tiada slaid khusus (kekal 1) | Mainkan video dan audio | `[TAJUK VIDEO: SAHKAN]`; tajuk serta fail video perlu disahkan |
-| T+60 hingga T+80 | 3.30–3.50 petang | 20 minit | 13. Anugerah Khidmat Bakti | MC2 | 8–18 | Paparan kategori dan nama penerima | `[PENYAMPAI: SAHKAN]` |
-| T+80 hingga T+107 | 3.50–4.17 petang | 27 minit | 14. Anugerah Inspirasi Kecemerlangan | MC2 | 19–33 | Paparan kategori dan nama penerima | `[PENYAMPAI: SAHKAN]` |
-| T+107 hingga T+112 | 4.17–4.22 petang | 5 minit | 15. Persembahan murid | MC1 | Tiada slaid khusus (kekal 1) | Mikrofon dan audio persembahan | `[TAJUK PERSEMBAHAN: SAHKAN]` |
-| T+112 hingga T+122 | 4.22–4.32 petang | 10 minit | 16. Anugerah Khas Tokoh | MC1 | 34–38 | Paparan kategori tokoh | `[PENYAMPAI: SAHKAN]` |
-| T+122 hingga T+142 | 4.32–4.52 petang | 20 minit | 17. Penyampaian sijil graduasi Tahun 6 | MC2 | 39–41 | Paparan senarai graduan, muzik latar jika disahkan | 22 graduan |
-| T+142 hingga T+150 | 4.52–5.00 petang | 8 minit | 18. Jamuan dan bersurai | MC2 | 42 | Paparan penghargaan | Jamuan dan pergerakan tetamu |
+| T-30 hingga T+0 | 2:00–2:30 PM | 30 minit | Pra-majlis dan persediaan tetamu | MC1 | 1 | Muzik latar, mikrofon, paparan muka depan | `[CADANGAN]` Semakan teknikal dan tempat duduk |
+| T+0 hingga T+5 | 2:30–2:35 PM | 5 minit | 1. Ketibaan tetamu jemputan khas | MC1 | 1 | Muzik sambutan, pengumuman ketibaan | Nama tetamu tidak diberikan |
+| T+5 hingga T+7 | 2:35–2:37 PM | 2 minit | 2. Majlis bermula | MC1 | 1 | Mikrofon utama, muzik latar dihentikan | Pembukaan rasmi |
+| T+7 hingga T+10 | 2:37–2:40 PM | 3 minit | 3. Alunan Selawat Nabi | MC1 | Tiada slaid khusus (kekal 1) | Audio selawat | Sediakan fail audio |
+| T+10 hingga T+13 | 2:40–2:43 PM | 3 minit | 4. Alunan Asmaulhusna | MC1 | Tiada slaid khusus (kekal 1) | Audio Asmaulhusna | Sediakan fail audio |
+| T+13 hingga T+16 | 2:43–2:46 PM | 3 minit | 5. Nyanyian lagu Negeri Selangor | MC1 | Tiada slaid khusus (kekal 1) | Audio lagu negeri | `[SAHKAN URUTAN LAGU]` |
+| T+16 hingga T+19 | 2:46–2:49 PM | 3 minit | 6. Nyanyian lagu Negaraku | MC1 | Tiada slaid khusus (kekal 1) | Audio Negaraku | `[SAHKAN URUTAN LAGU]` |
+| T+19 hingga T+27 | 2:49–2:57 PM | 8 minit | 7. Ucapan aluan Pengerusi Majlis dan bacaan doa | MC1 / MC2 | Tiada slaid khusus (kekal 1) | Mikrofon Pengerusi Majlis dan pembaca doa | Nama Pengerusi dan teks doa perlu disahkan |
+| T+27 hingga T+32 | 2:57–3:02 PM | 5 minit | 8. Bacaan ayat suci Al-Quran | MC1 | Tiada slaid khusus (kekal 1) | Mikrofon bacaan Al-Quran | Adik Muhammad Sharill bin Saparang |
+| T+32 hingga T+40 | 3:02–3:10 PM | 8 minit | 9. Ucapan Ketua Guru | MC1 | 2 | Paparan kata aluan Ketua Guru | Ustazah Mufidah binti Masroni |
+| T+40 hingga T+48 | 3:10–3:18 PM | 8 minit | 10. Ucapan Pengerusi JPS | MC1 | Tiada slaid khusus (kekal 1) | Mikrofon ucapan | Encik Shahrulrazi bin Hj. Omar |
+| T+48 hingga T+56 | 3:18–3:26 PM | 8 minit | 11. Ucapan perasmian | MC2 | Tiada slaid khusus (kekal 1) | Mikrofon perasmi | Tuan Kamarul Ariffin Abdul Samad |
+| T+56 hingga T+60 | 3:26–3:30 PM | 4 minit | 12. Tayangan video | MC2 | Tiada slaid khusus (kekal 1) | Mainkan video dan audio | `[TAJUK VIDEO: SAHKAN]`; tajuk serta fail video perlu disahkan |
+| T+60 hingga T+80 | 3:30–3:50 PM | 20 minit | 13. Anugerah Khidmat Bakti | MC2 | 8–18 | Paparan kategori dan nama penerima | `[PENYAMPAI: SAHKAN]` |
+| T+80 hingga T+107 | 3:50–4:17 PM | 27 minit | 14. Anugerah Inspirasi Kecemerlangan | MC2 | 19–33 | Paparan kategori dan nama penerima | `[PENYAMPAI: SAHKAN]` |
+| T+107 hingga T+112 | 4:17–4:22 PM | 5 minit | 15. Persembahan murid | MC1 | Tiada slaid khusus (kekal 1) | Mikrofon dan audio persembahan | `[TAJUK PERSEMBAHAN: SAHKAN]` |
+| T+112 hingga T+122 | 4:22–4:32 PM | 10 minit | 16. Anugerah Khas Tokoh | MC1 | 34–38 | Paparan kategori tokoh | `[PENYAMPAI: SAHKAN]` |
+| T+122 hingga T+142 | 4:32–4:52 PM | 20 minit | 17. Penyampaian sijil graduasi Tahun 6 | MC2 | 39–41 | Paparan senarai graduan, muzik latar jika disahkan | 22 graduan |
+| T+142 hingga T+150 | 4:52–5:00 PM | 8 minit | 18. Jamuan dan bersurai | MC2 | 42 | Paparan penghargaan | Jamuan dan pergerakan tetamu |
 
 **Semakan jumlah durasi cadangan:**
 
 - Keseluruhan item 1 hingga 18: **150 minit**.
-- Masa mula rasmi: **2.30 petang**.
-- Masa tamat cadangan: **5.00 petang**.
-- Pra-majlis: **30 minit**, bermula 2.00 petang.
+- Masa mula rasmi: **2:30 PM**.
+- Masa tamat cadangan: **5:00 PM**.
+- Pra-majlis: **30 minit**, bermula 2:00 PM.
 
 **Nota pelarasan:** Durasi anugerah dan graduasi berkemungkinan memerlukan pelarasan berdasarkan kelancaran panggilan nama, pergerakan penerima, serahan hadiah atau sijil serta sesi fotografi. Tempoh 2 jam 30 minit ialah sasaran perancangan, bukan pengesahan masa tamat rasmi.
 
@@ -61,7 +61,7 @@ Semua masa, durasi dan pecahan segmen di bawah ialah cadangan kerja, bukan masa 
 
 ### PRA-MAJLIS — T-30
 
-- **Masa:** 2.00–2.30 petang
+- **Masa:** 2:00–2:30 PM
 - **Durasi:** 30 minit
 - **Pengacara:** MC1
 - **Slaid:** 1 — Muka depan
@@ -87,17 +87,17 @@ Terima kasih atas kerjasama semua.
 
 Perhatian kepada semua tetamu.
 
-Majlis Anugerah Kecemerlangan dan Graduasi Tahun 2026 KAFA Integrasi As-Syarif akan bermula sebentar sahaja lagi.
+Majlis Anugerah Kecemerlangan dan Graduasi Tahun 2026 KAFA Integrasi As-Syariff akan bermula sebentar sahaja lagi.
 
 Dipersilakan para hadirin memberikan perhatian dan bersedia bagi mengikuti perjalanan majlis.
 
-**[ARAHAN PENTAS: Apabila tiba waktu 2.30 petang, muzik latar diperlahankan dan MC1 bersedia memulakan item pertama.]**
+**[ARAHAN PENTAS: Apabila tiba waktu 2:30 PM, muzik latar diperlahankan dan MC1 bersedia memulakan item pertama.]**
 
 **Peralihan:** MC1 akan meneruskan pengendalian majlis bagi **Item 1 — Ketibaan Tetamu Jemputan Khas**.
 
 ### ITEM 1 — KETIBAAN TETAMU JEMPUTAN KHAS
 
-- **Masa:** 2.30–2.35 petang
+- **Masa:** 2:30–2:35 PM
 - **Durasi:** 5 minit
 - **Pengacara:** MC1
 - **Slaid:** 1 — Muka depan
@@ -107,7 +107,7 @@ Dipersilakan para hadirin memberikan perhatian dan bersedia bagi mengikuti perja
 
 **MC1:**
 
-Para hadirin yang dihormati, dimaklumkan bahawa tetamu jemputan khas ke Majlis Anugerah Kecemerlangan dan Graduasi Tahun 2026 KAFA Integrasi As-Syarif telah tiba.
+Para hadirin yang dihormati, dimaklumkan bahawa tetamu jemputan khas ke Majlis Anugerah Kecemerlangan dan Graduasi Tahun 2026 KAFA Integrasi As-Syariff telah tiba.
 
 Dipersilakan para hadirin memberikan perhatian dan menyambut ketibaan tetamu jemputan khas.
 
@@ -123,7 +123,7 @@ Dipersilakan semua tetamu mengambil tempat masing-masing.
 
 ### ITEM 2 — MAJLIS BERMULA
 
-- **Masa:** 2.35–2.37 petang
+- **Masa:** 2:35–2:37 PM
 - **Durasi:** 2 minit
 - **Pengacara:** MC1
 - **Slaid:** 1 — Muka depan
@@ -139,7 +139,7 @@ Assalamualaikum warahmatullahi wabarakatuh.
 
 Alhamdulillah, segala puji dan syukur dipanjatkan ke hadrat Allah SWT kerana dengan limpah izin dan kurnia-Nya, dapat kita bersama-sama berkumpul pada petang ini.
 
-Selamat datang ke **Majlis Anugerah Kecemerlangan dan Graduasi Tahun 2026 KAFA Integrasi As-Syarif**, bertempat di Dewan Imtiyaz.
+Selamat datang ke **Majlis Anugerah Kecemerlangan dan Graduasi Tahun 2026 KAFA Integrasi As-Syariff**, bertempat di Dewan Imtiyaz.
 
 **[ARAHAN PENTAS: Berhenti seketika sebelum meneruskan susunan acara.]**
 
@@ -151,7 +151,7 @@ Bagi memulakan majlis, kita akan diiringi dengan alunan Selawat Nabi.
 
 ### ITEM 3 — ALUNAN SELAWAT NABI
 
-- **Masa:** 2.37–2.40 petang
+- **Masa:** 2:37–2:40 PM
 - **Durasi:** 3 minit
 - **Pengacara:** MC1
 - **Slaid:** Tiada slaid khusus (kekal Slaid 1)
@@ -179,7 +179,7 @@ Seterusnya, majlis diteruskan dengan alunan Asmaulhusna.
 
 ### ITEM 4 — ALUNAN ASMAULHUSNA
 
-- **Masa:** 2.40–2.43 petang
+- **Masa:** 2:40–2:43 PM
 - **Durasi:** 3 minit
 - **Pengacara:** MC1
 - **Slaid:** Tiada slaid khusus (kekal Slaid 1)
@@ -209,7 +209,7 @@ Kini, majlis diteruskan dengan nyanyian lagu Negeri Selangor.
 
 ### ITEM 5 — NYANYIAN LAGU NEGERI SELANGOR
 
-- **Masa:** 2.43–2.46 petang
+- **Masa:** 2:43–2:46 PM
 - **Durasi:** 3 minit
 - **Pengacara:** MC1
 - **Slaid:** Tiada slaid khusus (kekal Slaid 1)
@@ -241,7 +241,7 @@ Para hadirin diminta kekal berdiri bagi nyanyian lagu kebangsaan, Negaraku.
 
 ### ITEM 6 — NYANYIAN LAGU NEGARAKU
 
-- **Masa:** 2.46–2.49 petang
+- **Masa:** 2:46–2:49 PM
 - **Durasi:** 3 minit
 - **Pengacara:** MC1
 - **Slaid:** Tiada slaid khusus (kekal Slaid 1)
@@ -273,7 +273,7 @@ Majlis seterusnya akan diteruskan dengan ucapan aluan Pengerusi Majlis dan bacaa
 
 ### ITEM 7 — UCAPAN ALUAN PENGERUSI MAJLIS DAN BACAAN DOA
 
-- **Masa:** 2.49–2.57 petang
+- **Masa:** 2:49–2:57 PM
 - **Durasi:** 8 minit
 - **Pengacara:** MC1 dan MC2
 - **Slaid:** Tiada slaid khusus (kekal Slaid 1)
@@ -325,7 +325,7 @@ Majlis merakamkan ucapan terima kasih kepada MC2 atas pimpinan bacaan doa sebent
 
 ### ITEM 8 — BACAAN AYAT SUCI AL-QURAN
 
-- **Masa:** 2.57–3.02 petang
+- **Masa:** 2:57–3:02 PM
 - **Durasi:** 5 minit
 - **Pengacara:** MC1
 - **Slaid:** Tiada slaid khusus (kekal Slaid 1)
@@ -357,7 +357,7 @@ Semoga bacaan tersebut memberikan manfaat dan peringatan kepada kita semua.
 
 ### ITEM 9 — UCAPAN KETUA GURU
 
-- **Masa:** 3.02–3.10 petang
+- **Masa:** 3:02–3:10 PM
 - **Durasi:** 8 minit
 - **Pengacara:** MC1
 - **Slaid:** 2 — Kata aluan Ketua Guru
@@ -369,7 +369,7 @@ Semoga bacaan tersebut memberikan manfaat dan peringatan kepada kita semua.
 
 Hadirin yang dihormati,
 
-Majlis diteruskan dengan ucapan daripada Ketua Guru KAFA Integrasi As-Syarif.
+Majlis diteruskan dengan ucapan daripada Ketua Guru KAFA Integrasi As-Syariff.
 
 Dengan segala hormatnya, majlis mempersilakan **Ustazah Mufidah binti Masroni** untuk menyampaikan ucapan.
 
@@ -387,7 +387,7 @@ Majlis merakamkan ucapan terima kasih kepada Ustazah Mufidah binti Masroni atas 
 
 ### ITEM 10 — UCAPAN PENGERUSI JPS
 
-- **Masa:** 3.10–3.18 petang
+- **Masa:** 3:10–3:18 PM
 - **Durasi:** 8 minit
 - **Pengacara:** MC1
 - **Slaid:** Tiada slaid khusus (kekal Slaid 1)
@@ -425,13 +425,13 @@ Dipersilakan MC2.
 
 ### ITEM 11 — UCAPAN PERASMIAN
 
-- **Masa:** 3.18–3.26 petang
+- **Masa:** 3:18–3:26 PM
 - **Durasi:** 8 minit
 - **Pengacara:** MC2
 - **Slaid:** Tiada slaid khusus (kekal Slaid 1)
 - **AV/Cue:** Mikrofon perasmi.
 
-`[SAHKAN NAMA PERASMI]`
+Tuan Kamarul Ariffin Abdul Samad
 
 **[ARAHAN PENTAS: MC2 mengambil tempat di rostrum. Unit multimedia mengekalkan paparan yang sesuai. Nama perasmi belum boleh dimuktamadkan kerana terdapat percanggahan antara muka depan slaid dengan aturcara.]**
 
@@ -439,9 +439,9 @@ Dipersilakan MC2.
 
 Hadirin yang dihormati,
 
-Kini tibalah kita kepada acara ucapan perasmian Majlis Anugerah Kecemerlangan dan Graduasi Tahun 2026 KAFA Integrasi As-Syarif.
+Kini tibalah kita kepada acara ucapan perasmian Majlis Anugerah Kecemerlangan dan Graduasi Tahun 2026 KAFA Integrasi As-Syariff.
 
-Dengan segala hormatnya, majlis mempersilakan `[SAHKAN NAMA PERASMI]` untuk menyampaikan ucapan perasmian.
+Dengan segala hormatnya, majlis mempersilakan Tuan Kamarul Ariffin Abdul Samad untuk menyampaikan ucapan perasmian.
 
 Dipersilakan.
 
@@ -451,13 +451,13 @@ Dipersilakan.
 
 **MC2:**
 
-Majlis merakamkan setinggi-tinggi penghargaan dan ucapan terima kasih kepada `[SAHKAN NAMA PERASMI]` atas ucapan perasmian sebentar tadi.
+Majlis merakamkan setinggi-tinggi penghargaan dan ucapan terima kasih kepada Tuan Kamarul Ariffin Abdul Samad atas ucapan perasmian sebentar tadi.
 
 **Peralihan:** Seterusnya, MC2 akan meneruskan pengendalian majlis dengan **Item 12 — Tayangan Video**.
 
 ### ITEM 12 — TAYANGAN VIDEO
 
-- **Masa:** 3.26–3.30 petang
+- **Masa:** 3:26–3:30 PM
 - **Durasi:** 4 minit
 - **Pengacara:** MC2
 - **Slaid:** Tiada slaid khusus (kekal Slaid 1)

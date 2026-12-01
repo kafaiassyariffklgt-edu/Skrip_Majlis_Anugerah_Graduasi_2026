@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ms" data-theme="nilam">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Pembantu AI Majlis - chat data, lampiran, sejarah perbualan, pengesahan dan tetapan API untuk Majlis Anugerah Kecemerlangan & Graduasi 2026.">
+<meta name="theme-color" content="#071426">
+<meta name="color-scheme" content="dark light">
+<script src="js/tema.js"></script>
+<link rel="icon" type="image/png" href="favicon-kafai.png">
+<link rel="apple-touch-icon" href="logo-kafai-180.png">
+<title>Pembantu AI Majlis &middot; Data, Lampiran &amp; Tetapan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tema-warna.css">
+<link rel="stylesheet" href="css/pembantu-ai.css">
+<link rel="stylesheet" href="css/pembantu.css">
+</head>
+<body>
+<a class="pai-skip" href="#pai-chat">Langkau ke perbualan</a>
+<div class="pai-app">
+  <aside class="pai-side" id="pai-side" aria-label="Menu Pembantu AI Majlis">
+    <a class="pai-brand" href="index.html">
+      <img src="logo-kafai-as-syariff.svg" alt="Lencana KAFAI As-Syariff">
+      <span><b>KAFA Integrasi As-Syariff</b><small>Pembantu AI Majlis</small></span>
+    </a>
+
+    <nav class="pai-nav" aria-label="Menu utama">
+      <button class="pai-nav-item" type="button" data-pai-menu="majlis" aria-expanded="false" aria-controls="pai-menu-majlis">
+        <span class="pai-nav-no">01</span>
+        <span class="pai-nav-txt"><b>Menu majlis</b><small>01&ndash;07 &middot; pilih bahagian</small></span>
+        <span class="pai-chev" aria-hidden="true">&#9662;</span>
+      </button>
+      <div class="pai-subnav" id="pai-menu-majlis" hidden>
+        <a href="index.html">01 &middot; Pembukaan</a>
+        <a href="index.html">02 &middot; Aturcara</a>
+        <a href="index.html">03 &middot; Anugerah</a>
+        <a href="index.html">04 &middot; Graduasi</a>
+        <a href="checklist.html">05 &middot; Check-list penuh</a>
+        <a href="majlis-anugerah-2026.html">06 &middot; Dokumentasi</a>
+        <a href="tanya.html">07 &middot; Tanya Majlis</a>
+      </div>
+
+      <a class="pai-nav-item" href="index.html">
+        <span class="pai-nav-no">02</span>
+        <span class="pai-nav-txt"><b>Semua slaid</b><small>28 slaid &middot; carian &amp; lompat</small></span>
+      </a>
+      <a class="pai-nav-item" href="pengacara.html">
+        <span class="pai-nav-no">03</span>
+        <span class="pai-nav-txt"><b>Skrip pengacara majlis</b><small>5 fail &middot; kad cue &amp; semakan</small></span>
+      </a>
+      <button class="pai-nav-item" type="button" data-pai-view="settings" aria-controls="pai-settings">
+        <span class="pai-nav-no">04</span>
+        <span class="pai-nav-txt"><b>Tetapan AI</b><small>URL, model &amp; kunci API</small></span>
+      </button>
+      <button class="pai-nav-item" type="button" data-pai-view="sahkan" aria-controls="pai-sahkan">
+        <span class="pai-nav-no">05</span>
+        <span class="pai-nav-txt"><b>Pengesahan</b><small id="pai-sah-side">Menyemak&hellip;</small></span>
+      </button>
+    </nav>
+
+    <div class="pai-side-sec">
+      <div class="pai-side-h">
+        <b>Sejarah perbualan</b>
+        <button class="pai-mini" type="button" id="pai-new-chat" title="Perbualan baharu">+ Baharu</button>
+      </div>
+      <div class="pai-history" id="pai-history" aria-live="polite"></div>
+    </div>
+
+    <div class="pai-side-foot">
+      <a href="tanya.html">Audit penuh &nearr;</a>
+      <a href="index.html">Kembali ke slaid</a>
+    </div>
+  </aside>
+
+  <main class="pai-main">
+    <header class="pai-top">
+      <button class="pai-icon pai-menu-btn" type="button" id="pai-menu-btn" aria-label="Buka menu" aria-controls="pai-side" aria-expanded="false">&#9776;</button>
+      <div class="pai-top-t">
+        <p class="pai-kicker">Pembantu AI Majlis</p>
+        <h1 id="pai-title">Perbualan</h1>
+      </div>
+      <div class="pai-top-actions">
+        <button class="pai-status" type="button" id="pai-status" title="Klik untuk uji sambungan">
+          <span class="pai-dot" id="pai-dot" data-state="loading"></span>
+          <span id="pai-status-text">Menyemak&hellip;</span>
+        </button>
+        <button class="pai-icon" type="button" id="pai-rename" title="Namakan semula perbualan" aria-label="Namakan semula perbualan">&#9998;</button>
+        <button class="pai-icon" type="button" id="pai-new-chat-top" title="Perbualan baharu" aria-label="Perbualan baharu">+</button>
+      </div>
+    </header>
+
+    <section class="pai-view" id="pai-chat" aria-label="Perbualan">
+      <div class="pai-log" id="pai-log" role="log" aria-live="polite" aria-relevant="additions text"></div>
+      <div class="pai-composer">
+        <div class="pai-attach-tray" id="pai-attach-tray" hidden></div>
+        <form class="pai-form" id="pai-form">
+          <label class="pai-sr" for="pai-input">Soalan anda</label>
+          <textarea id="pai-input" rows="1" maxlength="8000" placeholder="Tanya tentang data majlis, atau lampirkan dokumen, JSON atau gambar&hellip;" autocomplete="off"></textarea>
+          <div class="pai-form-foot">
+            <span class="pai-hint" id="pai-hint">Enter hantar &middot; Shift+Enter baris baharu &middot; lampiran sehingga 9 MB</span>
+            <div class="pai-actions">
+              <input type="file" id="pai-file" multiple hidden>
+              <button class="pai-btn pai-btn-icon" type="button" id="pai-attach" title="Lampirkan gambar, PDF, DOCX, JSON atau teks" aria-label="Lampirkan fail">&#128206;</button>
+              <button class="pai-btn" type="button" id="pai-stop" hidden>Henti</button>
+              <button class="pai-btn pai-btn-gold" type="submit" id="pai-send">Hantar</button>
+            </div>
+          </div>
+        </form>
+        <p class="pai-foot-note">Jawapan berasaskan data &middot; tiada data sumber diubah &middot; kunci API kekal di pelayan.</p>
+      </div>
+    </section>
+
+    <section class="pai-view" id="pai-settings" aria-labelledby="pai-settings-title" hidden>
+      <div class="pai-panel">
+        <p class="pai-kicker">Tetapan AI</p>
+        <h2 id="pai-settings-title">URL, model &amp; kunci API</h2>
+        <p class="pai-lead">Perubahan disimpan ke <code>.env</code> di pelayan. Kunci API tidak pernah dihantar semula ke pelayar; medan kosong bermaksud kekalkan kunci sedia ada.</p>
+        <form class="pai-settings-form" id="pai-settings-form">
+          <label class="pai-field">
+            <span>Pembekal</span>
+            <select id="pai-provider" name="provider"></select>
+          </label>
+          <label class="pai-field">
+            <span>URL asas API</span>
+            <input id="pai-base" name="base" type="url" required placeholder="https://integrate.api.nvidia.com/v1" autocomplete="off" spellcheck="false">
+            <small>Contoh: <code>https://integrate.api.nvidia.com/v1</code> atau <code>https://openrouter.ai/api/v1</code>.</small>
+          </label>
+          <label class="pai-field">
+            <span>Nama model penuh</span>
+            <input id="pai-model" name="model" type="text" required placeholder="nvidia/nemotron-3-ultra-550b-a55b" autocomplete="off" spellcheck="false">
+            <small>Gunakan nama model tepat seperti yang diterima oleh pembekal.</small>
+          </label>
+          <label class="pai-field">
+            <span>Kunci API</span>
+            <input id="pai-key" name="api_key" type="password" placeholder="Tersimpan &middot; biarkan kosong untuk kekalkan" autocomplete="new-password">
+            <small id="pai-key-note">Kunci disimpan di pelayan sahaja.</small>
+          </label>
+          <label class="pai-check">
+            <input id="pai-clear-key" type="checkbox">
+            <span>Padam kunci API sedia ada</span>
+          </label>
+          <div class="pai-settings-actions">
+            <button class="pai-btn" type="button" id="pai-settings-reload">Muat semula</button>
+            <button class="pai-btn pai-btn-gold" type="submit" id="pai-settings-save">Simpan tetapan</button>
+          </div>
+          <p class="pai-msg" id="pai-settings-msg" role="status" aria-live="polite" hidden></p>
+        </form>
+        <div class="pai-settings-meta" id="pai-settings-meta"></div>
+      </div>
+    </section>
+
+    <section class="pai-view" id="pai-sahkan" aria-labelledby="pai-sahkan-title" hidden>
+      <div class="pai-panel">
+        <p class="pai-kicker">Rekod berautoriti</p>
+        <h2 id="pai-sahkan-title">Pengesahan data majlis</h2>
+        <p class="pai-lead">Item yang telah disahkan dipaparkan dengan tanda &check;. Item yang menunggu boleh disahkan oleh Pengerusi Majlis, Pengerusi JPS, Ketua Guru atau Pentadbir Sekolah menggunakan frasa bertaip <code>SAHKAN &lt;ID&gt;</code>.</p>
+        <div class="pai-sah-summary" data-pengesahan-summary></div>
+        <div class="pai-sah-list" id="pai-sah-list"></div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<div class="pai-toast" id="pai-toast" role="status" aria-live="polite" hidden></div>
+
+<script src="js/masa.js" defer></script>
+<script src="js/psm-store.js" defer></script>
+<script src="js/lampiran.js" defer></script>
+<script src="js/pengesahan.js" defer></script>
+<script src="js/pembantu-ai.js" defer></script>
+<script src="js/pembantu.js" defer></script>
+</body>
+</html>

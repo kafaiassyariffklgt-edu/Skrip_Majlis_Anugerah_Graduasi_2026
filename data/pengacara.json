@@ -2,7 +2,7 @@
   "meta": {
     "tajuk": "Teks Pengacara / Run of Show",
     "majlis": "Majlis Anugerah Kecemerlangan & Graduasi Tahun 2026",
-    "institusi": "KAFA Integrasi As-Syarif",
+    "institusi": "KAFA Integrasi As-Syariff",
     "sumber": [
       "Skrip-Pengacara-Majlis-1.md",
       "Skrip-Pengacara-Majlis-2.md",
@@ -11,11 +11,11 @@
       "Skrip-Pengacara-Majlis-5.md"
     ],
     "sha256": {
-      "Skrip-Pengacara-Majlis-1.md": "3adfb8feb9de78eb4fe77898d29bb9b9686d3113aa06df5deec90e8507d499bc",
-      "Skrip-Pengacara-Majlis-2.md": "66daaf331096b8c01cd4e6e07550082b59c187c065e041a57e474e2b46e69772",
-      "Skrip-Pengacara-Majlis-3.md": "ec8389b383ad67e0618fb39c9cdc34f42273273ff3fc7abdc244cb102a7084ad",
-      "Skrip-Pengacara-Majlis-4.md": "be9229952d3b857cc3c2d87fb3a01ca8b1300498d7c604f1c344a422198763ac",
-      "Skrip-Pengacara-Majlis-5.md": "69b7bc089bd8a68bc38b7edac5d0f503aa81eda487e76795b50973253c551419"
+      "Skrip-Pengacara-Majlis-1.md": "cfe45d05f470d309d800a382d4bbf3855b5a928814cb813fd6693682314c8fc6",
+      "Skrip-Pengacara-Majlis-2.md": "0b1113c616443a209094a79b081be2353dcfd0f346e46d75153a0f71df714732",
+      "Skrip-Pengacara-Majlis-3.md": "049610470146b113dcc0f6f2b3fa75dbffd5a6d54903c6e6ecd1bff4d570c9d9",
+      "Skrip-Pengacara-Majlis-4.md": "99098b30d42e95b7aeac094b341ddaea77f479fe05a09cdcfcdf13c2ef1f8f43",
+      "Skrip-Pengacara-Majlis-5.md": "c177b9a4fcb4fe3d1ba54ec6e5cfc67299c1f283b78954952f11f726703790c8"
     },
     "kiraan": {
       "item_headings": 18,
@@ -29,7 +29,7 @@
       "mc2_special": 1,
       "stage_1": 41,
       "stage_2": 16,
-      "stage_3": 26,
+      "stage_3": 22,
       "stage_4": 24,
       "stage_5": 12,
       "f_table_rows": 29
@@ -175,7 +175,7 @@
         {
           "t": "label",
           "mc": "NEUTRAL",
-          "text": "**KAFA Integrasi As-Syarif**"
+          "text": "**KAFA Integrasi As-Syariff**"
         },
         {
           "t": "list",
@@ -183,8 +183,8 @@
           "ordered": false,
           "start": 1,
           "items": [
-            "**Tarikh:** 2 Disember 2026 (Rabu)",
-            "**Masa:** 2.30 petang",
+            "**Tarikh:** Rabu 2/12/2026",
+            "**Masa:** 2:30 PM",
             "**Tempat:** Dewan Imtiyaz"
           ]
         }
@@ -208,7 +208,7 @@
             {
               "t": "p",
               "mc": "NEUTRAL",
-              "text": "**Andaian tempoh:** 2 jam 30 minit, bermula 2.30 petang dan berakhir 5.00 petang. Masa pra-majlis T-30 ialah persediaan sebelum waktu mula rasmi dan tidak termasuk dalam 2 jam 30 minit tersebut."
+              "text": "**Andaian tempoh:** 2 jam 30 minit, bermula 2:30 PM dan berakhir 5:00 PM. Masa pra-majlis T-30 ialah persediaan sebelum waktu mula rasmi dan tidak termasuk dalam 2 jam 30 minit tersebut."
             },
             {
               "t": "p",
@@ -231,7 +231,7 @@
               "rows": [
                 [
                   "T-30 hingga T+0",
-                  "2.00–2.30 petang",
+                  "2:00–2:30 PM",
                   "30 minit",
                   "Pra-majlis dan persediaan tetamu",
                   "MC1",
@@ -241,7 +241,7 @@
                 ],
                 [
                   "T+0 hingga T+5",
-                  "2.30–2.35 petang",
+                  "2:30–2:35 PM",
                   "5 minit",
                   "1. Ketibaan tetamu jemputan khas",
                   "MC1",
@@ -251,7 +251,7 @@
                 ],
                 [
                   "T+5 hingga T+7",
-                  "2.35–2.37 petang",
+                  "2:35–2:37 PM",
                   "2 minit",
                   "2. Majlis bermula",
                   "MC1",
@@ -261,7 +261,7 @@
                 ],
                 [
                   "T+7 hingga T+10",
-                  "2.37–2.40 petang",
+                  "2:37–2:40 PM",
                   "3 minit",
                   "3. Alunan Selawat Nabi",
                   "MC1",
@@ -271,7 +271,7 @@
                 ],
                 [
                   "T+10 hingga T+13",
-                  "2.40–2.43 petang",
+                  "2:40–2:43 PM",
                   "3 minit",
                   "4. Alunan Asmaulhusna",
                   "MC1",
@@ -281,7 +281,7 @@
                 ],
                 [
                   "T+13 hingga T+16",
-                  "2.43–2.46 petang",
+                  "2:43–2:46 PM",
                   "3 minit",
                   "5. Nyanyian lagu Negeri Selangor",
                   "MC1",
@@ -291,7 +291,7 @@
                 ],
                 [
                   "T+16 hingga T+19",
-                  "2.46–2.49 petang",
+                  "2:46–2:49 PM",
                   "3 minit",
                   "6. Nyanyian lagu Negaraku",
                   "MC1",
@@ -301,7 +301,7 @@
                 ],
                 [
                   "T+19 hingga T+27",
-                  "2.49–2.57 petang",
+                  "2:49–2:57 PM",
                   "8 minit",
                   "7. Ucapan aluan Pengerusi Majlis dan bacaan doa",
                   "MC1 / MC2",
@@ -311,7 +311,7 @@
                 ],
                 [
                   "T+27 hingga T+32",
-                  "2.57–3.02 petang",
+                  "2:57–3:02 PM",
                   "5 minit",
                   "8. Bacaan ayat suci Al-Quran",
                   "MC1",
@@ -321,7 +321,7 @@
                 ],
                 [
                   "T+32 hingga T+40",
-                  "3.02–3.10 petang",
+                  "3:02–3:10 PM",
                   "8 minit",
                   "9. Ucapan Ketua Guru",
                   "MC1",
@@ -331,7 +331,7 @@
                 ],
                 [
                   "T+40 hingga T+48",
-                  "3.10–3.18 petang",
+                  "3:10–3:18 PM",
                   "8 minit",
                   "10. Ucapan Pengerusi JPS",
                   "MC1",
@@ -341,17 +341,17 @@
                 ],
                 [
                   "T+48 hingga T+56",
-                  "3.18–3.26 petang",
+                  "3:18–3:26 PM",
                   "8 minit",
                   "11. Ucapan perasmian",
                   "MC2",
                   "Tiada slaid khusus (kekal 1)",
                   "Mikrofon perasmi",
-                  "`[SAHKAN NAMA PERASMI]`"
+                  "Tuan Kamarul Ariffin Abdul Samad"
                 ],
                 [
                   "T+56 hingga T+60",
-                  "3.26–3.30 petang",
+                  "3:26–3:30 PM",
                   "4 minit",
                   "12. Tayangan video",
                   "MC2",
@@ -361,7 +361,7 @@
                 ],
                 [
                   "T+60 hingga T+80",
-                  "3.30–3.50 petang",
+                  "3:30–3:50 PM",
                   "20 minit",
                   "13. Anugerah Khidmat Bakti",
                   "MC2",
@@ -371,7 +371,7 @@
                 ],
                 [
                   "T+80 hingga T+107",
-                  "3.50–4.17 petang",
+                  "3:50–4:17 PM",
                   "27 minit",
                   "14. Anugerah Inspirasi Kecemerlangan",
                   "MC2",
@@ -381,7 +381,7 @@
                 ],
                 [
                   "T+107 hingga T+112",
-                  "4.17–4.22 petang",
+                  "4:17–4:22 PM",
                   "5 minit",
                   "15. Persembahan murid",
                   "MC1",
@@ -391,7 +391,7 @@
                 ],
                 [
                   "T+112 hingga T+122",
-                  "4.22–4.32 petang",
+                  "4:22–4:32 PM",
                   "10 minit",
                   "16. Anugerah Khas Tokoh",
                   "MC1",
@@ -401,7 +401,7 @@
                 ],
                 [
                   "T+122 hingga T+142",
-                  "4.32–4.52 petang",
+                  "4:32–4:52 PM",
                   "20 minit",
                   "17. Penyampaian sijil graduasi Tahun 6",
                   "MC2",
@@ -411,7 +411,7 @@
                 ],
                 [
                   "T+142 hingga T+150",
-                  "4.52–5.00 petang",
+                  "4:52–5:00 PM",
                   "8 minit",
                   "18. Jamuan dan bersurai",
                   "MC2",
@@ -454,9 +454,9 @@
               "start": 1,
               "items": [
                 "Keseluruhan item 1 hingga 18: **150 minit**.",
-                "Masa mula rasmi: **2.30 petang**.",
-                "Masa tamat cadangan: **5.00 petang**.",
-                "Pra-majlis: **30 minit**, bermula 2.00 petang."
+                "Masa mula rasmi: **2:30 PM**.",
+                "Masa tamat cadangan: **5:00 PM**.",
+                "Pra-majlis: **30 minit**, bermula 2:00 PM."
               ]
             },
             {
@@ -477,7 +477,7 @@
               "id": "pra-majlis",
               "heading": "PRA-MAJLIS — T-30",
               "meta": {
-                "masa": "2.00–2.30 petang",
+                "masa": "2:00–2:30 PM",
                 "durasi": "30 minit",
                 "pengacara": "MC1",
                 "slaid": "1 — Muka depan",
@@ -515,14 +515,14 @@
                   "caption": "Pengumuman sebelum majlis bermula",
                   "paras": [
                     "Perhatian kepada semua tetamu.",
-                    "Majlis Anugerah Kecemerlangan dan Graduasi Tahun 2026 KAFA Integrasi As-Syarif akan bermula sebentar sahaja lagi.",
+                    "Majlis Anugerah Kecemerlangan dan Graduasi Tahun 2026 KAFA Integrasi As-Syariff akan bermula sebentar sahaja lagi.",
                     "Dipersilakan para hadirin memberikan perhatian dan bersedia bagi mengikuti perjalanan majlis."
                   ]
                 },
                 {
                   "t": "stage",
                   "mc": "MC1",
-                  "text": "**[ARAHAN PENTAS: Apabila tiba waktu 2.30 petang, muzik latar diperlahankan dan MC1 bersedia memulakan item pertama.]**",
+                  "text": "**[ARAHAN PENTAS: Apabila tiba waktu 2:30 PM, muzik latar diperlahankan dan MC1 bersedia memulakan item pertama.]**",
                   "keep": false
                 },
                 {
@@ -536,7 +536,7 @@
               "id": "item-1",
               "heading": "ITEM 1 — KETIBAAN TETAMU JEMPUTAN KHAS",
               "meta": {
-                "masa": "2.30–2.35 petang",
+                "masa": "2:30–2:35 PM",
                 "durasi": "5 minit",
                 "pengacara": "MC1",
                 "slaid": "1 — Muka depan",
@@ -555,7 +555,7 @@
                   "mc": "MC1",
                   "caption": null,
                   "paras": [
-                    "Para hadirin yang dihormati, dimaklumkan bahawa tetamu jemputan khas ke Majlis Anugerah Kecemerlangan dan Graduasi Tahun 2026 KAFA Integrasi As-Syarif telah tiba.",
+                    "Para hadirin yang dihormati, dimaklumkan bahawa tetamu jemputan khas ke Majlis Anugerah Kecemerlangan dan Graduasi Tahun 2026 KAFA Integrasi As-Syariff telah tiba.",
                     "Dipersilakan para hadirin memberikan perhatian dan menyambut ketibaan tetamu jemputan khas."
                   ]
                 },
@@ -585,7 +585,7 @@
               "id": "item-2",
               "heading": "ITEM 2 — MAJLIS BERMULA",
               "meta": {
-                "masa": "2.35–2.37 petang",
+                "masa": "2:35–2:37 PM",
                 "durasi": "2 minit",
                 "pengacara": "MC1",
                 "slaid": "1 — Muka depan",
@@ -607,7 +607,7 @@
                     "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
                     "Assalamualaikum warahmatullahi wabarakatuh.",
                     "Alhamdulillah, segala puji dan syukur dipanjatkan ke hadrat Allah SWT kerana dengan limpah izin dan kurnia-Nya, dapat kita bersama-sama berkumpul pada petang ini.",
-                    "Selamat datang ke **Majlis Anugerah Kecemerlangan dan Graduasi Tahun 2026 KAFA Integrasi As-Syarif**, bertempat di Dewan Imtiyaz."
+                    "Selamat datang ke **Majlis Anugerah Kecemerlangan dan Graduasi Tahun 2026 KAFA Integrasi As-Syariff**, bertempat di Dewan Imtiyaz."
                   ]
                 },
                 {
@@ -635,7 +635,7 @@
               "id": "item-3",
               "heading": "ITEM 3 — ALUNAN SELAWAT NABI",
               "meta": {
-                "masa": "2.37–2.40 petang",
+                "masa": "2:37–2:40 PM",
                 "durasi": "3 minit",
                 "pengacara": "MC1",
                 "slaid": "Tiada slaid khusus (kekal Slaid 1)",
@@ -690,7 +690,7 @@
               "id": "item-4",
               "heading": "ITEM 4 — ALUNAN ASMAULHUSNA",
               "meta": {
-                "masa": "2.40–2.43 petang",
+                "masa": "2:40–2:43 PM",
                 "durasi": "3 minit",
                 "pengacara": "MC1",
                 "slaid": "Tiada slaid khusus (kekal Slaid 1)",
@@ -746,7 +746,7 @@
               "id": "item-5",
               "heading": "ITEM 5 — NYANYIAN LAGU NEGERI SELANGOR",
               "meta": {
-                "masa": "2.43–2.46 petang",
+                "masa": "2:43–2:46 PM",
                 "durasi": "3 minit",
                 "pengacara": "MC1",
                 "slaid": "Tiada slaid khusus (kekal Slaid 1)",
@@ -807,7 +807,7 @@
               "id": "item-6",
               "heading": "ITEM 6 — NYANYIAN LAGU NEGARAKU",
               "meta": {
-                "masa": "2.46–2.49 petang",
+                "masa": "2:46–2:49 PM",
                 "durasi": "3 minit",
                 "pengacara": "MC1",
                 "slaid": "Tiada slaid khusus (kekal Slaid 1)",
@@ -868,7 +868,7 @@
               "id": "item-7",
               "heading": "ITEM 7 — UCAPAN ALUAN PENGERUSI MAJLIS DAN BACAAN DOA",
               "meta": {
-                "masa": "2.49–2.57 petang",
+                "masa": "2:49–2:57 PM",
                 "durasi": "8 minit",
                 "pengacara": "MC1 dan MC2",
                 "slaid": "Tiada slaid khusus (kekal Slaid 1)",
@@ -962,7 +962,7 @@
               "id": "item-8",
               "heading": "ITEM 8 — BACAAN AYAT SUCI AL-QURAN",
               "meta": {
-                "masa": "2.57–3.02 petang",
+                "masa": "2:57–3:02 PM",
                 "durasi": "5 minit",
                 "pengacara": "MC1",
                 "slaid": "Tiada slaid khusus (kekal Slaid 1)",
@@ -1019,7 +1019,7 @@
               "id": "item-9",
               "heading": "ITEM 9 — UCAPAN KETUA GURU",
               "meta": {
-                "masa": "3.02–3.10 petang",
+                "masa": "3:02–3:10 PM",
                 "durasi": "8 minit",
                 "pengacara": "MC1",
                 "slaid": "2 — Kata aluan Ketua Guru",
@@ -1039,7 +1039,7 @@
                   "caption": null,
                   "paras": [
                     "Hadirin yang dihormati,",
-                    "Majlis diteruskan dengan ucapan daripada Ketua Guru KAFA Integrasi As-Syarif.",
+                    "Majlis diteruskan dengan ucapan daripada Ketua Guru KAFA Integrasi As-Syariff.",
                     "Dengan segala hormatnya, majlis mempersilakan **Ustazah Mufidah binti Masroni** untuk menyampaikan ucapan.",
                     "Dipersilakan."
                   ]
@@ -1075,7 +1075,7 @@
               "id": "item-10",
               "heading": "ITEM 10 — UCAPAN PENGERUSI JPS",
               "meta": {
-                "masa": "3.10–3.18 petang",
+                "masa": "3:10–3:18 PM",
                 "durasi": "8 minit",
                 "pengacara": "MC1",
                 "slaid": "Tiada slaid khusus (kekal Slaid 1)",
@@ -1144,7 +1144,7 @@
               "id": "item-11",
               "heading": "ITEM 11 — UCAPAN PERASMIAN",
               "meta": {
-                "masa": "3.18–3.26 petang",
+                "masa": "3:18–3:26 PM",
                 "durasi": "8 minit",
                 "pengacara": "MC2",
                 "slaid": "Tiada slaid khusus (kekal Slaid 1)",
@@ -1155,7 +1155,7 @@
                 {
                   "t": "p",
                   "mc": "NEUTRAL",
-                  "text": "`[SAHKAN NAMA PERASMI]`"
+                  "text": "Tuan Kamarul Ariffin Abdul Samad"
                 },
                 {
                   "t": "stage",
@@ -1169,8 +1169,8 @@
                   "caption": null,
                   "paras": [
                     "Hadirin yang dihormati,",
-                    "Kini tibalah kita kepada acara ucapan perasmian Majlis Anugerah Kecemerlangan dan Graduasi Tahun 2026 KAFA Integrasi As-Syarif.",
-                    "Dengan segala hormatnya, majlis mempersilakan `[SAHKAN NAMA PERASMI]` untuk menyampaikan ucapan perasmian.",
+                    "Kini tibalah kita kepada acara ucapan perasmian Majlis Anugerah Kecemerlangan dan Graduasi Tahun 2026 KAFA Integrasi As-Syariff.",
+                    "Dengan segala hormatnya, majlis mempersilakan Tuan Kamarul Ariffin Abdul Samad untuk menyampaikan ucapan perasmian.",
                     "Dipersilakan."
                   ]
                 },
@@ -1191,7 +1191,7 @@
                   "mc": "MC2",
                   "caption": null,
                   "paras": [
-                    "Majlis merakamkan setinggi-tinggi penghargaan dan ucapan terima kasih kepada `[SAHKAN NAMA PERASMI]` atas ucapan perasmian sebentar tadi."
+                    "Majlis merakamkan setinggi-tinggi penghargaan dan ucapan terima kasih kepada Tuan Kamarul Ariffin Abdul Samad atas ucapan perasmian sebentar tadi."
                   ]
                 },
                 {
@@ -1205,7 +1205,7 @@
               "id": "item-12",
               "heading": "ITEM 12 — TAYANGAN VIDEO",
               "meta": {
-                "masa": "3.26–3.30 petang",
+                "masa": "3:26–3:30 PM",
                 "durasi": "4 minit",
                 "pengacara": "MC2",
                 "slaid": "Tiada slaid khusus (kekal Slaid 1)",
@@ -1287,7 +1287,7 @@
               "id": "item-13",
               "heading": "ITEM 13 — PENYAMPAIAN HADIAH ANUGERAH KHIDMAT BAKTI",
               "meta": {
-                "masa": "3.30–3.50 petang",
+                "masa": "3:30–3:50 PM",
                 "durasi": "20 minit `[CADANGAN]`",
                 "pengacara": "MC2",
                 "slaid": "8–18",
@@ -1514,7 +1514,7 @@
                 {
                   "t": "note",
                   "mc": "NEUTRAL",
-                  "text": "**[NOTA: Tiada pengawas 1 Mumtaz dan 2 Mumtaz dalam sumber. Nama penerima tidak ditambah atau direka.]**"
+                  "text": "**[NOTA: Pengawas sekolah dilantik mulai Tahun 3; tiada pengawas bagi 1 Mumtaz dan 2 Mumtaz. Nama penerima tidak ditambah atau direka.]**"
                 },
                 {
                   "t": "h4",
@@ -1943,7 +1943,7 @@
               "id": "item-14",
               "heading": "ITEM 14 — PENYAMPAIAN HADIAH ANUGERAH INSPIRASI KECEMERLANGAN",
               "meta": {
-                "masa": "3.50–4.17 petang",
+                "masa": "3:50–4:17 PM",
                 "durasi": "27 minit `[CADANGAN]`",
                 "pengacara": "MC2",
                 "slaid": "19–33",
@@ -2379,7 +2379,6 @@
                   "paras": [
                     "Tahniah diucapkan kepada semua penerima Anugerah Cemerlang UPKK 2025.",
                     "Dipersilakan semua penerima kembali ke tempat masing-masing.",
-                    "`[SAHKAN: SENARAI MUMTAZ DAN JAYYID JIDDAN SAMA]`",
                     "`[PENYAMPAI: SAHKAN]`"
                   ]
                 },
@@ -2407,26 +2406,8 @@
                   "paras": [
                     "Majlis diteruskan dengan **Anugerah Mumtaz PSRA 2026**.",
                     "Anugerah ini diberikan kepada murid yang memperoleh pencapaian cemerlang dalam PSRA.",
-                    "Kita mulakan dengan penerima yang memperoleh **9A**.",
-                    "**Kategori 9A**",
-                    "Adik **Muhammad Thaqif Soleh bin Muhammad Hafizi**, dari Kelas 6 Imtiyaz."
+                    "**Dua penerima Mumtaz PSRA:**"
                   ]
-                },
-                {
-                  "t": "stage",
-                  "mc": "MC2",
-                  "text": "**[ARAHAN PENTAS: Penerima naik ke pentas dan menerima hadiah.]**",
-                  "keep": false
-                },
-                {
-                  "t": "p",
-                  "mc": "NEUTRAL",
-                  "text": "Seterusnya, penerima yang memperoleh **8A**."
-                },
-                {
-                  "t": "label",
-                  "mc": "NEUTRAL",
-                  "text": "**Kategori 8A**"
                 },
                 {
                   "t": "list",
@@ -2434,8 +2415,8 @@
                   "ordered": true,
                   "start": 1,
                   "items": [
-                    "Adik **Muhammad Adam Hakimie bin Muhd Saifulnazri**, dari Kelas 6 Imtiyaz.",
-                    "Adik **Nurul Ain Nadzirah binti Mohd Basyirun**, dari Kelas 6 Imtiyaz."
+                    "Adik **Muhammad Thaqif Soleh bin Muhammad Hafizi**, dari Kelas 6 Imtiyaz.",
+                    "Adik **Muhammad Adam Hakimie bin Muhd Saifulnazri**, dari Kelas 6 Imtiyaz."
                   ]
                 },
                 {
@@ -2445,34 +2426,12 @@
                   "keep": false
                 },
                 {
-                  "t": "p",
-                  "mc": "NEUTRAL",
-                  "text": "Seterusnya, penerima yang memperoleh **7A**."
-                },
-                {
-                  "t": "label",
-                  "mc": "NEUTRAL",
-                  "text": "**Kategori 7A**"
-                },
-                {
-                  "t": "p",
-                  "mc": "NEUTRAL",
-                  "text": "Adik **Ariqa Fatina binti Muhd Sabri**, dari Kelas 6 Imtiyaz."
-                },
-                {
-                  "t": "stage",
-                  "mc": "MC2",
-                  "text": "**[ARAHAN PENTAS: Penerima naik ke pentas dan menerima hadiah.]**",
-                  "keep": false
-                },
-                {
                   "t": "speech",
                   "mc": "MC2",
                   "caption": null,
                   "paras": [
                     "Tahniah diucapkan kepada semua penerima Anugerah Mumtaz PSRA 2026.",
                     "Dipersilakan kembali ke tempat masing-masing.",
-                    "`[SAHKAN: SENARAI MUMTAZ DAN JAYYID JIDDAN SAMA]`",
                     "`[PENYAMPAI: SAHKAN]`"
                   ]
                 },
@@ -2499,27 +2458,8 @@
                   "caption": null,
                   "paras": [
                     "Seterusnya, majlis menyampaikan **Anugerah Jayyid Jiddan PSRA 2026**.",
-                    "Dipersilakan penerima yang telah disenaraikan bagi kategori ini.",
-                    "Kita mulakan dengan penerima yang memperoleh **9A**.",
-                    "**Kategori 9A**",
-                    "Adik **Muhammad Thaqif Soleh bin Muhammad Hafizi**, dari Kelas 6 Imtiyaz."
+                    "**Enam penerima Jayyid Jiddan PSRA:**"
                   ]
-                },
-                {
-                  "t": "stage",
-                  "mc": "MC2",
-                  "text": "**[ARAHAN PENTAS: Penerima naik ke pentas dan menerima hadiah.]**",
-                  "keep": false
-                },
-                {
-                  "t": "p",
-                  "mc": "NEUTRAL",
-                  "text": "Seterusnya, penerima yang memperoleh **8A**."
-                },
-                {
-                  "t": "label",
-                  "mc": "NEUTRAL",
-                  "text": "**Kategori 8A**"
                 },
                 {
                   "t": "list",
@@ -2527,35 +2467,18 @@
                   "ordered": true,
                   "start": 1,
                   "items": [
-                    "Adik **Muhammad Adam Hakimie bin Muhd Saifulnazri**, dari Kelas 6 Imtiyaz.",
+                    "Adik **Muhammad Sharill bin Saparang**, dari Kelas 6 Imtiyaz.",
+                    "Adik **Zulhakimi bin Zulfikri**, dari Kelas 6 Imtiyaz.",
+                    "Adik **Ariqa Fatina binti Muhd Sabri**, dari Kelas 6 Imtiyaz.",
+                    "Adik **Noor Hanieza Nadhira binti Noor Hazlyin**, dari Kelas 6 Imtiyaz.",
+                    "Adik **Nur Syazwani binti Rusman**, dari Kelas 6 Imtiyaz.",
                     "Adik **Nurul Ain Nadzirah binti Mohd Basyirun**, dari Kelas 6 Imtiyaz."
                   ]
                 },
                 {
                   "t": "stage",
                   "mc": "MC2",
-                  "text": "**[ARAHAN PENTAS: Kedua-dua penerima naik ke pentas dan menerima hadiah.]**",
-                  "keep": false
-                },
-                {
-                  "t": "p",
-                  "mc": "NEUTRAL",
-                  "text": "Seterusnya, penerima yang memperoleh **7A**."
-                },
-                {
-                  "t": "label",
-                  "mc": "NEUTRAL",
-                  "text": "**Kategori 7A**"
-                },
-                {
-                  "t": "p",
-                  "mc": "NEUTRAL",
-                  "text": "Adik **Ariqa Fatina binti Muhd Sabri**, dari Kelas 6 Imtiyaz."
-                },
-                {
-                  "t": "stage",
-                  "mc": "MC2",
-                  "text": "**[ARAHAN PENTAS: Penerima naik ke pentas dan menerima hadiah.]**",
+                  "text": "**[ARAHAN PENTAS: Semua enam penerima naik ke pentas mengikut urutan dan menerima hadiah.]**",
                   "keep": false
                 },
                 {
@@ -2570,7 +2493,7 @@
                 {
                   "t": "note",
                   "mc": "NEUTRAL",
-                  "text": "**[NOTA DATA: Senarai penerima Mumtaz PSRA dan Jayyid Jiddan PSRA adalah sama dalam sumber yang diberikan. Kedua-dua kategori dikekalkan mengikut aturcara dan tidak digabungkan. Pihak penganjur perlu mengesahkan sama ada pengulangan ini memang disengajakan.]**"
+                  "text": "**[NOTA DATA: Senarai PSRA telah disahkan pada Selasa 1/12/2026. Mumtaz PSRA mempunyai 2 penerima; Jayyid Jiddan PSRA mempunyai 6 penerima. Kedua-dua kategori kekal berasingan.]**"
                 },
                 {
                   "t": "h4",
@@ -2678,7 +2601,7 @@
                   "caption": null,
                   "paras": [
                     "Hadirin sekalian,",
-                    "Majlis seterusnya akan diserikan dengan persembahan daripada murid-murid KAFA Integrasi As-Syarif.",
+                    "Majlis seterusnya akan diserikan dengan persembahan daripada murid-murid KAFA Integrasi As-Syariff.",
                     "Bagi mengendalikan acara persembahan ini, saya menyerahkan tugas pengacaraan kepada **MC1**.",
                     "Dipersilakan MC1 untuk meneruskan majlis bagi **Item 15 — Persembahan Murid**."
                   ]
@@ -2727,7 +2650,7 @@
               "id": "item-15",
               "heading": "ITEM 15 — PERSEMBAHAN MURID",
               "meta": {
-                "masa": "4.17–4.22 petang",
+                "masa": "4:17–4:22 PM",
                 "durasi": "5 minit `[CADANGAN]`",
                 "pengacara": "MC1",
                 "slaid": "Tiada slaid khusus (kekal slaid terakhir atau kembali ke Slaid 1 `[SAHKAN]`)",
@@ -2753,7 +2676,7 @@
                   "caption": null,
                   "paras": [
                     "Hadirin yang dihormati,",
-                    "Majlis diteruskan dengan persembahan daripada murid-murid KAFA Integrasi As-Syarif.",
+                    "Majlis diteruskan dengan persembahan daripada murid-murid KAFA Integrasi As-Syariff.",
                     "Dipersilakan para hadirin memberikan perhatian dan menikmati persembahan yang akan disampaikan."
                   ]
                 },
@@ -2818,7 +2741,7 @@
               "id": "item-16",
               "heading": "ITEM 16 — PENYAMPAIAN ANUGERAH KHAS TOKOH",
               "meta": {
-                "masa": "4.22–4.32 petang",
+                "masa": "4:22–4:32 PM",
                 "durasi": "10 minit `[CADANGAN]`",
                 "pengacara": "MC1",
                 "slaid": "34–38",
@@ -3062,7 +2985,7 @@
                   "caption": null,
                   "paras": [
                     "Hadirin yang dihormati,",
-                    "Kini tibalah kita kepada acara yang dinanti-nantikan, iaitu Majlis Graduasi Tahun 6 KAFA Integrasi As-Syarif bagi tahun 2026.",
+                    "Kini tibalah kita kepada acara yang dinanti-nantikan, iaitu Majlis Graduasi Tahun 6 KAFA Integrasi As-Syariff bagi tahun 2026.",
                     "Dengan itu, saya menyerahkan tugas pengacaraan kepada **MC2** untuk mengendalikan **Item 17 — Penyampaian Sijil Graduasi Tahun 6**.",
                     "Dipersilakan MC2."
                   ]
@@ -3079,7 +3002,7 @@
               "id": "item-17",
               "heading": "ITEM 17 — PENYAMPAIAN SIJIL GRADUASI TAHUN 6",
               "meta": {
-                "masa": "4.32–4.52 petang",
+                "masa": "4:32–4:52 PM",
                 "durasi": "20 minit `[CADANGAN]`",
                 "pengacara": "MC2",
                 "slaid": "39–41 (39 pembuka; 40 murid lelaki; 41 murid perempuan)",
@@ -3110,7 +3033,7 @@
                   "caption": null,
                   "paras": [
                     "Hadirin yang dihormati,",
-                    "Kini kita sampai kepada acara penyampaian sijil graduasi bagi murid-murid Tahun 6 KAFA Integrasi As-Syarif.",
+                    "Kini kita sampai kepada acara penyampaian sijil graduasi bagi murid-murid Tahun 6 KAFA Integrasi As-Syariff.",
                     "Pada tahun ini, seramai 22 orang murid Tahun 6, terdiri daripada 11 orang murid lelaki dan 11 orang murid perempuan, akan diraikan dalam Majlis Graduasi Tahun 2026.",
                     "Dengan segala hormatnya, majlis menjemput para graduan untuk tampil ke pentas bagi menerima sijil graduasi masing-masing.",
                     "`[PENYAMPAI: SAHKAN]`",
@@ -3515,9 +3438,9 @@
                   "caption": null,
                   "paras": [
                     "Alhamdulillah.",
-                    "Selesailah sudah penyampaian sijil graduasi kepada 22 orang murid Tahun 6 KAFA Integrasi As-Syarif bagi tahun 2026.",
+                    "Selesailah sudah penyampaian sijil graduasi kepada 22 orang murid Tahun 6 KAFA Integrasi As-Syariff bagi tahun 2026.",
                     "Setinggi-tinggi tahniah diucapkan kepada semua graduan.",
-                    "Semoga segala ilmu dan pengalaman yang diperoleh sepanjang berada di KAFA Integrasi As-Syarif menjadi bekalan yang bermanfaat untuk melangkah ke alam pendidikan seterusnya."
+                    "Semoga segala ilmu dan pengalaman yang diperoleh sepanjang berada di KAFA Integrasi As-Syariff menjadi bekalan yang bermanfaat untuk melangkah ke alam pendidikan seterusnya."
                   ]
                 },
                 {
@@ -3557,7 +3480,7 @@
               "id": "item-18",
               "heading": "ITEM 18 — JAMUAN DAN BERSURAI",
               "meta": {
-                "masa": "4.52–5.00 petang",
+                "masa": "4:52–5:00 PM",
                 "durasi": "8 minit `[CADANGAN]`",
                 "pengacara": "MC2",
                 "slaid": "42 — Sekalung Penghargaan",
@@ -3583,7 +3506,7 @@
                   "caption": null,
                   "paras": [
                     "Hadirin yang dihormati,",
-                    "Dengan berakhirnya penyampaian sijil graduasi sebentar tadi, maka sampailah kita ke penghujung Majlis Anugerah Kecemerlangan dan Graduasi Tahun 2026 KAFA Integrasi As-Syarif.",
+                    "Dengan berakhirnya penyampaian sijil graduasi sebentar tadi, maka sampailah kita ke penghujung Majlis Anugerah Kecemerlangan dan Graduasi Tahun 2026 KAFA Integrasi As-Syariff.",
                     "Pihak majlis merakamkan setinggi-tinggi penghargaan dan ucapan terima kasih kepada semua tetamu jemputan, pihak pengurusan, guru-guru, ibu bapa serta semua pihak yang telah memberikan kerjasama dalam menjayakan majlis ini.",
                     "Tahniah sekali lagi kepada semua penerima anugerah dan graduan Tahun 6."
                   ]
@@ -3728,7 +3651,7 @@
             {
               "t": "p",
               "mc": "MC1",
-              "text": "**Nama:** Ustaz Muhamad Taqiyuddin bin Aminuddin `[SAHKAN NAMA MC1]`"
+              "text": "**Nama:** Ustaz Muhamad Taqiyuddin bin Aminuddin ✓ *(disahkan)*"
             },
             {
               "t": "table",
@@ -3743,7 +3666,7 @@
               ],
               "rows": [
                 [
-                  "2.00 petang",
+                  "2:00 PM",
                   "Pra-majlis",
                   "Majlis akan bermula sebentar lagi.",
                   "Terima kasih atas kerjasama semua.",
@@ -3751,7 +3674,7 @@
                   "Ketibaan tetamu"
                 ],
                 [
-                  "2.30 petang",
+                  "2:30 PM",
                   "Item 1 — Ketibaan tetamu",
                   "Dimaklumkan bahawa tetamu jemputan khas telah tiba.",
                   "Dipersilakan mengambil tempat.",
@@ -3759,7 +3682,7 @@
                   "Isyarat urus setia"
                 ],
                 [
-                  "2.35 petang",
+                  "2:35 PM",
                   "Item 2 — Majlis bermula",
                   "Assalamualaikum warahmatullahi wabarakatuh.",
                   "Kita mulakan dengan Selawat Nabi.",
@@ -3767,7 +3690,7 @@
                   "Audio selawat"
                 ],
                 [
-                  "2.37 petang",
+                  "2:37 PM",
                   "Item 3 — Selawat Nabi",
                   "Marilah kita menghayati alunan Selawat Nabi.",
                   "Terima kasih.",
@@ -3775,7 +3698,7 @@
                   "Audio Asmaulhusna"
                 ],
                 [
-                  "2.40 petang",
+                  "2:40 PM",
                   "Item 4 — Asmaulhusna",
                   "Marilah kita menghayati alunan Asmaulhusna.",
                   "Terima kasih.",
@@ -3783,7 +3706,7 @@
                   "Audio lagu negeri"
                 ],
                 [
-                  "2.43 petang",
+                  "2:43 PM",
                   "Item 5 — Lagu Selangor",
                   "Hadirin diminta berdiri.",
                   "Kekal berdiri.",
@@ -3791,7 +3714,7 @@
                   "Audio Negaraku"
                 ],
                 [
-                  "2.46 petang",
+                  "2:46 PM",
                   "Item 6 — Negaraku",
                   "Dipersilakan menyanyikan lagu Negaraku.",
                   "Dipersilakan duduk.",
@@ -3799,7 +3722,7 @@
                   "Pengerusi Majlis"
                 ],
                 [
-                  "2.49 petang",
+                  "2:49 PM",
                   "Item 7 — Ucapan aluan dan doa",
                   "Dipersilakan Pengerusi Majlis.",
                   "Amin, amin ya Rabbal alamin.",
@@ -3807,7 +3730,7 @@
                   "Mikrofon doa"
                 ],
                 [
-                  "2.57 petang",
+                  "2:57 PM",
                   "Item 8 — Bacaan Al-Quran",
                   "Dipersilakan Adik Muhammad Sharill bin Saparang.",
                   "Terima kasih atas bacaan.",
@@ -3815,7 +3738,7 @@
                   "Slaid 2"
                 ],
                 [
-                  "3.02 petang",
+                  "3:02 PM",
                   "Item 9 — Ketua Guru",
                   "Dipersilakan Ustazah Mufidah binti Masroni.",
                   "Terima kasih atas ucapan.",
@@ -3823,7 +3746,7 @@
                   "Pengerusi JPS"
                 ],
                 [
-                  "3.10 petang",
+                  "3:10 PM",
                   "Item 10 — Pengerusi JPS",
                   "Dipersilakan Encik Shahrulrazi bin Hj. Omar.",
                   "Terima kasih atas ucapan.",
@@ -3831,7 +3754,7 @@
                   "Perasmi"
                 ],
                 [
-                  "4.17 petang",
+                  "4:17 PM",
                   "Item 15 — Persembahan murid",
                   "Majlis diteruskan dengan persembahan murid.",
                   "Terima kasih atas persembahan.",
@@ -3839,7 +3762,7 @@
                   "Penyampai Tokoh"
                 ],
                 [
-                  "4.22 petang",
+                  "4:22 PM",
                   "Item 16 — Anugerah Tokoh",
                   "Kini kita sampai kepada Anugerah Khas Tokoh.",
                   "Tahniah kepada semua penerima.",
@@ -3876,7 +3799,7 @@
             {
               "t": "p",
               "mc": "MC2",
-              "text": "**Nama:** Ustaz Muhammad Aiman bin Mohamad Rafee `[SAHKAN NAMA MC2]`"
+              "text": "**Nama:** Ustaz Muhammad Aiman bin Mohamad Rafee ✓ *(disahkan)*"
             },
             {
               "t": "table",
@@ -3891,7 +3814,7 @@
               ],
               "rows": [
                 [
-                  "2.49 petang",
+                  "2:49 PM",
                   "Item 7 — Bacaan doa",
                   "Bismillahirrahmanirrahim. `[TEKS DOA: SAHKAN]`",
                   "Amin, amin ya Rabbal alamin.",
@@ -3899,15 +3822,15 @@
                   "Mikrofon doa"
                 ],
                 [
-                  "3.18 petang",
+                  "3:18 PM",
                   "Item 11 — Perasmian",
-                  "Dipersilakan `[SAHKAN NAMA PERASMI]`.",
+                  "Dipersilakan Tuan Kamarul Ariffin Abdul Samad.",
                   "Terima kasih atas ucapan perasmian.",
                   "Item 12",
                   "Fail video"
                 ],
                 [
-                  "3.26 petang",
+                  "3:26 PM",
                   "Item 12 — Tayangan video",
                   "Majlis diteruskan dengan tayangan video.",
                   "Terima kasih kepada unit multimedia.",
@@ -3915,7 +3838,7 @@
                   "Hadiah Khidmat Bakti"
                 ],
                 [
-                  "3.30 petang",
+                  "3:30 PM",
                   "Item 13 — Khidmat Bakti",
                   "Majlis diteruskan dengan Anugerah Khidmat Bakti.",
                   "Tahniah kepada semua penerima.",
@@ -3923,7 +3846,7 @@
                   "Hadiah Inspirasi"
                 ],
                 [
-                  "3.50 petang",
+                  "3:50 PM",
                   "Item 14 — Inspirasi Kecemerlangan",
                   "Kita mulakan dengan Cemerlang Inspirasi Akademik.",
                   "Tahniah kepada semua penerima.",
@@ -3931,7 +3854,7 @@
                   "Persembahan"
                 ],
                 [
-                  "4.32 petang",
+                  "4:32 PM",
                   "Item 17 — Graduasi",
                   "Kini kita sampai kepada penyampaian sijil graduasi.",
                   "Tahniah kepada semua graduan.",
@@ -3939,7 +3862,7 @@
                   "Paparan penghargaan"
                 ],
                 [
-                  "4.52 petang",
+                  "4:52 PM",
                   "Item 18 — Jamuan",
                   "Para hadirin dijemput menikmati jamuan.",
                   "Sekian, terima kasih.",
@@ -4378,8 +4301,8 @@
                   "text": "Senarai UPKK 2025 disemak."
                 },
                 {
-                  "id": "E1-b7869ffa91",
-                  "text": "Senarai Mumtaz dan Jayyid Jiddan PSRA disahkan."
+                  "id": "E1-bc020481a1",
+                  "text": "Senarai Mumtaz dan Jayyid Jiddan PSRA disahkan: Mumtaz 2 penerima, Jayyid Jiddan 6 penerima."
                 },
                 {
                   "id": "E1-4eafc07188",
@@ -4673,9 +4596,9 @@
                 ],
                 [
                   "4",
-                  "Nama perasmi bercanggah: Encik Hilmi Ali bin Daus atau Tuan Kamarul Ariffin Abdul Samad",
+                  "Nama perasmi: Tuan Kamarul Ariffin Abdul Samad",
                   "A, B, C",
-                  "Pihak pengurusan / Pengerusi JPS"
+                  "Selesai disahkan Selasa 1/12/2026"
                 ],
                 [
                   "5",
@@ -4757,15 +4680,15 @@
                 ],
                 [
                   "18",
-                  "Senarai penerima Mumtaz PSRA dan Jayyid Jiddan PSRA yang sama",
+                  "Senarai penerima Mumtaz PSRA (2) dan Jayyid Jiddan PSRA (6)",
                   "B, E",
-                  "Guru kelas Tahun 6 / Pihak pengurusan"
+                  "Selesai disahkan Selasa 1/12/2026"
                 ],
                 [
                   "19",
-                  "Ejaan rasmi nama institusi: As-Syarif atau As-Syariff",
+                  "Ejaan rasmi nama institusi: As-Syariff",
                   "Semua bahagian",
-                  "Pihak pengurusan"
+                  "Selesai disahkan Selasa 1/12/2026"
                 ],
                 [
                   "20",
@@ -4832,7 +4755,7 @@
             },
             {
               "t": "h3",
-              "text": "F1. Percanggahan perasmi: perlu keputusan rasmi",
+              "text": "F1. Perasmi rasmi: telah diputuskan",
               "id": "percanggahan-perasmi",
               "mc": "NEUTRAL"
             },
@@ -4847,12 +4770,12 @@
               "rows": [
                 [
                   "Muka depan slaid",
-                  "Belum disahkan",
-                  "Encik Hilmi Ali bin Daus"
+                  "✓ Disahkan Selasa 1/12/2026",
+                  "Tuan Kamarul Ariffin Abdul Samad"
                 ],
                 [
                   "Aturcara Item 11",
-                  "Belum disahkan",
+                  "✓ Disahkan Selasa 1/12/2026",
                   "Tuan Kamarul Ariffin Abdul Samad"
                 ]
               ],
@@ -4861,12 +4784,12 @@
             {
               "t": "p",
               "mc": "NEUTRAL",
-              "text": "**Nama yang digunakan dalam skrip:** `[SAHKAN NAMA PERASMI]`"
+              "text": "**Nama yang digunakan dalam skrip:** Tuan Kamarul Ariffin Abdul Samad"
             },
             {
               "t": "p",
               "mc": "NEUTRAL",
-              "text": "**Tindakan:** Pihak pengurusan perlu menetapkan seorang perasmi dan memastikan nama yang sama digunakan dalam slaid, aturcara, skrip dan pengumuman."
+              "text": "**Tindakan:** Semua paparan, aturcara, skrip dan pengumuman menggunakan nama yang sama. Tiada lagi percanggahan perasmi."
             },
             {
               "t": "h3",
@@ -4887,16 +4810,16 @@
                   "Kekalkan `[SAHKAN NAMA PENGERUSI MAJLIS]`"
                 ],
                 [
-                  "Pengawas 1 dan 2 Mumtaz tiada dalam senarai",
-                  "Tidak ditambah"
+                  "Pengawas hanya dilantik mulai Tahun 3; 1 dan 2 Mumtaz tiada pengawas",
+                  "Dijangka, tiada nama ditambah"
                 ],
                 [
-                  "PSRA Mumtaz dan Jayyid Jiddan mempunyai penerima sama",
-                  "Kedua-dua kategori dikekalkan"
+                  "PSRA Mumtaz dan Jayyid Jiddan",
+                  "✓ Disahkan berbeza: Mumtaz 2 penerima, Jayyid Jiddan 6 penerima"
                 ],
                 [
-                  "Ejaan As-Syarif dan As-Syariff bercampur",
-                  "Gunakan As-Syarif sementara menunggu pengesahan"
+                  "Ejaan rasmi institusi",
+                  "Gunakan As-Syariff (disahkan Selasa 1/12/2026)"
                 ],
                 [
                   "Nama pembaca Al-Quran mempunyai variasi ejaan",
@@ -4938,7 +4861,7 @@
             {
               "t": "p",
               "mc": "NEUTRAL",
-              "text": "**Jumlah item pengesahan: 16** (kemajuan: 0/16)"
+              "text": "**Jumlah item pengesahan: 17** (kemajuan: 6/17 — MC1, MC2, perasmi, senarai PSRA, ejaan As-Syariff dan dasar pengawas Tahun 1/2 telah disahkan)"
             },
             {
               "t": "check",
@@ -4954,8 +4877,8 @@
                   "text": "Pengerusi Majlis telah dikenal pasti."
                 },
                 {
-                  "id": "F3-23e1275479",
-                  "text": "Nama perasmi telah dimuktamadkan."
+                  "id": "F3-6befb6d776",
+                  "text": "Nama perasmi telah dimuktamadkan: Tuan Kamarul Ariffin Abdul Samad."
                 },
                 {
                   "id": "F3-f1c423e9b3",
@@ -4986,12 +4909,12 @@
                   "text": "Senarai nama semua penerima telah disemak."
                 },
                 {
-                  "id": "F3-3c16d51bd2",
-                  "text": "Senarai PSRA telah disahkan."
+                  "id": "F3-002406d6cc",
+                  "text": "Senarai PSRA telah disahkan: Mumtaz 2, Jayyid Jiddan 6."
                 },
                 {
-                  "id": "F3-5e1df13887",
-                  "text": "Nama institusi dan ejaan rasmi telah disahkan."
+                  "id": "F3-2539ed37fa",
+                  "text": "Nama institusi dan ejaan rasmi telah disahkan: As-Syariff."
                 },
                 {
                   "id": "F3-99f8827c76",
@@ -5028,7 +4951,7 @@
             {
               "t": "p",
               "mc": "NEUTRAL",
-              "text": "**KAFA Integrasi As-Syarif** · 2 Disember 2026 (Rabu) · Dewan Imtiyaz"
+              "text": "**KAFA Integrasi As-Syariff** · Rabu 2/12/2026 · Dewan Imtiyaz"
             },
             {
               "t": "table",

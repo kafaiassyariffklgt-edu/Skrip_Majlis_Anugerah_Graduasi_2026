@@ -15,7 +15,9 @@ Guna:
     python serve.py
     python serve.py --port 4174 --no-browser
 """
+import base64
 import hashlib
+import io
 import json
 import mimetypes
 import os
@@ -1159,7 +1161,7 @@ def build_audit():
         'Tarikh': '2 Disember 2026',
         'Masa': '2.30 petang',
         'Tempat': 'Dewan Imtiyaz',
-        'Institusi': 'KAFA Integrasi As-Syarif',
+        'Institusi': 'KAFA Integrasi As-Syariff',
     }
     fact_bad = [f'{k}: {facts.get(k)!r} ≠ {v!r}' for k, v in expected.items() if facts.get(k) != v]
     checks.append(_check(
@@ -1283,20 +1285,37 @@ def build_audit():
         'Kekalkan label CADANGAN; sahkan durasi sebenar dengan pengurus pentas sebelum cetak.',
     ))
 
-    # 8. Pengawas 1 & 2 Mumtaz
+    # 8. Pengawas 1 & 2 Mumtaz (tidak berkenaan)
     groups = []
     for sid in ('pengawas-3-4', 'pengawas-5-6'):
         for g in (by.get(sid) or {}).get('groups') or []:
             groups.append(g.get('h') or '')
-    missing = [x for x in ('1 Mumtaz', '2 Mumtaz') if x not in groups]
+    expected_groups = ['3 Mumtaz', '4 Imtiyaz', '5 Imtiyaz', '6 Imtiyaz']
+    missing_groups = [x for x in expected_groups if x not in groups]
+    young_groups = [x for x in ('1 Mumtaz', '2 Mumtaz') if x in groups]
+    if young_groups:
+        p_status = 'amaran'
+        p_detail = 'Terdapat senarai pengawas bagi ' + ' dan '.join(young_groups) + ', sedangkan lantikan pengawas sekolah bermula Tahun 3.'
+        p_action = 'Semak semula pelantikan pengawas Tahun 1/2 dengan pihak sekolah.'
+    elif missing_groups:
+        p_status = 'amaran'
+        p_detail = 'Kumpulan pengawas dijangka tidak lengkap: ' + ', '.join(missing_groups) + '.'
+        p_action = 'Lengkapkan kumpulan pengawas yang hilang; jangan tambah nama sendiri.'
+    else:
+        p_status = 'lulus'
+        p_detail = 'Pengawas sekolah dilantik mulai Tahun 3; tiada pengawas bagi 1 Mumtaz dan 2 Mumtaz adalah dijangka.'
+        p_action = ''
     checks.append(_check(
         'pengawas-1-2',
-        'Pengawas 1 Mumtaz dan 2 Mumtaz',
-        'amaran' if missing else 'lulus',
-        'Tiada senarai pengawas untuk ' + ' dan '.join(missing) + ' dalam sumber.' if missing else 'Semua kelas mempunyai senarai pengawas.',
-        [f'Kumpulan dijumpai: {", ".join(groups) or "—"}'],
+        'Pengawas Tahun 1 & 2 (dasar sekolah)',
+        p_status,
+        p_detail,
+        [
+            f'Kumpulan dijumpai: {", ".join(groups) or "-"}',
+            'Dasar sekolah: lantikan pengawas bermula Tahun 3.',
+        ],
         ['data/slides.json#pengawas-3-4', 'data/slides.json#pengawas-5-6'],
-        'Sahkan dengan guru kelas 1 Mumtaz dan 2 Mumtaz; jangan tambah nama sendiri.' if missing else '',
+        p_action,
     ))
 
     # 9. PSRA sama
@@ -1322,12 +1341,12 @@ def build_audit():
     alt_syariff = 'As-Syariff' in index_html
     checks.append(_check(
         'ejaan-institusi',
-        'Ejaan As-Syarif / As-Syariff',
-        'amaran' if (count_syariff or alt_syariff) and count_syarif else 'lulus',
-        f'Paparan menggunakan As-Syarif ({count_syarif} kali), tetapi fail logo/alt menggunakan As-Syariff.',
-        [f'As-Syarif dalam slides.json: {count_syarif}', f'As-Syariff dalam slides.json: {count_syariff}', f'Fail logo: {logo}', f'Alt index.html mengandungi As-Syariff: {alt_syariff}'],
+        'Ejaan rasmi As-Syariff',
+        'gagal' if count_syarif or not alt_syariff else 'lulus',
+        f'Ejaan rasmi As-Syariff disahkan. Paparan menggunakan As-Syariff ({count_syariff} kali); tiada ejaan As-Syarif (satu F).',
+        [f'As-Syariff dalam slides.json: {count_syariff}', f'As-Syarif (satu F) dalam slides.json: {count_syarif}', f'Fail logo: {logo}', f'Alt index.html mengandungi As-Syariff: {alt_syariff}'],
         ['data/slides.json', 'index.html', logo],
-        'Sahkan ejaan rasmi; selaraskan teks, alt dan nama fail logo.',
+        '' if not count_syarif and alt_syariff else 'Selaraskan semua paparan kepada As-Syariff.',
     ))
 
     # 11. Varian nama yang telah dinormalkan
@@ -1861,7 +1880,7 @@ def _system_prompt(mode='tanya'):
     now = datetime.now()
     hari = ['Isnin', 'Selasa', 'Rabu', 'Khamis', 'Jumaat', 'Sabtu', 'Ahad'][now.weekday()]
     jam = now.strftime('%I:%M %p').lstrip('0')
-    base = f'''Anda "Tanya Majlis", pembantu data rasmi untuk {official}, KAFA Integrasi As-Syarif.
+    base = f'''Anda "Tanya Majlis", pembantu data rasmi untuk {official}, KAFA Integrasi As-Syariff.
 
 Misi: membantu penyelaras menyemak data supaya majlis berjalan tepat. Anda bukan penulis kreatif dan bukan pemberi cadangan rekaan.
 
@@ -1939,6 +1958,125 @@ def _clean_content(content, limit=16000):
     return parts if any(p.get('type') == 'image_url' or p.get('type') == 'file' for p in parts) else ' '.join(
         p.get('text') or '' for p in parts if p.get('type') == 'text'
     ).strip()[:limit]
+
+
+LAMPIRAN_MAX = 9_000_000
+LAMPIRAN_SUFFIX = {
+    '.txt': 'text/plain', '.md': 'text/markdown', '.csv': 'text/csv',
+    '.json': 'application/json', '.log': 'text/plain',
+    '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg',
+    '.webp': 'image/webp', '.gif': 'image/gif',
+    '.pdf': 'application/pdf',
+    '.docx': 'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+}
+
+
+def _lampiran_raw(item):
+    if not isinstance(item, dict):
+        raise ValueError('Lampiran tidak sah.')
+    name = compact_space(item.get('nama') or item.get('name') or 'lampiran')[:160]
+    raw = str(item.get('data') or '')
+    if ',' in raw[:120] and raw.lstrip().lower().startswith('data:'):
+        raw = raw.split(',', 1)[1]
+    raw = re.sub(r'\s+', '', raw)
+    try:
+        blob = base64.b64decode(raw, validate=True)
+    except Exception:
+        raise ValueError(f'Kandungan lampiran tidak sah: {name}')
+    if not blob:
+        raise ValueError(f'Lampiran kosong: {name}')
+    if len(blob) > LAMPIRAN_MAX:
+        raise ValueError(f'Lampiran terlalu besar (maksimum 9 MB): {name}')
+    mime = compact_space(item.get('mime') or item.get('type') or '').lower()
+    suffix = Path(name).suffix.lower()
+    if not mime or '/' not in mime:
+        mime = LAMPIRAN_SUFFIX.get(suffix) or mimetypes.guess_type(name)[0] or 'application/octet-stream'
+    return name, mime, suffix, blob
+
+
+def _docx_text(blob):
+    try:
+        from docx import Document
+        doc = Document(io.BytesIO(blob))
+        chunks = [p.text for p in doc.paragraphs if p.text and p.text.strip()]
+        for table in doc.tables:
+            for row in table.rows:
+                cells = [c.text.strip() for c in row.cells if c.text and c.text.strip()]
+                if cells:
+                    chunks.append(' | '.join(cells))
+        return '\n'.join(chunks).strip()
+    except Exception:
+        try:
+            import zipfile
+            with zipfile.ZipFile(io.BytesIO(blob)) as z:
+                xml = z.read('word/document.xml').decode('utf-8', 'replace')
+            xml = re.sub(r'</w:p>', '\n', xml)
+            text = re.sub(r'<[^>]+>', '', xml)
+            return re.sub(r'\n{3,}', '\n\n', text).strip()
+        except Exception:
+            return ''
+
+
+def lampiran_baca(item):
+    name, mime, suffix, blob = _lampiran_raw(item)
+    if mime.startswith('image/') or suffix in ('.png', '.jpg', '.jpeg', '.webp', '.gif'):
+        if mime not in ('image/png', 'image/jpeg', 'image/webp', 'image/gif'):
+            raise ValueError(f'Format gambar tidak disokong: {name}')
+        return {'nama': name, 'jenis': 'gambar', 'mime': mime,
+                'data_url': f'data:{mime};base64,' + base64.b64encode(blob).decode('ascii')}
+    if suffix == '.pdf' or mime == 'application/pdf':
+        return {'nama': name, 'jenis': 'pdf', 'mime': 'application/pdf',
+                'data_url': 'data:application/pdf;base64,' + base64.b64encode(blob).decode('ascii')}
+    if suffix in ('.docx', '.doc') or 'wordprocessingml' in mime:
+        if suffix == '.doc':
+            raise ValueError(f'Format .doc lama tidak disokong. Simpan {name} sebagai .docx atau PDF.')
+        text = _docx_text(blob)
+        if not text:
+            raise ValueError(f'Teks tidak dapat dibaca daripada {name}.')
+        return {'nama': name, 'jenis': 'teks', 'mime': 'text/plain', 'teks': text}
+    if suffix in ('.txt', '.md', '.csv', '.json', '.log') or mime.startswith('text/') or mime == 'application/json':
+        try:
+            text = blob.decode('utf-8-sig')
+        except UnicodeDecodeError:
+            text = blob.decode('latin-1', 'replace')
+        if not text.strip():
+            raise ValueError(f'Lampiran kosong: {name}')
+        return {'nama': name, 'jenis': 'teks', 'mime': mime or 'text/plain', 'teks': text}
+    raise ValueError(f'Jenis lampiran tidak disokong: {name}. Guna gambar, PDF, DOCX, JSON, TXT, MD atau CSV.')
+
+
+def lampiran_gabung(messages, lampiran):
+    """Gabungkan lampiran ke mesej pengguna terakhir sebagai bahagian multimodal/teks."""
+    if not isinstance(messages, list) or not isinstance(lampiran, list) or not lampiran:
+        return messages
+    if len(lampiran) > 6:
+        raise ValueError('Maksimum 6 lampiran sekali hantar.')
+    dibaca = [lampiran_baca(x) for x in lampiran]
+    target = None
+    for m in reversed(messages):
+        if isinstance(m, dict) and m.get('role') == 'user':
+            target = m
+            break
+    if target is None:
+        raise ValueError('Tiada mesej pengguna untuk lampiran.')
+    base = target.get('content')
+    parts = []
+    if isinstance(base, list):
+        parts.extend(p for p in base if isinstance(p, dict))
+    elif isinstance(base, str) and base.strip():
+        parts.append({'type': 'text', 'text': base.strip()})
+    for a in dibaca:
+        if a['jenis'] == 'gambar':
+            parts.append({'type': 'image_url', 'image_url': {'url': a['data_url']}})
+            parts.append({'type': 'text', 'text': f'[Lampiran gambar: {a["nama"]}]'})
+        elif a['jenis'] == 'pdf':
+            parts.append({'type': 'file', 'file': {'filename': a['nama'], 'file_data': a['data_url']}})
+            parts.append({'type': 'text', 'text': f'[Lampiran PDF: {a["nama"]}]'})
+        else:
+            text = a['teks'][:60000]
+            parts.append({'type': 'text', 'text': f'[Lampiran {a["nama"]}]\n{text}\n[/Lampiran]'})
+    target['content'] = parts
+    return messages
 
 
 def prepare(messages, mode='tanya', agent=True):
@@ -2440,7 +2578,11 @@ class H(BaseHTTPRequestHandler):
                 if not isinstance(d, dict):
                     return self.js(400, {'error': 'Badan permintaan mesti objek.'})
                 mode = d.get('mode') if d.get('mode') in MODE_PROMPT else 'tanya'
-                return stream_chat(self, d.get('messages'), mode, d.get('agent') is not False)
+                try:
+                    msgs = lampiran_gabung(d.get('messages'), d.get('lampiran'))
+                except ValueError as exc:
+                    return self.js(400, {'error': str(exc)})
+                return stream_chat(self, msgs, mode, d.get('agent') is not False)
             if p.startswith('/api/'):
                 return self.js(404, {'error': 'API tidak dijumpai.'})
             return self.static(p)

@@ -1,9 +1,29 @@
 {
   "sessions": [
-    { "id": "pembukaan", "no": 1, "title": "Pembukaan", "masa": "2.30 petang" },
-    { "id": "majlis", "no": 2, "title": "Aturcara", "masa": "2.30 petang" },
-    { "id": "anugerah", "no": 3, "title": "Anugerah", "masa": "2.30 petang" },
-    { "id": "graduasi", "no": 4, "title": "Graduasi & Penutup", "masa": "2.30 petang" }
+    {
+      "id": "pembukaan",
+      "no": 1,
+      "title": "Pembukaan",
+      "masa": "2:30 PM"
+    },
+    {
+      "id": "majlis",
+      "no": 2,
+      "title": "Aturcara",
+      "masa": "2:30 PM"
+    },
+    {
+      "id": "anugerah",
+      "no": 3,
+      "title": "Anugerah",
+      "masa": "2:30 PM"
+    },
+    {
+      "id": "graduasi",
+      "no": 4,
+      "title": "Graduasi & Penutup",
+      "masa": "2:30 PM"
+    }
   ],
   "slides": [
     {
@@ -12,16 +32,21 @@
       "sesi": "pembukaan",
       "label": "Muka depan",
       "tag": "2026",
-      "kicker": "KAFA Integrasi As-Syarif · Dewan Imtiyaz",
+      "kicker": "KAFA Integrasi As-Syariff · Dewan Imtiyaz",
       "title": "Majlis Anugerah Kecemerlangan & Graduasi Tahun 2026",
       "subtitle": "Meraikan kecemerlangan, kepimpinan dan dedikasi murid Tahun 6.",
-      "meta": ["2 Disember 2026", "2.30 petang", "Dewan Imtiyaz", "22 graduan"],
-      "nota": "Dirasmikan oleh Encik Hilmi Ali bin Daus",
+      "meta": [
+        "Rabu 2/12/2026",
+        "2:30 PM",
+        "Dewan Imtiyaz",
+        "22 graduan"
+      ],
+      "nota": "Dirasmikan oleh Tuan Kamarul Ariffin Abdul Samad",
       "butiran": [
         {
           "h": "Tentang majlis",
           "p": [
-            "Majlis Anugerah Kecemerlangan & Graduasi Tahun 2026 diadakan di Dewan Imtiyaz, KAFA Integrasi As-Syarif.",
+            "Majlis Anugerah Kecemerlangan & Graduasi Tahun 2026 diadakan di Dewan Imtiyaz, KAFA Integrasi As-Syariff.",
             "Seramai 22 murid Tahun 6 diraikan: 11 murid lelaki dan 11 murid perempuan.",
             "Sumber kandungan: Rujukan Majlis Anugerah Graduasi 2026."
           ]
@@ -36,12 +61,30 @@
       "tag": "Maklumat",
       "title": "Maklumat majlis",
       "items": [
-        { "h": "Tarikh", "b": "2 Disember 2026" },
-        { "h": "Masa", "b": "2.30 petang" },
-        { "h": "Tempat", "b": "Dewan Imtiyaz" },
-        { "h": "Institusi", "b": "KAFA Integrasi As-Syarif" },
-        { "h": "Dirasmikan oleh", "b": "Encik Hilmi Ali bin Daus" },
-        { "h": "Graduan", "b": "22 murid Tahun 6 · 11 lelaki · 11 perempuan" }
+        {
+          "h": "Tarikh",
+          "b": "Rabu 2/12/2026"
+        },
+        {
+          "h": "Masa",
+          "b": "2:30 PM"
+        },
+        {
+          "h": "Tempat",
+          "b": "Dewan Imtiyaz"
+        },
+        {
+          "h": "Institusi",
+          "b": "KAFA Integrasi As-Syariff"
+        },
+        {
+          "h": "Dirasmikan oleh",
+          "b": "Tuan Kamarul Ariffin Abdul Samad"
+        },
+        {
+          "h": "Graduan",
+          "b": "22 murid Tahun 6 · 11 lelaki · 11 perempuan"
+        }
       ],
       "nota": "Sumber: Rujukan Majlis Anugerah Graduasi 2026."
     },
@@ -54,13 +97,13 @@
       "title": "Kata aluan Ketua Guru",
       "text": "Kejayaan yang diraih hari ini bukan sahaja hasil ketekunan pelajar, tetapi juga berkat bimbingan guru-guru yang berdedikasi serta sokongan padu daripada ibu bapa dan pihak sekolah.",
       "speaker": "Ustazah Mufidah binti Masroni",
-      "role": "Ketua Guru, KAFA Integrasi As-Syarif",
+      "role": "Ketua Guru, KAFA Integrasi As-Syariff",
       "butiran": [
         {
           "h": "Ucapan penuh",
           "p": [
             "Assalamualaikum warahmatullahi wabarakatuh.",
-            "Syukur ke hadrat Allah SWT kerana dengan limpah kurnia dan izin-Nya, kita dapat bersama-sama menjayakan Majlis Graduasi & Apresiasi Kecemerlangan KAFA Integrasi As-Syarif Tahun 2026 yang penuh bermakna ini.",
+            "Syukur ke hadrat Allah SWT kerana dengan limpah kurnia dan izin-Nya, kita dapat bersama-sama menjayakan Majlis Graduasi & Apresiasi Kecemerlangan KAFA Integrasi As-Syariff Tahun 2026 yang penuh bermakna ini.",
             "Majlis ini merupakan wadah untuk kita meraikan kejayaan murid yang telah berusaha gigih sepanjang tempoh persekolahan. Kejayaan yang diraih hari ini bukan sahaja hasil ketekunan pelajar, tetapi juga berkat bimbingan guru-guru yang berdedikasi serta sokongan padu daripada ibu bapa dan pihak sekolah.",
             "Saya berharap agar para pelajar menjadikan kejayaan ini sebagai pembakar semangat untuk terus melangkah lebih jauh dalam mengejar cita-cita. Jadilah insan yang berilmu, berakhlak mulia dan mampu memberi sumbangan kepada agama, bangsa dan negara.",
             "Akhir kata, tahniah diucapkan kepada semua graduan dan jutaan terima kasih kepada seluruh warga sekolah yang telah bertungkus-lumus menjayakan majlis ini. Semoga Allah SWT terus memberkati segala usaha murni kita bersama.",
@@ -78,14 +121,14 @@
       "title": "Kata aluan wakil murid",
       "text": "Majlis ini bukanlah penamat kepada perjuangan kami, tetapi satu permulaan kepada langkah yang lebih besar di masa hadapan.",
       "speaker": "Muhammad Adam Hakimie",
-      "role": "Ketua Murid, KAFA Integrasi As-Syarif",
+      "role": "Ketua Murid, KAFA Integrasi As-Syariff",
       "butiran": [
         {
           "h": "Ucapan penuh",
           "p": [
             "Assalamualaikum warahmatullahi wabarakatuh.",
             "Yang dihormati Ketua Guru, guru-guru yang dikasihi, ibu bapa yang dihormati serta rakan-rakan sekalian.",
-            "Alhamdulillah, syukur ke hadrat Allah SWT kerana dengan limpah kurnia-Nya, kita dapat berkumpul dalam Majlis Apresiasi Kecemerlangan & Graduasi Tahun 6 KAFA Integrasi As-Syarif Tahun 2026 yang penuh bermakna ini.",
+            "Alhamdulillah, syukur ke hadrat Allah SWT kerana dengan limpah kurnia-Nya, kita dapat berkumpul dalam Majlis Apresiasi Kecemerlangan & Graduasi Tahun 6 KAFA Integrasi As-Syariff Tahun 2026 yang penuh bermakna ini.",
             "Sebagai wakil murid, saya ingin merakamkan setinggi-tinggi penghargaan dan terima kasih kepada guru-guru yang telah banyak berkorban masa dan tenaga dalam mendidik serta membimbing kami dengan penuh kesabaran dan kasih sayang. Tidak dilupakan juga kepada ibu bapa yang sentiasa memberikan dorongan dan sokongan tanpa henti dalam perjalanan kami menuntut ilmu.",
             "Majlis ini bukanlah penamat kepada perjuangan kami, tetapi satu permulaan kepada langkah yang lebih besar di masa hadapan. Kami berjanji akan terus berusaha menjadi insan yang berjaya dan berbakti kepada agama, bangsa dan negara.",
             "Akhir kata, tahniah kepada semua rakan seperjuangan. Semoga kejayaan hari ini menjadi kenangan indah yang akan terus terpahat dalam ingatan kita semua."
@@ -100,16 +143,43 @@
       "label": "Pentadbir & guru",
       "tag": "Barisan",
       "title": "Barisan pentadbir & guru",
-      "head": ["Jawatan", "Nama"],
+      "head": [
+        "Jawatan",
+        "Nama"
+      ],
       "rows": [
-        ["Ketua Guru", "Ustazah Mufidah binti Masroni"],
-        ["GPK Pentadbiran", "Ustazah Siti Hasma binti Sahrudin"],
-        ["GPK HEM & Guru Kelas 4 Imtiyaz", "Ustazah Nurul Ashikin binti Sa'doon"],
-        ["Guru Kelas 1 Mumtaz", "Ustazah Siti Nor Afiqah binti Molyana"],
-        ["Guru Kelas 2 Mumtaz", "Ustazah Khairun Nisa binti Sahlan"],
-        ["Guru Kelas 3 Mumtaz", "Ustaz Muhamad Taqiyuddin bin Aminuddin"],
-        ["GPK Kokurikulum & Guru Kelas 5 Imtiyaz", "Ustaz Tholhah bin Agung Biyadi"],
-        ["Guru Kelas 6 Imtiyaz", "Ustazah Murshidah binti Tahrrir"]
+        [
+          "Ketua Guru",
+          "Ustazah Mufidah binti Masroni"
+        ],
+        [
+          "GPK Pentadbiran",
+          "Ustazah Siti Hasma binti Sahrudin"
+        ],
+        [
+          "GPK HEM & Guru Kelas 4 Imtiyaz",
+          "Ustazah Nurul Ashikin binti Sa'doon"
+        ],
+        [
+          "Guru Kelas 1 Mumtaz",
+          "Ustazah Siti Nor Afiqah binti Molyana"
+        ],
+        [
+          "Guru Kelas 2 Mumtaz",
+          "Ustazah Khairun Nisa binti Sahlan"
+        ],
+        [
+          "Guru Kelas 3 Mumtaz",
+          "Ustaz Muhamad Taqiyuddin bin Aminuddin"
+        ],
+        [
+          "GPK Kokurikulum & Guru Kelas 5 Imtiyaz",
+          "Ustaz Tholhah bin Agung Biyadi"
+        ],
+        [
+          "Guru Kelas 6 Imtiyaz",
+          "Ustazah Murshidah binti Tahrrir"
+        ]
       ],
       "nota": "8 pentadbir dan guru."
     },
@@ -121,17 +191,46 @@
       "tag": "Aturcara",
       "title": "Aturcara majlis · 1–9",
       "items": [
-        { "no": 1, "text": "Ketibaan tetamu jemputan khas" },
-        { "no": 2, "text": "Majlis bermula" },
-        { "no": 3, "text": "Alunan Selawat Nabi" },
-        { "no": 4, "text": "Alunan Asmaulhusna" },
-        { "no": 5, "text": "Nyanyian lagu Negeri Selangor" },
-        { "no": 6, "text": "Nyanyian lagu Negaraku" },
-        { "no": 7, "text": "Ucapan aluan pengerusi majlis & bacaan doa" },
-        { "no": 8, "text": "Bacaan ayat suci Al-Quran", "who": "Adik Muhammad Sharill bin Saparang" },
-        { "no": 9, "text": "Ucapan Ketua Guru", "who": "Ustazah Mufidah binti Masroni" }
+        {
+          "no": 1,
+          "text": "Ketibaan tetamu jemputan khas"
+        },
+        {
+          "no": 2,
+          "text": "Majlis bermula"
+        },
+        {
+          "no": 3,
+          "text": "Alunan Selawat Nabi"
+        },
+        {
+          "no": 4,
+          "text": "Alunan Asmaulhusna"
+        },
+        {
+          "no": 5,
+          "text": "Nyanyian lagu Negeri Selangor"
+        },
+        {
+          "no": 6,
+          "text": "Nyanyian lagu Negaraku"
+        },
+        {
+          "no": 7,
+          "text": "Ucapan aluan pengerusi majlis & bacaan doa"
+        },
+        {
+          "no": 8,
+          "text": "Bacaan ayat suci Al-Quran",
+          "who": "Adik Muhammad Sharill bin Saparang"
+        },
+        {
+          "no": 9,
+          "text": "Ucapan Ketua Guru",
+          "who": "Ustazah Mufidah binti Masroni"
+        }
       ],
-      "nota": "Masa mula: 2.30 petang. Sumber tidak menyatakan anggaran masa bagi setiap item."
+      "nota": "Masa mula: 2:30 PM. Sumber tidak menyatakan anggaran masa bagi setiap item."
     },
     {
       "id": "aturcara-2",
@@ -141,17 +240,50 @@
       "tag": "Aturcara",
       "title": "Aturcara majlis · 10–18",
       "items": [
-        { "no": 10, "text": "Ucapan Pengerusi JPS", "who": "Encik Shahrulrazi bin Hj. Omar" },
-        { "no": 11, "text": "Ucapan perasmian", "who": "Tuan Kamarul Ariffin Abdul Samad" },
-        { "no": 12, "text": "Tayangan video" },
-        { "no": 13, "text": "Penyampaian hadiah Anugerah Khidmat Bakti", "who": "Pengawas · Ketua Kelas · Ketua Kebersihan" },
-        { "no": 14, "text": "Penyampaian hadiah Anugerah Inspirasi Kecemerlangan", "who": "Akademik · Kehadiran · PBD · UPKK · PSRA · Kokurikulum" },
-        { "no": 15, "text": "Persembahan murid" },
-        { "no": 16, "text": "Anugerah Khas Tokoh", "who": "Tokoh Akademik · Kokurikulum · Kepimpinan · Sahsiah" },
-        { "no": 17, "text": "Penyampaian sijil graduasi Tahun 6", "who": "Graduan Tahun 6" },
-        { "no": 18, "text": "Jamuan & bersurai" }
+        {
+          "no": 10,
+          "text": "Ucapan Pengerusi JPS",
+          "who": "Encik Shahrulrazi bin Hj. Omar"
+        },
+        {
+          "no": 11,
+          "text": "Ucapan perasmian",
+          "who": "Tuan Kamarul Ariffin Abdul Samad"
+        },
+        {
+          "no": 12,
+          "text": "Tayangan video"
+        },
+        {
+          "no": 13,
+          "text": "Penyampaian hadiah Anugerah Khidmat Bakti",
+          "who": "Pengawas · Ketua Kelas · Ketua Kebersihan"
+        },
+        {
+          "no": 14,
+          "text": "Penyampaian hadiah Anugerah Inspirasi Kecemerlangan",
+          "who": "Akademik · Kehadiran · PBD · UPKK · PSRA · Kokurikulum"
+        },
+        {
+          "no": 15,
+          "text": "Persembahan murid"
+        },
+        {
+          "no": 16,
+          "text": "Anugerah Khas Tokoh",
+          "who": "Tokoh Akademik · Kokurikulum · Kepimpinan · Sahsiah"
+        },
+        {
+          "no": 17,
+          "text": "Penyampaian sijil graduasi Tahun 6",
+          "who": "Graduan Tahun 6"
+        },
+        {
+          "no": 18,
+          "text": "Jamuan & bersurai"
+        }
       ],
-      "nota": "Masa mula: 2.30 petang. Sumber tidak menyatakan anggaran masa bagi setiap item."
+      "nota": "Masa mula: 2:30 PM. Sumber tidak menyatakan anggaran masa bagi setiap item."
     },
     {
       "id": "jawatankuasa-induk",
@@ -160,13 +292,31 @@
       "label": "Jawatankuasa induk",
       "tag": "Jawatankuasa",
       "title": "Jawatankuasa induk",
-      "head": ["Jawatan", "Nama"],
+      "head": [
+        "Jawatan",
+        "Nama"
+      ],
       "rows": [
-        ["Penasihat", "Encik Shahrulrazi bin Hj. Omar"],
-        ["Timbalan Penasihat", "Encik Mohd Muslim bin Ab Hadi"],
-        ["Setiausaha", "Ustaz Tholhah bin Agung Biyadi"],
-        ["Bendahari", "Ustazah Mufidah binti Masroni"],
-        ["Penyelaras Program", "Ustazah Siti Hasma binti Sahrudin"]
+        [
+          "Penasihat",
+          "Encik Shahrulrazi bin Hj. Omar"
+        ],
+        [
+          "Timbalan Penasihat",
+          "Encik Mohd Muslim bin Ab Hadi"
+        ],
+        [
+          "Setiausaha",
+          "Ustaz Tholhah bin Agung Biyadi"
+        ],
+        [
+          "Bendahari",
+          "Ustazah Mufidah binti Masroni"
+        ],
+        [
+          "Penyelaras Program",
+          "Ustazah Siti Hasma binti Sahrudin"
+        ]
       ],
       "nota": "5 jawatankuasa induk."
     },
@@ -178,22 +328,106 @@
       "tag": "Jawatankuasa",
       "title": "Jawatankuasa pelaksana",
       "compact": true,
-      "head": ["Unit", "Nama"],
+      "head": [
+        "Unit",
+        "Nama"
+      ],
       "rows": [
-        ["Juruacara", ["Ustaz Muhamad Taqiyuddin bin Aminuddin", "Ustaz Muhammad Aiman bin Mohamad Rafee"]],
-        ["Unit Pendaftaran", ["Ustazah Nurul Ashikin binti Sa'doon", "Puan Nurul Nadia binti Yahaya"]],
-        ["Jamuan", ["Ustazah Murshidah binti Tahrrir", "Puan Siti Hawa binti Mohamed Sohor", "Puan Rifatulinah binti Abd Majid"]],
-        ["Buku Program & Banner", ["Ustazah Siti Hasma binti Sahrudin", "Ustaz Tholhah bin Agung Biyadi"]],
-        ["Siaraya & Multimedia", ["Ustaz Tholhah bin Agung Biyadi"]],
-        ["Pengelola Peserta", ["Ustazah Murshidah binti Tahrrir", "Ustazah Siti Nor Afiqah binti Molyana", "Ustazah Khairun Nisa binti Sahlan"]],
-        ["Persembahan Murid", ["Ustazah Murshidah binti Tahrrir"]],
-        ["Pengurusan Jubah", ["Ustazah Siti Hasma binti Sahrudin", "Ustazah Murshidah binti Tahrrir"]],
-        ["Persiapan Pentas & Dewan", ["Ustazah Murshidah binti Tahrrir", "Ustazah Siti Nor Afiqah binti Molyana", "Ustazah Khairun Nisa binti Sahlan"]],
-        ["Hadiah dan Sijil", ["Ustazah Siti Hasma binti Sahrudin", "Ustazah Nurul Ashikin binti Sa'doon"]],
-        ["Penyambut Tetamu", ["Semua AJK JPS dan guru"]],
-        ["Bacaan Doa", ["Ustaz Muhammad Aiman bin Mohamad Rafee"]],
-        ["Jurugambar", ["Ustaz Muhamad Taqiyuddin bin Aminuddin"]],
-        ["Unit Kebersihan", ["Encik Muslim bin Ab Hadi"]]
+        [
+          "Juruacara",
+          [
+            "Ustaz Muhamad Taqiyuddin bin Aminuddin",
+            "Ustaz Muhammad Aiman bin Mohamad Rafee"
+          ]
+        ],
+        [
+          "Unit Pendaftaran",
+          [
+            "Ustazah Nurul Ashikin binti Sa'doon",
+            "Puan Nurul Nadia binti Yahaya"
+          ]
+        ],
+        [
+          "Jamuan",
+          [
+            "Ustazah Murshidah binti Tahrrir",
+            "Puan Siti Hawa binti Mohamed Sohor",
+            "Puan Rifatulinah binti Abd Majid"
+          ]
+        ],
+        [
+          "Buku Program & Banner",
+          [
+            "Ustazah Siti Hasma binti Sahrudin",
+            "Ustaz Tholhah bin Agung Biyadi"
+          ]
+        ],
+        [
+          "Siaraya & Multimedia",
+          [
+            "Ustaz Tholhah bin Agung Biyadi"
+          ]
+        ],
+        [
+          "Pengelola Peserta",
+          [
+            "Ustazah Murshidah binti Tahrrir",
+            "Ustazah Siti Nor Afiqah binti Molyana",
+            "Ustazah Khairun Nisa binti Sahlan"
+          ]
+        ],
+        [
+          "Persembahan Murid",
+          [
+            "Ustazah Murshidah binti Tahrrir"
+          ]
+        ],
+        [
+          "Pengurusan Jubah",
+          [
+            "Ustazah Siti Hasma binti Sahrudin",
+            "Ustazah Murshidah binti Tahrrir"
+          ]
+        ],
+        [
+          "Persiapan Pentas & Dewan",
+          [
+            "Ustazah Murshidah binti Tahrrir",
+            "Ustazah Siti Nor Afiqah binti Molyana",
+            "Ustazah Khairun Nisa binti Sahlan"
+          ]
+        ],
+        [
+          "Hadiah dan Sijil",
+          [
+            "Ustazah Siti Hasma binti Sahrudin",
+            "Ustazah Nurul Ashikin binti Sa'doon"
+          ]
+        ],
+        [
+          "Penyambut Tetamu",
+          [
+            "Semua AJK JPS dan guru"
+          ]
+        ],
+        [
+          "Bacaan Doa",
+          [
+            "Ustaz Muhammad Aiman bin Mohamad Rafee"
+          ]
+        ],
+        [
+          "Jurugambar",
+          [
+            "Ustaz Muhamad Taqiyuddin bin Aminuddin"
+          ]
+        ],
+        [
+          "Unit Kebersihan",
+          [
+            "Encik Muslim bin Ab Hadi"
+          ]
+        ]
       ],
       "nota": "14 unit pelaksana."
     },
@@ -207,7 +441,11 @@
       "kicker": "Anugerah",
       "title": "Khidmat Bakti Kepimpinan",
       "subtitle": "Pengawas, ketua kelas dan ketua kebersihan yang berkhidmat sepanjang tahun.",
-      "chips": ["Pengawas", "Ketua Kelas & Penolong", "Ketua Kebersihan & Penolong"]
+      "chips": [
+        "Pengawas",
+        "Ketua Kelas & Penolong",
+        "Ketua Kebersihan & Penolong"
+      ]
     },
     {
       "id": "pengawas-3-4",
@@ -275,7 +513,7 @@
           ]
         }
       ],
-      "nota": "Sumber tidak menyenaraikan pengawas bagi 1 Mumtaz dan 2 Mumtaz."
+      "nota": "Pengawas sekolah dilantik mulai Tahun 3; tiada pengawas bagi 1 Mumtaz dan 2 Mumtaz."
     },
     {
       "id": "ketua-kelas",
@@ -284,14 +522,42 @@
       "label": "Ketua kelas",
       "tag": "Khidmat Bakti",
       "title": "Ketua kelas & penolong",
-      "head": ["Kelas", "Ketua Kelas", "Penolong Ketua Kelas"],
+      "head": [
+        "Kelas",
+        "Ketua Kelas",
+        "Penolong Ketua Kelas"
+      ],
       "rows": [
-        ["1 Mumtaz", "Muhammad bin Rosman", "Aleesya Zahra binti Ahmad Nazirul"],
-        ["2 Mumtaz", "Muhammad Faqqihuddin bin Mohammad Fakhrulrazi", "Nur Aaira Raysha Maisarah binti Mohd Muslim"],
-        ["3 Mumtaz", "Irzam Imran bin Ladarita", "Nur Rabiatul Adawiyah binti Yusdie"],
-        ["4 Imtiyaz", "Izzul Uwais bin Muhamad Izzuddin", "Arisha Medinna binti Azlan"],
-        ["5 Imtiyaz", "Raja Ibrahim Luqman bin Raja Zahiruddin", "Nur Laila Najla binti Muhamad Fazel"],
-        ["6 Imtiyaz", "Zulhakimi bin Zulfikri", "Raja Nur Zahira binti Raja Zahiruddin"]
+        [
+          "1 Mumtaz",
+          "Muhammad bin Rosman",
+          "Aleesya Zahra binti Ahmad Nazirul"
+        ],
+        [
+          "2 Mumtaz",
+          "Muhammad Faqqihuddin bin Mohammad Fakhrulrazi",
+          "Nur Aaira Raysha Maisarah binti Mohd Muslim"
+        ],
+        [
+          "3 Mumtaz",
+          "Irzam Imran bin Ladarita",
+          "Nur Rabiatul Adawiyah binti Yusdie"
+        ],
+        [
+          "4 Imtiyaz",
+          "Izzul Uwais bin Muhamad Izzuddin",
+          "Arisha Medinna binti Azlan"
+        ],
+        [
+          "5 Imtiyaz",
+          "Raja Ibrahim Luqman bin Raja Zahiruddin",
+          "Nur Laila Najla binti Muhamad Fazel"
+        ],
+        [
+          "6 Imtiyaz",
+          "Zulhakimi bin Zulfikri",
+          "Raja Nur Zahira binti Raja Zahiruddin"
+        ]
       ]
     },
     {
@@ -301,14 +567,42 @@
       "label": "Ketua kebersihan",
       "tag": "Khidmat Bakti",
       "title": "Ketua kebersihan & penolong",
-      "head": ["Kelas", "Ketua Kebersihan", "Penolong Ketua Kebersihan"],
+      "head": [
+        "Kelas",
+        "Ketua Kebersihan",
+        "Penolong Ketua Kebersihan"
+      ],
       "rows": [
-        ["1 Mumtaz", "Muhammad Dzakwaan Mikael bin Muhammad Muzaffar Ikhwan", "Siti Nur Aisyah binti Basri"],
-        ["2 Mumtaz", "Muhammad Nuaim bin Muhammad Nubli", "Naina Mikayla binti Hairul"],
-        ["3 Mumtaz", "Nurul Qalesya Adriana binti Muhd Saifulnazri", "Syazwan bin Syahrul"],
-        ["4 Imtiyaz", "Mahdi Ahmad bin Mohd Faiz", "Amirah Insyirah binti Muhd Amirul Iman"],
-        ["5 Imtiyaz", "Hanash Zamir bin Muhammad Fidzril Ezwan", "Hanna Nurzara binti Ahmad Muzamir"],
-        ["6 Imtiyaz", "Muhammad Sharill bin Saparang", "Nur Azizah Humayraa binti Azizul"]
+        [
+          "1 Mumtaz",
+          "Muhammad Dzakwaan Mikael bin Muhammad Muzaffar Ikhwan",
+          "Siti Nur Aisyah binti Basri"
+        ],
+        [
+          "2 Mumtaz",
+          "Muhammad Nuaim bin Muhammad Nubli",
+          "Naina Mikayla binti Hairul"
+        ],
+        [
+          "3 Mumtaz",
+          "Nurul Qalesya Adriana binti Muhd Saifulnazri",
+          "Syazwan bin Syahrul"
+        ],
+        [
+          "4 Imtiyaz",
+          "Mahdi Ahmad bin Mohd Faiz",
+          "Amirah Insyirah binti Muhd Amirul Iman"
+        ],
+        [
+          "5 Imtiyaz",
+          "Hanash Zamir bin Muhammad Fidzril Ezwan",
+          "Hanna Nurzara binti Ahmad Muzamir"
+        ],
+        [
+          "6 Imtiyaz",
+          "Muhammad Sharill bin Saparang",
+          "Nur Azizah Humayraa binti Azizul"
+        ]
       ]
     },
     {
@@ -321,7 +615,14 @@
       "kicker": "Anugerah",
       "title": "Anugerah Inspirasi Kecemerlangan",
       "subtitle": "Kecemerlangan akademik, kehadiran, PBD, UPKK, PSRA dan kokurikulum.",
-      "chips": ["Akademik", "Kehadiran", "PBD", "UPKK 2025", "PSRA 2026", "Kokurikulum"]
+      "chips": [
+        "Akademik",
+        "Kehadiran",
+        "PBD",
+        "UPKK 2025",
+        "PSRA 2026",
+        "Kokurikulum"
+      ]
     },
     {
       "id": "akademik-1-3",
@@ -330,11 +631,31 @@
       "label": "Akademik 1–3",
       "tag": "Akademik",
       "title": "Cemerlang akademik · 1–3 Mumtaz",
-      "head": ["Kelas", "No. 1", "No. 2", "No. 3"],
+      "head": [
+        "Kelas",
+        "No. 1",
+        "No. 2",
+        "No. 3"
+      ],
       "rows": [
-        ["1 Mumtaz", "Muhammad Al-Fateh bin Ahmad Adib (94%)", "Aleesya Zahra binti Ahmad Nazirul (93.6%)", "Yashmi Syaamili binti Yuzrin Nizam (92%)"],
-        ["2 Mumtaz", "Nur Aaira Raysha Maisarah binti Mohd Muslim (98.2%)", "Muhammad Izzul Fahmi bin Mohamad Asri (95.6%)", "Muhammad Faqqihuddin bin Mohammad Fakhrulrazi (93.3%)"],
-        ["3 Mumtaz", "Muhammad Sayf Iskandar bin Muhammad Saiful (98%)", "Khayla binti Muhammad Nor Azmil (97%)", "Razeefah binti Mohammed Naim (94%)"]
+        [
+          "1 Mumtaz",
+          "Muhammad Al-Fateh bin Ahmad Adib (94%)",
+          "Aleesya Zahra binti Ahmad Nazirul (93.6%)",
+          "Yashmi Syaamili binti Yuzrin Nizam (92%)"
+        ],
+        [
+          "2 Mumtaz",
+          "Nur Aaira Raysha Maisarah binti Mohd Muslim (98.2%)",
+          "Muhammad Izzul Fahmi bin Mohamad Asri (95.6%)",
+          "Muhammad Faqqihuddin bin Mohammad Fakhrulrazi (93.3%)"
+        ],
+        [
+          "3 Mumtaz",
+          "Muhammad Sayf Iskandar bin Muhammad Saiful (98%)",
+          "Khayla binti Muhammad Nor Azmil (97%)",
+          "Razeefah binti Mohammed Naim (94%)"
+        ]
       ],
       "nota": "Cemerlang No. 1, No. 2 dan No. 3 bagi 1–3 Mumtaz."
     },
@@ -345,11 +666,31 @@
       "label": "Akademik 4–6",
       "tag": "Akademik",
       "title": "Cemerlang akademik · 4–6 Imtiyaz",
-      "head": ["Kelas", "No. 1", "No. 2", "No. 3"],
+      "head": [
+        "Kelas",
+        "No. 1",
+        "No. 2",
+        "No. 3"
+      ],
       "rows": [
-        ["4 Imtiyaz", "Muhammad Aish Rayyan Mirza bin Mohd Muslim (83.2%)", "Raudhah Humaira binti Azudin (82.8%)", "Eryna Safiyya binti Ery Shahreel (82.6%)"],
-        ["5 Imtiyaz", "Muhammad Zafran Daniyal bin Mohd Ismaildi (92%)", "Muhammad Ammar Ukasyah bin Ahmad Mahyuddin (89%)", "Muhammad Hafiz Rayyan bin Malek Sohaimi (81%)"],
-        ["6 Imtiyaz", "Muhammad Thaqif Soleh bin Muhammad Hafizi (98.6%)", "Muhammad Adam Hakimie bin Muhd Saifulnazri (91.4%)", "Nurul Ain Nadzirah binti Mohd Basyirun (85.3%)"]
+        [
+          "4 Imtiyaz",
+          "Muhammad Aish Rayyan Mirza bin Mohd Muslim (83.2%)",
+          "Raudhah Humaira binti Azudin (82.8%)",
+          "Eryna Safiyya binti Ery Shahreel (82.6%)"
+        ],
+        [
+          "5 Imtiyaz",
+          "Muhammad Zafran Daniyal bin Mohd Ismaildi (92%)",
+          "Muhammad Ammar Ukasyah bin Ahmad Mahyuddin (89%)",
+          "Muhammad Hafiz Rayyan bin Malek Sohaimi (81%)"
+        ],
+        [
+          "6 Imtiyaz",
+          "Muhammad Thaqif Soleh bin Muhammad Hafizi (98.6%)",
+          "Muhammad Adam Hakimie bin Muhd Saifulnazri (91.4%)",
+          "Nurul Ain Nadzirah binti Mohd Basyirun (85.3%)"
+        ]
       ],
       "nota": "Cemerlang No. 1, No. 2 dan No. 3 bagi 4–6 Imtiyaz."
     },
@@ -360,14 +701,35 @@
       "label": "Kehadiran terbaik",
       "tag": "Anugerah",
       "title": "Anugerah Dedikasi Kehadiran Terbaik",
-      "head": ["Kelas", "Penerima"],
+      "head": [
+        "Kelas",
+        "Penerima"
+      ],
       "rows": [
-        ["1 Mumtaz", "Zara Sofia binti Mohamad Azim"],
-        ["2 Mumtaz", "Muhammad Faqqihuddin bin Mohammad Fakhrulrazi"],
-        ["3 Mumtaz", "Muhammad Sayf Iskandar bin Muhammad Saiful"],
-        ["4 Imtiyaz", "Muhammad Aish Rayyan Mirza bin Mohd Muslim"],
-        ["5 Imtiyaz", "Hanna Nurzara binti Ahmad Muzamir"],
-        ["6 Imtiyaz", "Zulhakimi bin Zulfikri"]
+        [
+          "1 Mumtaz",
+          "Zara Sofia binti Mohamad Azim"
+        ],
+        [
+          "2 Mumtaz",
+          "Muhammad Faqqihuddin bin Mohammad Fakhrulrazi"
+        ],
+        [
+          "3 Mumtaz",
+          "Muhammad Sayf Iskandar bin Muhammad Saiful"
+        ],
+        [
+          "4 Imtiyaz",
+          "Muhammad Aish Rayyan Mirza bin Mohd Muslim"
+        ],
+        [
+          "5 Imtiyaz",
+          "Hanna Nurzara binti Ahmad Muzamir"
+        ],
+        [
+          "6 Imtiyaz",
+          "Zulhakimi bin Zulfikri"
+        ]
       ]
     },
     {
@@ -377,14 +739,35 @@
       "label": "PBD terbaik",
       "tag": "Anugerah",
       "title": "Anugerah Cemerlang Inspirasi PBD Terbaik",
-      "head": ["Kelas", "Penerima"],
+      "head": [
+        "Kelas",
+        "Penerima"
+      ],
       "rows": [
-        ["1 Mumtaz", "Raisha binti Muhammad Nor Azmil"],
-        ["2 Mumtaz", "Durrani Sofea binti Muhammad Izzuddin"],
-        ["3 Mumtaz", "Khayla binti Muhammad Nor Azmil"],
-        ["4 Imtiyaz", "Suri Nur Aaira binti Mohd Efandy"],
-        ["5 Imtiyaz", "Muhammad Zafran Daniyal bin Mohd Ismaildi"],
-        ["6 Imtiyaz", "Muhammad Thaqif Soleh bin Muhammad Hafizi"]
+        [
+          "1 Mumtaz",
+          "Raisha binti Muhammad Nor Azmil"
+        ],
+        [
+          "2 Mumtaz",
+          "Durrani Sofea binti Muhammad Izzuddin"
+        ],
+        [
+          "3 Mumtaz",
+          "Khayla binti Muhammad Nor Azmil"
+        ],
+        [
+          "4 Imtiyaz",
+          "Suri Nur Aaira binti Mohd Efandy"
+        ],
+        [
+          "5 Imtiyaz",
+          "Muhammad Zafran Daniyal bin Mohd Ismaildi"
+        ],
+        [
+          "6 Imtiyaz",
+          "Muhammad Thaqif Soleh bin Muhammad Hafizi"
+        ]
       ]
     },
     {
@@ -394,11 +777,26 @@
       "label": "UPKK 2025",
       "tag": "UPKK",
       "title": "Anugerah Cemerlang UPKK 2025",
-      "head": ["Keputusan", "Penerima"],
+      "head": [
+        "Keputusan",
+        "Penerima"
+      ],
       "rows": [
-        ["9A", "Muhammad Thaqif Soleh bin Muhammad Hafizi"],
-        ["8A", ["Muhammad Adam Hakimie bin Muhd Saifulnazri", "Nurul Ain Nadzirah binti Mohd Basyirun"]],
-        ["7A", "Ariqa Fatina binti Muhd Sabri"]
+        [
+          "9A",
+          "Muhammad Thaqif Soleh bin Muhammad Hafizi"
+        ],
+        [
+          "8A",
+          [
+            "Muhammad Adam Hakimie bin Muhd Saifulnazri",
+            "Nurul Ain Nadzirah binti Mohd Basyirun"
+          ]
+        ],
+        [
+          "7A",
+          "Ariqa Fatina binti Muhd Sabri"
+        ]
       ]
     },
     {
@@ -411,26 +809,26 @@
       "groups": [
         {
           "h": "Mumtaz PSRA",
-          "sub": "Keputusan 9A · 8A · 7A",
+          "sub": "2 penerima",
           "items": [
-            "9A — Muhammad Thaqif Soleh bin Muhammad Hafizi",
-            "8A — Muhammad Adam Hakimie bin Muhd Saifulnazri",
-            "8A — Nurul Ain Nadzirah binti Mohd Basyirun",
-            "7A — Ariqa Fatina binti Muhd Sabri"
+            "Muhammad Thaqif Soleh bin Muhammad Hafizi",
+            "Muhammad Adam Hakimie bin Muhd Saifulnazri"
           ]
         },
         {
           "h": "Jayyid Jiddan PSRA",
-          "sub": "Keputusan 9A · 8A · 7A",
+          "sub": "6 penerima",
           "items": [
-            "9A — Muhammad Thaqif Soleh bin Muhammad Hafizi",
-            "8A — Muhammad Adam Hakimie bin Muhd Saifulnazri",
-            "8A — Nurul Ain Nadzirah binti Mohd Basyirun",
-            "7A — Ariqa Fatina binti Muhd Sabri"
+            "Muhammad Sharill bin Saparang",
+            "Zulhakimi bin Zulfikri",
+            "Ariqa Fatina binti Muhd Sabri",
+            "Noor Hanieza Nadhira binti Noor Hazlyin",
+            "Nur Syazwani binti Rusman",
+            "Nurul Ain Nadzirah binti Mohd Basyirun"
           ]
         }
       ],
-      "nota": "Senarai Mumtaz dan Jayyid Jiddan adalah sama dalam sumber; perlu pengesahan."
+      "nota": "Senarai Mumtaz PSRA (2 penerima) dan Jayyid Jiddan PSRA (6 penerima) telah disahkan oleh pihak pengurusan pada Selasa 1/12/2026."
     },
     {
       "id": "kokurikulum",
@@ -439,10 +837,22 @@
       "label": "Bintang kokurikulum",
       "tag": "Kokurikulum",
       "title": "Bintang Kokurikulum 2026",
-      "head": ["Penerima", "Pencapaian", "Peringkat"],
+      "head": [
+        "Penerima",
+        "Pencapaian",
+        "Peringkat"
+      ],
       "rows": [
-        ["Ariqa Fatina binti Muhd Sabri", "Naib Johan Khat (MIISRA)", "Daerah"],
-        ["Muhammad Zafran Daniyal bin Mohd Ismaildi", "Johan Syarahan Bahasa Melayu (Kamil San)", "Zon 2"]
+        [
+          "Ariqa Fatina binti Muhd Sabri",
+          "Naib Johan Khat (MIISRA)",
+          "Daerah"
+        ],
+        [
+          "Muhammad Zafran Daniyal bin Mohd Ismaildi",
+          "Johan Syarahan Bahasa Melayu (Kamil San)",
+          "Zon 2"
+        ]
       ]
     },
     {
@@ -455,7 +865,12 @@
       "kicker": "Anugerah",
       "title": "Anugerah Khas Tokoh",
       "subtitle": "Pengiktirafan tertinggi bagi akademik, kokurikulum, kepimpinan dan sahsiah.",
-      "chips": ["Tokoh Akademik", "Tokoh Kokurikulum", "Tokoh Kepimpinan", "Tokoh Sahsiah"]
+      "chips": [
+        "Tokoh Akademik",
+        "Tokoh Kokurikulum",
+        "Tokoh Kepimpinan",
+        "Tokoh Sahsiah"
+      ]
     },
     {
       "id": "tokoh-penerima",
@@ -464,12 +879,32 @@
       "label": "Penerima Tokoh",
       "tag": "Tokoh",
       "title": "Penerima Anugerah Khas Tokoh",
-      "head": ["Anugerah", "Penerima", "Catatan"],
+      "head": [
+        "Anugerah",
+        "Penerima",
+        "Catatan"
+      ],
       "rows": [
-        ["Tokoh Akademik", "Muhammad Thaqif Soleh bin Muhammad Hafizi", "—"],
-        ["Tokoh Kokurikulum", "Muhammad Thaqif Soleh bin Muhammad Hafizi", "Wakil Selangor ke peringkat MIISRA Kebangsaan"],
-        ["Tokoh Kepimpinan", "Ariqa Fatina binti Muhd Sabri", "—"],
-        ["Tokoh Sahsiah", "Muhammad Adam Hakimie bin Muhd Saifulnazri", "—"]
+        [
+          "Tokoh Akademik",
+          "Muhammad Thaqif Soleh bin Muhammad Hafizi",
+          "—"
+        ],
+        [
+          "Tokoh Kokurikulum",
+          "Muhammad Thaqif Soleh bin Muhammad Hafizi",
+          "Wakil Selangor ke peringkat MIISRA Kebangsaan"
+        ],
+        [
+          "Tokoh Kepimpinan",
+          "Ariqa Fatina binti Muhd Sabri",
+          "—"
+        ],
+        [
+          "Tokoh Sahsiah",
+          "Muhammad Adam Hakimie bin Muhd Saifulnazri",
+          "—"
+        ]
       ]
     },
     {
@@ -481,8 +916,12 @@
       "no": "04",
       "kicker": "Graduasi",
       "title": "Graduan Tahun 6",
-      "subtitle": "22 murid menamatkan persekolahan di KAFA Integrasi As-Syarif.",
-      "chips": ["11 lelaki", "11 perempuan", "Sijil graduasi"]
+      "subtitle": "22 murid menamatkan persekolahan di KAFA Integrasi As-Syariff.",
+      "chips": [
+        "11 lelaki",
+        "11 perempuan",
+        "Sijil graduasi"
+      ]
     },
     {
       "id": "graduan-lelaki",

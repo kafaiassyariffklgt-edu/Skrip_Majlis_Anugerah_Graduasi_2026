@@ -12,7 +12,7 @@ majlis: "Majlis Anugerah Kecemerlangan & Graduasi Tahun 2026"
 
 ### ITEM 13 — PENYAMPAIAN HADIAH ANUGERAH KHIDMAT BAKTI
 
-- **Masa:** 3.30–3.50 petang
+- **Masa:** 3:30–3:50 PM
 - **Durasi:** 20 minit `[CADANGAN]`
 - **Pengacara:** MC2
 - **Slaid:** 8–18
@@ -131,7 +131,7 @@ Terima kasih diucapkan kepada semua penerima Anugerah Khidmat Bakti kategori Pen
 
 Dipersilakan semua penerima kembali ke tempat masing-masing.
 
-**[NOTA: Tiada pengawas 1 Mumtaz dan 2 Mumtaz dalam sumber. Nama penerima tidak ditambah atau direka.]**
+**[NOTA: Pengawas sekolah dilantik mulai Tahun 3; tiada pengawas bagi 1 Mumtaz dan 2 Mumtaz. Nama penerima tidak ditambah atau direka.]**
 
 #### 13.3 Anugerah Ketua Kelas dan Penolong Ketua Kelas
 

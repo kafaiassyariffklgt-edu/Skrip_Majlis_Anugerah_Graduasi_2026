@@ -1,6 +1,6 @@
 {
   "versi": 1,
-  "dikemas_kini": "2026-11-30T23:22:00+08:00",
+  "dikemas_kini": "2026-12-01T09:16:46+08:00",
   "prinsip": "Rekod pengesahan disimpan berasingan daripada data sumber. Hanya pihak berautoriti boleh mengesahkan. Setiap tindakan direkod dengan nama, peranan dan masa.",
   "nota": "Item yang telah disahkan dipaparkan dengan tanda ✓. Item yang memerlukan nilai atau pilihan tidak boleh disahkan secara pukal tanpa nilai yang sah.",
   "item": [
@@ -19,7 +19,7 @@
       "peranan": "MC1",
       "masa": "2026-11-30T23:22:00+08:00",
       "kaedah": "Pengesahan MC sendiri",
-      "nota": "Disahkan oleh MC1 sendiri dalam sesi semakan 30 November 2026.",
+      "nota": "Disahkan oleh MC1 sendiri dalam sesi semakan Isnin 30/11/2026.",
       "sejarah": [
         {
           "masa": "2026-11-30T23:22:00+08:00",
@@ -45,7 +45,7 @@
       "peranan": "MC2",
       "masa": "2026-11-30T23:22:00+08:00",
       "kaedah": "Pengesahan MC sendiri",
-      "nota": "Disahkan oleh MC2 sendiri dalam sesi semakan 30 November 2026.",
+      "nota": "Disahkan oleh MC2 sendiri dalam sesi semakan Isnin 30/11/2026.",
       "sejarah": [
         {
           "masa": "2026-11-30T23:22:00+08:00",
@@ -60,61 +60,93 @@
       "id": "perasmi",
       "kategori": "Dokumen",
       "label": "Nama perasmi rasmi",
-      "nilai": "",
-      "status": "menunggu",
-      "pilihan": [
-        "Encik Hilmi Ali bin Daus",
-        "Tuan Kamarul Ariffin Abdul Samad"
-      ],
+      "nilai": "Tuan Kamarul Ariffin Abdul Samad",
+      "status": "disahkan",
+      "pilihan": [],
       "sumber": [
-        "data/dokumen.json#semakan/0",
         "data/slides.json#muka-depan",
         "data/slides.json#aturcara-2"
       ],
       "arahan_nilai": "Pilih salah satu nama yang telah disahkan oleh pihak berautoriti. Jangan biarkan dua nama bercanggah dalam bahan rasmi.",
-      "nota": "Muka depan menggunakan Encik Hilmi Ali bin Daus; aturcara Item 11 menggunakan Tuan Kamarul Ariffin Abdul Samad.",
-      "sejarah": []
+      "nota": "Nama perasmi rasmi ditukar kepada Tuan Kamarul Ariffin Abdul Samad dan diselaraskan pada semua paparan.",
+      "sejarah": [
+        {
+          "masa": "2026-12-01T09:00:00+08:00",
+          "oleh": "Pihak Pengurusan Majlis",
+          "peranan": "Pentadbir Sekolah",
+          "kaedah": "Arahan pengesahan pengguna",
+          "nota": "Pengesahan pengguna Selasa 1/12/2026: perasmi ialah Tuan Kamarul Ariffin Abdul Samad."
+        }
+      ],
+      "disahkan_oleh": "Pihak Pengurusan Majlis",
+      "peranan": "Pentadbir Sekolah",
+      "masa": "2026-12-01T09:00:00+08:00",
+      "kaedah": "Arahan pengesahan pengguna"
     },
     {
       "id": "ejaan-as-syarif",
       "kategori": "Dokumen",
-      "label": "Ejaan rasmi institusi",
-      "nilai": "",
-      "status": "menunggu",
+      "label": "Ejaan rasmi institusi (As-Syariff)",
+      "nilai": "As-Syariff",
+      "status": "disahkan",
       "pilihan": [
-        "As-Syarif",
         "As-Syariff"
       ],
       "sumber": [
-        "data/dokumen.json#semakan/1",
-        "data/slides.json"
+        "data/slides.json",
+        "index.html",
+        "logo-kafai-as-syariff.svg"
       ],
-      "arahan_nilai": "Pilih ejaan rasmi yang telah disahkan. Selaraskan teks, logo dan nama fail.",
-      "nota": "Teks paparan menggunakan As-Syarif; fail logo dan teks alt menggunakan As-Syariff.",
-      "sejarah": []
+      "arahan_nilai": "",
+      "nota": "Ejaan rasmi institusi ialah As-Syariff (dua F). Semua paparan, teks alt dan nama fail logo menggunakan ejaan yang sama.",
+      "sejarah": [
+        {
+          "masa": "2026-12-01T09:16:46+08:00",
+          "oleh": "Pihak Pengurusan Majlis",
+          "peranan": "Pentadbir Sekolah",
+          "kaedah": "Arahan pengesahan pengguna",
+          "nota": "Ejaan rasmi institusi ialah As-Syariff (dua F). Semua paparan, teks alt dan nama fail logo menggunakan ejaan yang sama."
+        }
+      ],
+      "disahkan_oleh": "Pihak Pengurusan Majlis",
+      "peranan": "Pentadbir Sekolah",
+      "masa": "2026-12-01T09:16:46+08:00",
+      "kaedah": "Arahan pengesahan pengguna"
     },
     {
       "id": "senarai-mumtaz-jayyid",
       "kategori": "Data",
       "label": "Senarai Mumtaz PSRA & Jayyid Jiddan",
-      "nilai": "Senarai Mumtaz PSRA dan Jayyid Jiddan adalah sama dalam sumber: 4 nama, gred 9A/8A/7A.",
-      "status": "menunggu",
+      "nilai": "Mumtaz PSRA: Muhammad Thaqif Soleh bin Muhammad Hafizi; Muhammad Adam Hakimie bin Muhd Saifulnazri. Jayyid Jiddan PSRA: Muhammad Sharill bin Saparang; Zulhakimi bin Zulfikri; Ariqa Fatina binti Muhd Sabri; Noor Hanieza Nadhira binti Noor Hazlyin; Nur Syazwani binti Rusman; Nurul Ain Nadzirah binti Mohd Basyirun.",
+      "status": "disahkan",
       "sumber": [
-        "data/dokumen.json#semakan/2",
         "data/slides.json#psra"
       ],
       "arahan_nilai": "",
-      "nota": "Pengesahan bermaksud senarai yang sama memang betul; jangan gabungkan atau reka nama baharu.",
-      "sejarah": []
+      "nota": "Senarai PSRA disahkan berbeza: Mumtaz 2 penerima, Jayyid Jiddan 6 penerima.",
+      "sejarah": [
+        {
+          "masa": "2026-12-01T09:00:00+08:00",
+          "oleh": "Pihak Pengurusan Majlis",
+          "peranan": "Pentadbir Sekolah",
+          "kaedah": "Arahan pengesahan pengguna",
+          "nota": "Pengesahan pengguna Selasa 1/12/2026 berdasarkan senarai rasmi PSRA."
+        }
+      ],
+      "pilihan": [],
+      "disahkan_oleh": "Pihak Pengurusan Majlis",
+      "peranan": "Pentadbir Sekolah",
+      "masa": "2026-12-01T09:00:00+08:00",
+      "kaedah": "Arahan pengesahan pengguna"
     },
     {
       "id": "masa-aturcara",
       "kategori": "Dokumen",
       "label": "Masa aturcara rasmi",
-      "nilai": "Kekalkan masa cadangan dalam skrip; aturcara rasmi hanya menetapkan waktu mula 2.30 petang.",
+      "nilai": "Kekalkan masa cadangan dalam skrip; aturcara rasmi hanya menetapkan waktu mula 2:30 PM.",
       "status": "menunggu",
       "sumber": [
-        "data/dokumen.json#semakan/3",
+        "data/dokumen.json#semakan/0",
         "data/pengacara.json#jadual"
       ],
       "arahan_nilai": "",
@@ -124,16 +156,28 @@
     {
       "id": "pengawas-1-2-mumtaz",
       "kategori": "Data",
-      "label": "Senarai pengawas 1 Mumtaz & 2 Mumtaz",
-      "nilai": "",
-      "status": "menunggu",
+      "label": "Pengawas Tahun 1 & 2 (dasar sekolah)",
+      "nilai": "Tiada pengawas bagi 1 Mumtaz dan 2 Mumtaz. Lantikan pengawas sekolah bermula Tahun 3.",
+      "status": "disahkan",
       "sumber": [
-        "data/dokumen.json#semakan/4",
-        "data/slides.json#pengawas-3-4"
+        "data/slides.json#pengawas-3-4",
+        "data/slides.json#pengawas-5-6"
       ],
-      "arahan_nilai": "Masukkan senarai pengawas 1 Mumtaz dan 2 Mumtaz yang disahkan, atau taip \"Tiada pengawas\" jika memang tiada.",
-      "nota": "Sumber hanya menyenaraikan pengawas 3 Mumtaz dan 4 Imtiyaz.",
-      "sejarah": []
+      "arahan_nilai": "",
+      "nota": "Dasar sekolah: pengawas hanya dilantik mulai Tahun 3. Ketiadaan pengawas Tahun 1 dan 2 adalah dijangka dan bukan isu.",
+      "sejarah": [
+        {
+          "masa": "2026-12-01T09:16:46+08:00",
+          "oleh": "Pihak Pengurusan Majlis",
+          "peranan": "Pentadbir Sekolah",
+          "kaedah": "Arahan pengesahan pengguna",
+          "nota": "Dasar sekolah: pengawas hanya dilantik mulai Tahun 3. Ketiadaan pengawas Tahun 1 dan 2 adalah dijangka dan bukan isu."
+        }
+      ],
+      "disahkan_oleh": "Pihak Pengurusan Majlis",
+      "peranan": "Pentadbir Sekolah",
+      "masa": "2026-12-01T09:16:46+08:00",
+      "kaedah": "Arahan pengesahan pengguna"
     },
     {
       "id": "tajuk-ucapan",
@@ -142,7 +186,7 @@
       "nilai": "Kekalkan petikan ucapan seperti sumber; tajuk rasmi kekal pada muka depan.",
       "status": "menunggu",
       "sumber": [
-        "data/dokumen.json#semakan/5",
+        "data/dokumen.json#semakan/1",
         "data/slides.json#ucapan-ketua-guru",
         "data/slides.json#ucapan-wakil-murid"
       ],

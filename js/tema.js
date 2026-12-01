@@ -6,7 +6,9 @@
 
   var KEY = 'majlis-theme';
   var K_ADAT = 'majlis-tema-adat';
+  var K_PILIH = 'majlis-tema-pilih';
   var GAYA_CSS = 'tema-adat-css';
+  var DEFAULT = 'nilam';
 
   var THEMES = [
     { id: 'zamrud', nama: 'Zamrud', nota: 'Hijau & emas', warna: ['#061a14', '#15503a', '#d9b45f'], cerah: false },
@@ -158,18 +160,21 @@
 
   function aktif() {
     var id = document.documentElement.getAttribute('data-theme');
-    return cariTema(id) ? id : THEMES[0].id;
+    return cariTema(id) ? id : DEFAULT;
   }
 
   function pakaiTema(id, opsyen) {
     opsyen = opsyen || {};
-    var t = cariTema(id) || cariTema(THEMES[0].id);
+    var t = cariTema(id) || cariTema(DEFAULT);
     if (t.adat) suntikCss();
     document.documentElement.setAttribute('data-theme', t.id);
     var meta = document.querySelector('meta[name="theme-color"]');
     if (meta) meta.setAttribute('content', t.warna[0]);
     if (opsyen.simpan !== false) {
-      try { localStorage.setItem(KEY, t.id); } catch (e) { /* storan tidak tersedia */ }
+      try {
+        localStorage.setItem(KEY, t.id);
+        localStorage.setItem(K_PILIH, '1');
+      } catch (e) { /* storan tidak tersedia */ }
     }
     var acara = new CustomEvent('majlis:tema', { detail: { id: t.id, tema: t } });
     if (!opsyen.senyap) global.dispatchEvent(acara);
@@ -223,7 +228,7 @@
     senarai = senarai.filter(function (x) { return x.id !== id; });
     simpanAdat(senarai);
     suntikCss();
-    if (document.documentElement.getAttribute('data-theme') === id) pakaiTema(THEMES[0].id);
+    if (document.documentElement.getAttribute('data-theme') === id) pakaiTema(DEFAULT);
     else global.dispatchEvent(new CustomEvent('majlis:tema-adat', { detail: { id: id } }));
     return true;
   }
@@ -281,7 +286,7 @@
   global.addEventListener('majlis:tema-adat', beritahu);
   global.addEventListener('storage', function (e) {
     if (e.key === KEY) {
-      var id = e.newValue && cariTema(e.newValue) ? e.newValue : THEMES[0].id;
+      var id = e.newValue && cariTema(e.newValue) ? e.newValue : DEFAULT;
       pakaiTema(id, { simpan: false });
     } else if (e.key === K_ADAT) {
       suntikCss();
@@ -384,8 +389,19 @@
       document.head.appendChild(gaya);
     }
     var id = null;
-    try { id = localStorage.getItem(KEY); } catch (e) { /* storan tidak tersedia */ }
-    if (!id || !cariTema(id)) id = THEMES[0].id;
+    var dipilih = false;
+    try {
+      id = localStorage.getItem(KEY);
+      dipilih = localStorage.getItem(K_PILIH) === '1';
+    } catch (e) { /* storan tidak tersedia */ }
+    /* Zamrud ialah tema lalai lama. Jika pengguna tidak pernah memilih tema
+       secara eksplisit, tukar penyimpanan lama itu kepada Nilam. */
+    var lama = id === 'zamrud' && !dipilih;
+    if (lama) id = DEFAULT;
+    if (!id || !cariTema(id)) id = DEFAULT;
+    if (lama) {
+      try { localStorage.setItem(KEY, id); } catch (e) { /* storan tidak tersedia */ }
+    }
     pakaiTema(id, { simpan: false, senyap: true });
   }
 
@@ -393,6 +409,8 @@
 
   global.MajlisTema = {
     KEY: KEY,
+    K_PILIH: K_PILIH,
+    DEFAULT: DEFAULT,
     K_ADAT: K_ADAT,
     THEMES: THEMES,
     semua: semuaTema,

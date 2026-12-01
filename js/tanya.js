@@ -9,7 +9,8 @@
     semakan: '/api/semakan',
     data: '/api/data',
     semak: '/api/semak',
-    chat: '/api/chat'
+    chat: '/api/chat',
+    sah: '/api/pengesahan'
   };
 
   var MODE_LABEL = { tanya: 'Tanya Data', audit: 'Audit', pengacara: 'Pengacara', penerima: 'Penerima' };
@@ -64,6 +65,7 @@
     audit: null,
     semakan: null,
     data: null,
+    sah: null,
     filter: 'semua',
     tab: 'audit',
     openAudit: new Set(),
@@ -99,6 +101,11 @@
     el.auditRefresh = byId('tm-audit-refresh');
     el.semakanList = byId('tm-semakan-list');
     el.semakanRefresh = byId('tm-semakan-refresh');
+    el.sahRefresh = byId('tm-sah-refresh');
+    el.sahList = byId('tm-sah-list');
+    el.sahCount = byId('tm-sah-count');
+    el.sahOpenWait = byId('tm-sah-open-wait');
+    el.sahOpenAll = byId('tm-sah-open-all');
     el.dataStats = byId('tm-data-stats');
     el.dataFiles = byId('tm-data-files');
     el.dataRefresh = byId('tm-data-refresh');
@@ -931,6 +938,63 @@
     });
   }
 
+  /* ---------- Panel pengesahan ---------- */
+  function sahBadge(item) {
+    var b = make('span', 'sah-badge');
+    b.dataset.state = item.status === 'disahkan' ? 'disahkan' : 'menunggu';
+    b.textContent = item.status === 'disahkan' ? '\u2713 Disahkan' : '! Menunggu';
+    return b;
+  }
+
+  function renderSah() {
+    var d = state.sah;
+    if (!d) return;
+    var items = (Array.isArray(d.item) ? d.item : []).slice();
+    var ring = d.ringkasan || { jumlah: items.length, disahkan: 0, menunggu: items.length };
+    el.sahCount.textContent = ring.menunggu ? String(ring.menunggu) : '\u2713';
+    el.sahList.textContent = '';
+    el.sahList.appendChild(make('p', 'tm-rail-note', ring.disahkan + ' disahkan \u00b7 ' + ring.menunggu + ' menunggu \u00b7 ' + ring.jumlah + ' item'));
+
+    if (!items.length) {
+      el.sahList.appendChild(make('p', 'tm-loading', 'Tiada item pengesahan.'));
+      return;
+    }
+    items.sort(function (a, b) {
+      return (a.status === 'disahkan' ? 1 : 0) - (b.status === 'disahkan' ? 1 : 0);
+    });
+    items.forEach(function (item) {
+      var row = make('div', 'tm-sah-row');
+      var body = make('div', 'tm-sah-body');
+      body.appendChild(sahBadge(item));
+      body.appendChild(make('b', '', item.label || item.id));
+      body.appendChild(make('small', '', (item.kategori || 'Item') + ' \u00b7 ' + (item.status === 'disahkan' ? 'Disahkan oleh ' + (item.disahkan_oleh || 'pihak berautoriti') + (item.masa ? ' \u00b7 ' + fmtTime(item.masa) : '') : 'Menunggu pengesahan berautoriti')));
+      if (item.nilai) body.appendChild(make('p', '', 'Nilai: ' + item.nilai));
+      else if (item.nota) body.appendChild(make('p', '', item.nota));
+      row.appendChild(body);
+      var btn = make('button', 'tm-btn tm-btn-mini', item.status === 'disahkan' ? 'Lihat' : 'Sahkan');
+      btn.type = 'button';
+      btn.addEventListener('click', function () {
+        if (window.Pengesahan) window.Pengesahan.open(item.id);
+      });
+      row.appendChild(btn);
+      el.sahList.appendChild(row);
+    });
+  }
+
+  function loadSah() {
+    el.sahRefresh.disabled = true;
+    getJSON(API.sah).then(function (d) {
+      state.sah = d;
+      renderSah();
+    }).catch(function (err) {
+      el.sahCount.textContent = '';
+      el.sahList.textContent = '';
+      el.sahList.appendChild(make('p', 'tm-loading', 'Rekod pengesahan tidak dapat dimuatkan: ' + err.message));
+    }).then(function () {
+      el.sahRefresh.disabled = false;
+    });
+  }
+
   /* ---------- Panel data ---------- */
   function renderData() {
     var d = state.data;
@@ -1144,8 +1208,12 @@
 
     el.auditRefresh.addEventListener('click', loadAudit);
     el.semakanRefresh.addEventListener('click', loadSemakan);
+    el.sahRefresh.addEventListener('click', loadSah);
+    el.sahOpenWait.addEventListener('click', function () { if (window.Pengesahan) window.Pengesahan.list('menunggu'); });
+    el.sahOpenAll.addEventListener('click', function () { if (window.Pengesahan) window.Pengesahan.list('semua'); });
     el.dataRefresh.addEventListener('click', loadData);
     el.semakRun.addEventListener('click', runSemak);
+    document.addEventListener('pengesahan:updated', loadSah);
   }
 
   function boot() {
@@ -1159,6 +1227,7 @@
     loadData();
     loadAudit();
     loadSemakan();
+    loadSah();
   }
 
   if (document.readyState === 'loading') {

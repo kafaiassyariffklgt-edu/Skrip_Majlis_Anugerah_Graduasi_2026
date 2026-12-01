@@ -1,7 +1,7 @@
 # RUJUKAN LENGKAP: MAJLIS ANUGERAH KECEMERLANGAN & GRADUASI TAHUN 2026
 
 **Sumber:** Copy_of_BP_APRESIASI_EDISI_7.pptx (42 slide)
-**Institusi:** KAFA Integrasi As-Syarif
+**Institusi:** KAFA Integrasi As-Syariff
 
 ---
 
@@ -33,11 +33,11 @@
 | Perkara | Maklumat |
 |---|---|
 | Tajuk | Majlis Anugerah Kecemerlangan & Graduasi Tahun 2026 |
-| Tarikh | 2 Disember 2026 |
-| Masa | 2.30 petang |
+| Tarikh | Rabu 2/12/2026 |
+| Masa | 2:30 PM |
 | Tempat | Dewan Imtiyaz |
-| Dirasmikan oleh (slide 1) | Encik Hilmi Ali bin Daus |
-| Institusi | KAFA Integrasi As-Syarif |
+| Dirasmikan oleh (slide 1) | Tuan Kamarul Ariffin Abdul Samad |
+| Institusi | KAFA Integrasi As-Syariff |
 
 ---
 
@@ -49,7 +49,7 @@
 
 > Assalamualaikum warahmatullahi wabarakatuh.
 >
-> Syukur ke hadrat Allah SWT kerana dengan limpah kurnia dan izin-Nya, kita dapat bersama-sama menjayakan Majlis Graduasi & Apresiasi Kecemerlangan KAFA Integrasi As-Syarif Tahun 2026 yang penuh bermakna ini.
+> Syukur ke hadrat Allah SWT kerana dengan limpah kurnia dan izin-Nya, kita dapat bersama-sama menjayakan Majlis Graduasi & Apresiasi Kecemerlangan KAFA Integrasi As-Syariff Tahun 2026 yang penuh bermakna ini.
 >
 > Majlis ini merupakan wadah untuk kita meraikan kejayaan murid yang telah berusaha gigih sepanjang tempoh persekolahan. Kejayaan yang diraih hari ini bukan sahaja hasil ketekunan pelajar, tetapi juga berkat bimbingan guru-guru yang berdedikasi serta sokongan padu daripada ibu bapa dan pihak sekolah.
 >
@@ -68,7 +68,7 @@
 >
 > Yang dihormati Ketua Guru, guru-guru yang dikasihi, ibu bapa yang dihormati serta rakan-rakan sekalian.
 >
-> Alhamdulillah, syukur ke hadrat Allah SWT kerana dengan limpah kurnia-Nya, kita dapat berkumpul dalam Majlis Apresiasi Kecemerlangan & Graduasi Tahun 6 KAFA Integrasi As-Syarif Tahun 2025 yang penuh bermakna ini.
+> Alhamdulillah, syukur ke hadrat Allah SWT kerana dengan limpah kurnia-Nya, kita dapat berkumpul dalam Majlis Apresiasi Kecemerlangan & Graduasi Tahun 6 KAFA Integrasi As-Syariff Tahun 2025 yang penuh bermakna ini.
 >
 > Sebagai wakil murid, saya ingin merakamkan setinggi-tinggi penghargaan dan terima kasih kepada guru-guru yang telah banyak berkorban masa dan tenaga dalam mendidik serta membimbing kami dengan penuh kesabaran dan kasih sayang. Tidak dilupakan juga kepada ibu bapa yang sentiasa memberikan dorongan dan sokongan tanpa henti dalam perjalanan kami menuntut ilmu.
 >
@@ -95,7 +95,7 @@
 
 ## 4. Aturcara Majlis (slide 5)
 
-**Waktu:** 2.30 petang (hanya satu waktu tertulis di slide; tiada anggaran masa bagi setiap atur cara)
+**Waktu:** 2:30 PM (hanya satu waktu tertulis di slide; tiada anggaran masa bagi setiap atur cara)
 
 | Bil. | Penerangan |
 |---|---|
@@ -186,7 +186,7 @@
 | 5 Imtiyaz | Ustaz Tholhah bin Agung Biyadi | Muhammad Taufiqul Isyraq bin Kairulazzri; Firas Irsyad bin Mohd Faizol; Uwais Al Qarani bin Mohd Khairi Naim; Nurul Auni Afrina binti Muhd Saifulnazri |
 | 6 Imtiyaz | Ustazah Murshidah binti Tahrrir | Muhammad Adam Hakimie bin Muhd Saifulnazri; Ariqa Fatina binti Muhd Sabri; Auni Nadhirah binti Mohd Nazim; Nur Syazwani binti Rusman; Nurul Ain Nadzirah binti Mohd Basyirun; Noor Hanieza Nadhira binti Noor Hazlyin; Ahmad Zaquan Haziq bin Ahmad Zabar; Muhammad Thaqif Soleh bin Muhammad Hafizi; Akram Ihsan bin Mohammad Suffian |
 
-Tiada senarai pengawas untuk 1 Mumtaz dan 2 Mumtaz.
+Pengawas sekolah dilantik mulai Tahun 3; tiada pengawas bagi 1 Mumtaz dan 2 Mumtaz.
 
 ### 7.2 Ketua Kelas & Penolong (slide 13-15)
 
@@ -265,19 +265,21 @@ Tiada senarai pengawas untuk 1 Mumtaz dan 2 Mumtaz.
 
 ### 12.1 Mumtaz PSRA
 
-| Keputusan | Penerima |
+| Bil. | Penerima |
 |---|---|
-| 9A | Muhammad Thaqif Soleh bin Muhammad Hafizi |
-| 8A | Muhammad Adam Hakimie bin Muhd Saifulnazri; Nurul Ain Nadzirah binti Mohd Basyirun |
-| 7A | Ariqa Fatina binti Muhd Sabri |
+| 1 | Muhammad Thaqif Soleh bin Muhammad Hafizi |
+| 2 | Muhammad Adam Hakimie bin Muhd Saifulnazri |
 
 ### 12.2 Jayyid Jiddan PSRA
 
-| Keputusan | Penerima |
+| Bil. | Penerima |
 |---|---|
-| 9A | Muhammad Thaqif Soleh bin Muhammad Hafizi |
-| 8A | Muhammad Adam Hakimie bin Muhd Saifulnazri; Nurul Ain Nadzirah binti Mohd Basyirun |
-| 7A | Ariqa Fatina binti Muhd Sabri |
+| 1 | Muhammad Sharill bin Saparang |
+| 2 | Zulhakimi bin Zulfikri |
+| 3 | Ariqa Fatina binti Muhd Sabri |
+| 4 | Noor Hanieza Nadhira binti Noor Hazlyin |
+| 5 | Nur Syazwani binti Rusman |
+| 6 | Nurul Ain Nadzirah binti Mohd Basyirun |
 
 ---
 
@@ -351,20 +353,16 @@ Tiada senarai pengawas untuk 1 Mumtaz dan 2 Mumtaz.
 
 ## 17. Perkara yang Tak Konsisten dalam Slide
 
-Tiada apa-apa diubah dalam rujukan ini. Perkara di bawah hanya ditandakan untuk semakan.
+**Dikemas kini Selasa 1/12/2026:** isu nama perasmi, senarai PSRA, ejaan rasmi As-Syariff dan dasar pengawas Tahun 1/2 telah diselesaikan. Senarai di bawah ialah isu yang masih terbuka.
 
 | Bil. | Slide | Isu |
 |---|---|---|
-| 1 | 1 dan 5 | **Perasmi berbeza:** Slide 1 tulis Encik Hilmi Ali bin Daus, aturcara (slide 5) tulis Tuan Kamarul Ariffin Abdul Samad. |
-| 2 | 3 | Tahun tertulis **2025**, bukan 2026. Ada juga "NAMA WAKIL PELAJAR", "SK A.ARIFF" dan "AS=SYARIFF" yang nampak seperti sisa templat. |
-| 3 | 22 | Tajuk "64 IMTIYAZ" sepatutnya "6 IMTIYAZ". |
-| 4 | 24 | Nama "Fakhrulraz" terpotong. Di slide 14 dan 20 tertulis "Fakhrulrazi". |
-| 5 | Pelbagai | Ejaan "As-Syarif" dan "As-Syariff" bercampur. |
-| 6 | 17 | "Muhammmad" (3 M) dan "Nubli" ditulis "NUBLIi" (huruf kecil berlebihan). |
-| 7 | 5, 18, 40 | Nama Sharil ditulis tiga cara: Shahril Saparang (aturcara), Sharil (slide 18), Sharill (senarai graduan). |
-| 8 | 28, 30, 31 | Senarai penerima UPKK, Mumtaz PSRA dan Jayyid Jiddan PSRA **sama sepenuhnya**. Mungkin betul, mungkin salin tampal. |
-| 9 | 5 | Aturcara cuma ada waktu mula 2.30 petang. Tiada anggaran masa bagi setiap atur cara. |
-| 10 | 8-12 | Tiada senarai pengawas untuk 1 Mumtaz dan 2 Mumtaz. |
+| 1 | 3 | Tahun tertulis **2025**, bukan 2026. Ada juga "NAMA WAKIL PELAJAR", "SK A.ARIFF" dan "AS=SYARIFF" yang nampak seperti sisa templat. |
+| 2 | 22 | Tajuk "64 IMTIYAZ" sepatutnya "6 IMTIYAZ". |
+| 3 | 24 | Nama "Fakhrulraz" terpotong. Di slide 14 dan 20 tertulis "Fakhrulrazi". |
+| 4 | 17 | "Muhammmad" (3 M) dan "Nubli" ditulis "NUBLIi" (huruf kecil berlebihan). |
+| 5 | 5, 18, 40 | Nama Sharil ditulis tiga cara: Shahril Saparang (aturcara), Sharil (slide 18), Sharill (senarai graduan). |
+| 6 | 5 | Aturcara cuma ada waktu mula 2:30 PM. Tiada anggaran masa bagi setiap atur cara. |
 
 ---
 

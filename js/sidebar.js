@@ -46,6 +46,11 @@ export function initSidebar({ sessions, slides, ui, onAll, onJump, onDokumen }) 
       <p class="tema-nota">9 tema sedia · tema adat bermula sebagai tema ke-10.</p>
     </section>
   </nav>
+  <div class="side-tools side-ai">
+    <a class="side-toggle side-ai-link" href="Pembantu_AI_Majlis.html">
+      <span><b>Pembantu AI Majlis</b><small>Chat, lampiran, sejarah &amp; tetapan API</small></span><span class="chev-bulat" aria-hidden="true">&#8599;</span>
+    </a>
+  </div>
   <div class="side-tools">
     <button class="side-toggle" type="button" data-side="senarai" aria-expanded="false" aria-controls="semua-slaid">
       <span><b>Semua slaid</b><small>${slides.length} slaid · carian & lompat</small></span><span class="chev-bulat" aria-hidden="true"><svg viewBox="0 0 10 10"><path d="M5 7.4 1 3.1h8z"/></svg></span>

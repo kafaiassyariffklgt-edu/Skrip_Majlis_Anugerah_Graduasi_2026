@@ -84,9 +84,9 @@ def build_html(sections, slides, dok):
     nota = esc(dok.get('nota', ''))
 
     return f'''<!doctype html>
-<html lang="ms" data-theme="zamrud">
+<html lang="ms" data-theme="nilam">
 <head>
-{head_html('Dokumentasi · ' + dok['tajuk'], 'Dokumentasi penuh Majlis Anugerah Kecemerlangan & Graduasi Tahun 2026, KAFA Integrasi As-Syarif.')}
+{head_html('Dokumentasi · ' + dok['tajuk'], 'Dokumentasi penuh Majlis Anugerah Kecemerlangan & Graduasi Tahun 2026, KAFA Integrasi As-Syariff.')}
 </head>
 <body data-halaman="dokumen">
 <div class="bg" aria-hidden="true"></div>
@@ -145,6 +145,10 @@ def build_html(sections, slides, dok):
 </footer>
 </div>
 <script src="js/halaman.js" defer></script>
+<script src="js/masa.js" defer></script>
+<script src="js/psm-store.js" defer></script>
+<script src="js/lampiran.js" defer></script>
+<script src="js/pengesahan.js" defer></script>
 <script src="js/pembantu.js" defer></script>
 </body>
 </html>'''

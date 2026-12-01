@@ -46,7 +46,7 @@ def head_html(title, description):
     return f'''<meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="{esc(description)}">
-<meta name="theme-color" content="#061a14">
+<meta name="theme-color" content="#071426">
 <script src="js/tema.js"></script>
 <link rel="icon" type="image/png" href="favicon-kafai.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -65,7 +65,7 @@ def top_html(active='dokumen'):
     return f'''<header class="top">
   <a class="brand" href="index.html">
     <img src="logo-kafai-as-syariff.svg" alt="Lencana KAFAI As-Syariff">
-    <span><b>KAFA Integrasi As-Syarif</b><small>Dewan Imtiyaz · 2 Disember 2026</small></span>
+    <span><b>KAFA Integrasi As-Syariff</b><small>Dewan Imtiyaz · Rabu 2/12/2026</small></span>
   </a>
   <nav class="top-links" aria-label="Pautan halaman">
     <a class="navlink" href="index.html">← Kembali ke slaid</a>

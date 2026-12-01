@@ -37,8 +37,8 @@ def bina_senarai(slides_db):
 
     # 01 — Persiapan
     prep = [
-        ('Tarikh, masa dan tempat disahkan: 2 Disember 2026, 2.30 petang, Dewan Imtiyaz.', ''),
-        ('Nama perasmi disahkan: muka depan Encik Hilmi Ali bin Daus; aturcara Tuan Kamarul Ariffin Abdul Samad.', 'Perlu pengesahan sebelum majlis.'),
+        ('Tarikh, masa dan tempat disahkan: Rabu 2/12/2026, 2:30 PM, Dewan Imtiyaz.', ''),
+        ('Nama perasmi disahkan: Tuan Kamarul Ariffin Abdul Samad.', ''),
     ]
     for unit, names in slides['jawatankuasa-pelaksana']['rows']:
         prep.append((f'{unit} siap', '; '.join(names) if isinstance(names, list) else names))
@@ -50,7 +50,7 @@ def bina_senarai(slides_db):
         ('Buku program, banner, hadiah, sijil dan jubah disediakan.', ''),
         ('Pentas, dewan, meja pendaftaran dan jamuan disediakan.', ''),
     ]
-    sections.append(('01', 'Persiapan sebelum majlis', 'Semak semua unit dan bahan sebelum 2.30 petang.', prep))
+    sections.append(('01', 'Persiapan sebelum majlis', 'Semak semua unit dan bahan sebelum 2:30 PM.', prep))
 
     # 02 — Aturcara
     atur = [
@@ -117,9 +117,9 @@ def build_checklist(slides_db, dok):
     bulan = len(slides_db['sessions'])
 
     return f'''<!doctype html>
-<html lang="ms" data-theme="zamrud">
+<html lang="ms" data-theme="nilam">
 <head>
-{head_html('Check-list penuh · ' + dok['tajuk'], 'Senarai semak penuh Majlis Anugerah Kecemerlangan & Graduasi Tahun 2026, KAFA Integrasi As-Syarif.')}
+{head_html('Check-list penuh · ' + dok['tajuk'], 'Senarai semak penuh Majlis Anugerah Kecemerlangan & Graduasi Tahun 2026, KAFA Integrasi As-Syariff.')}
 </head>
 <body data-halaman="checklist">
 <div class="bg" aria-hidden="true"></div>
@@ -130,8 +130,8 @@ def build_checklist(slides_db, dok):
   <h1>Check-list <em>Majlis Anugerah</em><br>Kecemerlangan &amp; Graduasi 2026</h1>
   <p class="lead">Tandakan item yang selesai. Bulatan putus-putus bertukar menjadi tick emas. Sunting teks, tambah item atau buang item, kemudian cetak halaman ini.</p>
   <div class="facts">
-    <div class="fact"><small>Tarikh</small><b>2 Disember 2026</b></div>
-    <div class="fact"><small>Masa</small><b>2.30 petang</b></div>
+    <div class="fact"><small>Tarikh</small><b>Rabu 2/12/2026</b></div>
+    <div class="fact"><small>Masa</small><b>2:30 PM</b></div>
     <div class="fact"><small>Tempat</small><b>Dewan Imtiyaz</b></div>
     <div class="fact"><small>Graduan</small><b>22 murid</b></div>
     <div class="fact"><small>Item semakan</small><b>{total} item</b></div>
@@ -169,6 +169,10 @@ def build_checklist(slides_db, dok):
 </footer>
 </div>
 <script src="js/halaman.js" defer></script>
+<script src="js/masa.js" defer></script>
+<script src="js/psm-store.js" defer></script>
+<script src="js/lampiran.js" defer></script>
+<script src="js/pengesahan.js" defer></script>
 <script src="js/pembantu.js" defer></script>
 </body>
 </html>'''

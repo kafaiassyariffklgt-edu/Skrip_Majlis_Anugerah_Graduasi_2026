@@ -61,7 +61,7 @@ if (slides.length !== 28) warn(`Jumlah slaid ${slides.length}; jangkaan susunan 
 const maklumat = need('maklumat');
 if (maklumat) {
   const text = JSON.stringify(maklumat);
-  for (const k of ['2 Disember 2026', '2.30 petang', 'Dewan Imtiyaz', 'KAFA Integrasi As-Syarif', 'Encik Hilmi Ali bin Daus', '22 murid']) {
+  for (const k of ['Rabu 2/12/2026', '2:30 PM', 'Dewan Imtiyaz', 'KAFA Integrasi As-Syariff', 'Tuan Kamarul Ariffin Abdul Samad', '22 murid']) {
     if (!text.includes(k)) err(`Maklumat majlis: \`${k}\` tidak dijumpai.`);
   }
 }
@@ -86,6 +86,7 @@ for (const no of [8, 9, 10, 11]) {
   if (x && !x.who) err(`Aturcara langkah ${no}: nama / pemilik tiada.`);
 }
 if (!atur.some(x => x.who && x.who.includes('Kamarul Ariffin'))) err('Aturcara: nama perasmi aturcara tidak dijumpai.');
+if (JSON.stringify(slides).includes('Hilmi Ali bin Daus')) err('Nama perasmi lama Hilmi Ali bin Daus masih dijumpai.');
 if (!atur.some(x => x.who && x.who.includes('Shahrulrazi'))) err('Aturcara: nama Pengerusi JPS tidak dijumpai.');
 
 const induk = need('jawatankuasa-induk');
@@ -126,7 +127,12 @@ if (upkk) {
 }
 const psra = need('psra');
 if (psra && (psra.groups || []).length !== 2) err(`PSRA: ${(psra.groups || []).length} kumpulan, dijangka 2.`);
-if (psra) psra.groups.forEach(g => { if ((g.items || []).length !== 4) err(`PSRA ${g.h}: ${(g.items || []).length} item, dijangka 4.`); });
+if (psra) {
+  const m = psra.groups.find(g => g.h === 'Mumtaz PSRA');
+  const j = psra.groups.find(g => g.h === 'Jayyid Jiddan PSRA');
+  if (!m || m.items.length !== 2) err(`PSRA Mumtaz: ${m ? m.items.length : 0} item, dijangka 2.`);
+  if (!j || j.items.length !== 6) err(`PSRA Jayyid Jiddan: ${j ? j.items.length : 0} item, dijangka 6.`);
+}
 
 /* ---- Graduan ---- */
 const lelaki = need('graduan-lelaki');
@@ -153,12 +159,12 @@ for (const k of ['khatam', 'az-zalzalah', 'tadabbur', 'dalil', 'hadis', 'tafsir'
 
 /* ---- Masa ---- */
 const masa = new Set([...slides.map(s => s.masa).filter(Boolean), ...sessions.map(s => s.masa).filter(Boolean)]);
-for (const m of masa) if (m !== '2.30 petang') warn(`Masa \`${m}\`: sumber hanya menyatakan 2.30 petang.`);
+for (const m of masa) if (m !== '2:30 PM') warn(`Masa \`${m}\`: paparan sistem menggunakan 2:30 PM.`);
 
 /* ---- Dokumen ---- */
 if (!(dokumen.fakta || []).length) err('dokumen.json: `fakta` kosong.');
 if (!(dokumen.semakan || []).length) err('dokumen.json: `semakan` kosong.');
-else if (dokumen.semakan.length < 4) warn(`dokumen.json: ${dokumen.semakan.length} nota semakan; jangkaan sekurang-kurangnya 4 nota terbuka.`);
+else if (dokumen.semakan.length < 2) warn(`dokumen.json: ${dokumen.semakan.length} nota semakan; jangkaan sekurang-kurangnya 2 nota terbuka.`);
 (dokumen.semakan || []).forEach((x, i) => {
   if (!x.slide || !x.isu || !x.tindakan) err(`Semakan ${i + 1}: slide/isu/tindakan tidak lengkap.`);
 });

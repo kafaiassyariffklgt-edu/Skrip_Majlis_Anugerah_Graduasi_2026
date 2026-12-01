@@ -115,7 +115,7 @@ def build_sections():
         'no': '4',
         'title': 'Aturcara Majlis',
         'blocks': [
-            {'type': 'note', 'text': 'Masa mula: 2.30 petang. Sumber tidak menyatakan anggaran masa bagi setiap item.'},
+            {'type': 'note', 'text': 'Masa mula: 2:30 PM. Sumber tidak menyatakan anggaran masa bagi setiap item.'},
             {'type': 'steps', 'items': atur},
         ],
     })
@@ -137,7 +137,7 @@ def build_sections():
     # 7. Khidmat bakti
     groups = S['pengawas-3-4']['groups'] + S['pengawas-5-6']['groups']
     blocks = [
-        {'type': 'note', 'text': 'Sumber tidak menyenaraikan pengawas bagi 1 Mumtaz dan 2 Mumtaz.'},
+        {'type': 'note', 'text': 'Pengawas sekolah dilantik mulai Tahun 3; tiada pengawas bagi 1 Mumtaz dan 2 Mumtaz.'},
         {'type': 'h3', 'text': '7.1 Pengawas'},
         {'type': 'groups', 'groups': groups},
         {'type': 'h3', 'text': '7.2 Ketua Kelas & Penolong'},
@@ -186,7 +186,7 @@ def build_sections():
             {'type': 'groups', 'groups': [S['psra']['groups'][0]]},
             {'type': 'h3', 'text': '12.2 Jayyid Jiddan PSRA'},
             {'type': 'groups', 'groups': [S['psra']['groups'][1]]},
-            {'type': 'note', 'text': 'Senarai Mumtaz dan Jayyid Jiddan adalah sama dalam sumber; perlu pengesahan.'},
+            {'type': 'note', 'text': 'Senarai PSRA telah disahkan: Mumtaz 2 penerima, Jayyid Jiddan 6 penerima.'},
         ],
     })
 
@@ -491,7 +491,7 @@ def build_docx(sections):
     cell_logo, cell_text = head.rows[0].cells
     cell_logo.paragraphs[0].add_run().add_picture(str(LOGO), width=Cm(2.0))
     cell_text.text = ''
-    org = cell_text.paragraphs[0].add_run('KAFA INTEGRASI AS-SYARIF · DEWAN IMTIYAZ')
+    org = cell_text.paragraphs[0].add_run('KAFA INTEGRASI AS-SYARIFF · DEWAN IMTIYAZ')
     org.bold = True
     org.font.size = Pt(8)
     org.font.color.rgb = GREEN
@@ -499,7 +499,7 @@ def build_docx(sections):
     t1.bold = True
     t1.font.size = Pt(16)
     t1.font.color.rgb = DARK
-    t2 = cell_text.add_paragraph().add_run('2 Disember 2026 · 2.30 petang · Dewan Imtiyaz')
+    t2 = cell_text.add_paragraph().add_run('Rabu 2/12/2026 · 2:30 PM · Dewan Imtiyaz')
     t2.font.size = Pt(9.5)
     t2.font.color.rgb = GREY
 
@@ -523,7 +523,7 @@ def build_docx(sections):
             docx_block(b)
 
     footer = sec.footer.paragraphs[0]
-    footer.text = 'Dokumentasi Majlis Anugerah Kecemerlangan & Graduasi Tahun 2026 · KAFA Integrasi As-Syarif'
+    footer.text = 'Dokumentasi Majlis Anugerah Kecemerlangan & Graduasi Tahun 2026 · KAFA Integrasi As-Syariff'
     footer.alignment = WD_ALIGN_PARAGRAPH.CENTER
     for run in footer.runs:
         run.font.size = Pt(8)

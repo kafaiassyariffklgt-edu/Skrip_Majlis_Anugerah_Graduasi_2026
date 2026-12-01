@@ -27,11 +27,11 @@ const ringkas = s => {
 console.log('='.repeat(74));
 console.log('LEMBARAN CUE · MAJLIS ANUGERAH KECEMERLANGAN & GRADUASI 2026');
 console.log('='.repeat(74));
-console.log(`Tarikh   : ${dokumen.fakta?.find(([k]) => k === 'Tarikh')?.[1] || '2 Disember 2026'}`);
-console.log(`Masa     : ${dokumen.fakta?.find(([k]) => k === 'Masa')?.[1] || '2.30 petang'}`);
+console.log(`Tarikh   : ${dokumen.fakta?.find(([k]) => k === 'Tarikh')?.[1] || 'Rabu 2/12/2026'}`);
+console.log(`Masa     : ${dokumen.fakta?.find(([k]) => k === 'Masa')?.[1] || '2:30 PM'}`);
 console.log(`Tempat   : ${dokumen.fakta?.find(([k]) => k === 'Tempat')?.[1] || 'Dewan Imtiyaz'}`);
 console.log(`Graduan  : ${dokumen.fakta?.find(([k]) => k === 'Graduan')?.[1] || '22 murid'}`);
-console.log('Nota     : sumber hanya menyatakan waktu mula 2.30 petang; tiada masa setiap item.');
+console.log('Nota     : sumber hanya menyatakan waktu mula 2:30 PM; tiada masa setiap item.');
 console.log('');
 
 for (const se of sessions) {

@@ -89,17 +89,34 @@ function inline(raw, opts = {}) {
     tokens.push(html);
     return '\u0000' + (tokens.length - 1) + '\u0000';
   };
+  const SAH_PH = {
+    '[SAHKAN NAMA PERASMI]': 'perasmi',
+    '[SAHKAN NAMA PENGERUSI MAJLIS]': 'pengerusi-majlis',
+    '[PENYAMPAI: SAHKAN]': 'penyampai-hadiah',
+    '[TEKS DOA: SAHKAN]': 'teks-doa',
+    '[AYAT/SURAH: SAHKAN]': 'ayat-surah',
+    '[TAJUK VIDEO: SAHKAN]': 'tajuk-video',
+    '[TAJUK PERSEMBAHAN: SAHKAN]': 'tajuk-persembahan',
+    '[SAHKAN URUTAN LAGU]': 'urutan-lagu',
+    '[SAHKAN URUTAN PANGGILAN]': 'urutan-panggilan'
+  };
+  const ph = text => {
+    const key = String(text).toUpperCase().replace(/\s+/g, ' ').trim();
+    let id = SAH_PH[key] || '';
+    if (!id && key.indexOf('PENGGANTI JURUGAMBAR') >= 0) id = 'pengganti-jurugambar';
+    return '<span class="ph"' + (id ? ' data-sahkan="' + id + '"' : '') + '>' + esc(text) + '</span>';
+  };
 
   // Kod sebaris; kod yang mengandungi hanya [PLACEHOLDER] jadi lencana.
   s = s.replace(/`([^`]+)`/g, (_, code) => {
     const t = code.trim();
-    if (/^\[[^\]]+\]$/.test(t)) return stash('<span class="ph">' + esc(t) + '</span>');
+    if (/^\[[^\]]+\]$/.test(t)) return stash(ph(t));
     return stash('<code>' + esc(code) + '</code>');
   });
 
   // Placeholder pengesahan / cadangan.
   s = s.replace(/\[(?:SAHKAN|CADANGAN|PENYAMPAI|TEKS DOA|TAJUK VIDEO|TAJUK PERSEMBAHAN|AYAT\/SURAH|SEBUT NAMA)[^\]]*\]/gi,
-    m => stash('<span class="ph">' + esc(m) + '</span>'));
+    m => stash(ph(m)));
 
   s = esc(s);
 

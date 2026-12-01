@@ -14,23 +14,23 @@ Kad cue ini disediakan sebagai rujukan pantas ketika pengacara berada di rostrum
 
 ### C1. Kad Cue MC1
 
-**Nama:** Ustaz Muhamad Taqiyuddin bin Aminuddin `[SAHKAN NAMA MC1]`
+**Nama:** Ustaz Muhamad Taqiyuddin bin Aminuddin ✓ *(disahkan)*
 
 | Masa | Segmen | Ayat pembuka | Ayat penutup | Serahan | Standby |
 | --- | --- | --- | --- | --- | --- |
-| 2.00 petang | Pra-majlis | Majlis akan bermula sebentar lagi. | Terima kasih atas kerjasama semua. | Item 1 | Ketibaan tetamu |
-| 2.30 petang | Item 1 — Ketibaan tetamu | Dimaklumkan bahawa tetamu jemputan khas telah tiba. | Dipersilakan mengambil tempat. | Item 2 | Isyarat urus setia |
-| 2.35 petang | Item 2 — Majlis bermula | Assalamualaikum warahmatullahi wabarakatuh. | Kita mulakan dengan Selawat Nabi. | Item 3 | Audio selawat |
-| 2.37 petang | Item 3 — Selawat Nabi | Marilah kita menghayati alunan Selawat Nabi. | Terima kasih. | Item 4 | Audio Asmaulhusna |
-| 2.40 petang | Item 4 — Asmaulhusna | Marilah kita menghayati alunan Asmaulhusna. | Terima kasih. | Item 5 | Audio lagu negeri |
-| 2.43 petang | Item 5 — Lagu Selangor | Hadirin diminta berdiri. | Kekal berdiri. | Item 6 | Audio Negaraku |
-| 2.46 petang | Item 6 — Negaraku | Dipersilakan menyanyikan lagu Negaraku. | Dipersilakan duduk. | Item 7 | Pengerusi Majlis |
-| 2.49 petang | Item 7 — Ucapan aluan dan doa | Dipersilakan Pengerusi Majlis. | Amin, amin ya Rabbal alamin. | MC2 membaca doa; MC1 menyambung semula selepas doa | Mikrofon doa |
-| 2.57 petang | Item 8 — Bacaan Al-Quran | Dipersilakan Adik Muhammad Sharill bin Saparang. | Terima kasih atas bacaan. | Item 9 | Slaid 2 |
-| 3.02 petang | Item 9 — Ketua Guru | Dipersilakan Ustazah Mufidah binti Masroni. | Terima kasih atas ucapan. | Item 10 | Pengerusi JPS |
-| 3.10 petang | Item 10 — Pengerusi JPS | Dipersilakan Encik Shahrulrazi bin Hj. Omar. | Terima kasih atas ucapan. | MC2 | Perasmi |
-| 4.17 petang | Item 15 — Persembahan murid | Majlis diteruskan dengan persembahan murid. | Terima kasih atas persembahan. | Item 16 | Penyampai Tokoh |
-| 4.22 petang | Item 16 — Anugerah Tokoh | Kini kita sampai kepada Anugerah Khas Tokoh. | Tahniah kepada semua penerima. | MC2 | Graduan, jubah, sijil |
+| 2:00 PM | Pra-majlis | Majlis akan bermula sebentar lagi. | Terima kasih atas kerjasama semua. | Item 1 | Ketibaan tetamu |
+| 2:30 PM | Item 1 — Ketibaan tetamu | Dimaklumkan bahawa tetamu jemputan khas telah tiba. | Dipersilakan mengambil tempat. | Item 2 | Isyarat urus setia |
+| 2:35 PM | Item 2 — Majlis bermula | Assalamualaikum warahmatullahi wabarakatuh. | Kita mulakan dengan Selawat Nabi. | Item 3 | Audio selawat |
+| 2:37 PM | Item 3 — Selawat Nabi | Marilah kita menghayati alunan Selawat Nabi. | Terima kasih. | Item 4 | Audio Asmaulhusna |
+| 2:40 PM | Item 4 — Asmaulhusna | Marilah kita menghayati alunan Asmaulhusna. | Terima kasih. | Item 5 | Audio lagu negeri |
+| 2:43 PM | Item 5 — Lagu Selangor | Hadirin diminta berdiri. | Kekal berdiri. | Item 6 | Audio Negaraku |
+| 2:46 PM | Item 6 — Negaraku | Dipersilakan menyanyikan lagu Negaraku. | Dipersilakan duduk. | Item 7 | Pengerusi Majlis |
+| 2:49 PM | Item 7 — Ucapan aluan dan doa | Dipersilakan Pengerusi Majlis. | Amin, amin ya Rabbal alamin. | MC2 membaca doa; MC1 menyambung semula selepas doa | Mikrofon doa |
+| 2:57 PM | Item 8 — Bacaan Al-Quran | Dipersilakan Adik Muhammad Sharill bin Saparang. | Terima kasih atas bacaan. | Item 9 | Slaid 2 |
+| 3:02 PM | Item 9 — Ketua Guru | Dipersilakan Ustazah Mufidah binti Masroni. | Terima kasih atas ucapan. | Item 10 | Pengerusi JPS |
+| 3:10 PM | Item 10 — Pengerusi JPS | Dipersilakan Encik Shahrulrazi bin Hj. Omar. | Terima kasih atas ucapan. | MC2 | Perasmi |
+| 4:17 PM | Item 15 — Persembahan murid | Majlis diteruskan dengan persembahan murid. | Terima kasih atas persembahan. | Item 16 | Penyampai Tokoh |
+| 4:22 PM | Item 16 — Anugerah Tokoh | Kini kita sampai kepada Anugerah Khas Tokoh. | Tahniah kepada semua penerima. | MC2 | Graduan, jubah, sijil |
 
 **Perhatian khusus MC1:**
 
@@ -42,17 +42,17 @@ Kad cue ini disediakan sebagai rujukan pantas ketika pengacara berada di rostrum
 
 ### C2. Kad Cue MC2
 
-**Nama:** Ustaz Muhammad Aiman bin Mohamad Rafee `[SAHKAN NAMA MC2]`
+**Nama:** Ustaz Muhammad Aiman bin Mohamad Rafee ✓ *(disahkan)*
 
 | Masa | Segmen | Ayat pembuka | Ayat penutup | Serahan | Standby |
 | --- | --- | --- | --- | --- | --- |
-| 2.49 petang | Item 7 — Bacaan doa | Bismillahirrahmanirrahim. `[TEKS DOA: SAHKAN]` | Amin, amin ya Rabbal alamin. | Kembali kepada MC1 | Mikrofon doa |
-| 3.18 petang | Item 11 — Perasmian | Dipersilakan `[SAHKAN NAMA PERASMI]`. | Terima kasih atas ucapan perasmian. | Item 12 | Fail video |
-| 3.26 petang | Item 12 — Tayangan video | Majlis diteruskan dengan tayangan video. | Terima kasih kepada unit multimedia. | Item 13 | Hadiah Khidmat Bakti |
-| 3.30 petang | Item 13 — Khidmat Bakti | Majlis diteruskan dengan Anugerah Khidmat Bakti. | Tahniah kepada semua penerima. | Item 14 | Hadiah Inspirasi |
-| 3.50 petang | Item 14 — Inspirasi Kecemerlangan | Kita mulakan dengan Cemerlang Inspirasi Akademik. | Tahniah kepada semua penerima. | Serah MC1 | Persembahan |
-| 4.32 petang | Item 17 — Graduasi | Kini kita sampai kepada penyampaian sijil graduasi. | Tahniah kepada semua graduan. | Item 18 | Paparan penghargaan |
-| 4.52 petang | Item 18 — Jamuan | Para hadirin dijemput menikmati jamuan. | Sekian, terima kasih. | Tamat | Urusan bersurai |
+| 2:49 PM | Item 7 — Bacaan doa | Bismillahirrahmanirrahim. `[TEKS DOA: SAHKAN]` | Amin, amin ya Rabbal alamin. | Kembali kepada MC1 | Mikrofon doa |
+| 3:18 PM | Item 11 — Perasmian | Dipersilakan Tuan Kamarul Ariffin Abdul Samad. | Terima kasih atas ucapan perasmian. | Item 12 | Fail video |
+| 3:26 PM | Item 12 — Tayangan video | Majlis diteruskan dengan tayangan video. | Terima kasih kepada unit multimedia. | Item 13 | Hadiah Khidmat Bakti |
+| 3:30 PM | Item 13 — Khidmat Bakti | Majlis diteruskan dengan Anugerah Khidmat Bakti. | Tahniah kepada semua penerima. | Item 14 | Hadiah Inspirasi |
+| 3:50 PM | Item 14 — Inspirasi Kecemerlangan | Kita mulakan dengan Cemerlang Inspirasi Akademik. | Tahniah kepada semua penerima. | Serah MC1 | Persembahan |
+| 4:32 PM | Item 17 — Graduasi | Kini kita sampai kepada penyampaian sijil graduasi. | Tahniah kepada semua graduan. | Item 18 | Paparan penghargaan |
+| 4:52 PM | Item 18 — Jamuan | Para hadirin dijemput menikmati jamuan. | Sekian, terima kasih. | Tamat | Urusan bersurai |
 
 **Perhatian khusus MC2:**
 
@@ -231,7 +231,7 @@ Senarai ini perlu disemak oleh jawatankuasa sebelum tetamu mula memenuhi Dewan I
 - [ ] Senarai Kehadiran Terbaik disemak.
 - [ ] Senarai PBD Terbaik disemak.
 - [ ] Senarai UPKK 2025 disemak.
-- [ ] Senarai Mumtaz dan Jayyid Jiddan PSRA disahkan.
+- [x] Senarai Mumtaz dan Jayyid Jiddan PSRA disahkan: Mumtaz 2 penerima, Jayyid Jiddan 6 penerima.
 - [ ] Senarai Bintang Kokurikulum disemak.
 - [ ] Empat penerima Anugerah Khas Tokoh disahkan.
 - [ ] Kesemua 22 nama graduan disemak.
@@ -303,7 +303,7 @@ Bahagian ini merupakan senarai perkara yang memerlukan pengesahan sebelum skrip 
 | 1 | Nama sebenar MC1: Ustaz Muhamad Taqiyuddin bin Aminuddin | B, C, E | Pengerusi JPS / Urus setia |
 | 2 | Nama sebenar MC2: Ustaz Muhammad Aiman bin Mohamad Rafee | B, C, E | Pengerusi JPS / Urus setia |
 | 3 | Nama Pengerusi Majlis | A, B, C | Pihak pengurusan / Urus setia |
-| 4 | Nama perasmi bercanggah: Encik Hilmi Ali bin Daus atau Tuan Kamarul Ariffin Abdul Samad | A, B, C | Pihak pengurusan / Pengerusi JPS |
+| 4 | Nama perasmi: Tuan Kamarul Ariffin Abdul Samad | A, B, C | Selesai disahkan Selasa 1/12/2026 |
 | 5 | Kehadiran dan nama tetamu jemputan khas | A, B, D | Penyambut tetamu / Urus setia |
 | 6 | Penyampai hadiah bagi semua kategori anugerah | A, B, C, E | Pengerusi JPS / Penyelaras Program |
 | 7 | Penyampai sijil graduasi | A, B, E | Pihak pengurusan |
@@ -317,8 +317,8 @@ Bahagian ini merupakan senarai perkara yang memerlukan pengesahan sebelum skrip 
 | 15 | Urutan lagu Negeri Selangor dan Negaraku | A, B, E | Pengerusi Majlis / Pihak pengurusan |
 | 16 | Durasi sebenar majlis dan masa tamat rasmi | A, B | Pengerusi Majlis / Penganjur |
 | 17 | Durasi sebenar setiap segmen | A, B | Pengurus Pentas / Urus setia |
-| 18 | Senarai penerima Mumtaz PSRA dan Jayyid Jiddan PSRA yang sama | B, E | Guru kelas Tahun 6 / Pihak pengurusan |
-| 19 | Ejaan rasmi nama institusi: As-Syarif atau As-Syariff | Semua bahagian | Pihak pengurusan |
+| 18 | Senarai penerima Mumtaz PSRA (2) dan Jayyid Jiddan PSRA (6) | B, E | Selesai disahkan Selasa 1/12/2026 |
+| 19 | Ejaan rasmi nama institusi: As-Syariff | Semua bahagian | Selesai disahkan Selasa 1/12/2026 |
 | 20 | Kehadiran dan kedudukan ucapan wakil murid dalam aturcara | F / Rujukan slaid 3 | Pengerusi Majlis / Pihak pengurusan |
 | 21 | Pengganti jurugambar kerana calon MC1 turut disenaraikan sebagai jurugambar | C, E | AJK Fotografi / Urus setia |
 | 22 | Susunan panggilan 22 graduan, lelaki dahulu kemudian perempuan | A, B, E | Guru Tahun 6 / AJK Graduasi |
@@ -330,25 +330,25 @@ Bahagian ini merupakan senarai perkara yang memerlukan pengesahan sebelum skrip 
 | 28 | Pengesahan susunan tempat duduk tetamu jemputan khas | A, B, E | AJK Penyambut Tetamu |
 | 29 | Lafaz Bismillah (Item 2 dan Item 7) dan lafaz penutup (Item 18) ditambah sebagai lafaz lazim; tiada dalam sumber asal | B | Pengerusi Majlis / Pihak pengurusan |
 
-### F1. Percanggahan perasmi: perlu keputusan rasmi
+### F1. Perasmi rasmi: telah diputuskan
 
 | Sumber | Status | Nama |
 | --- | --- | --- |
-| Muka depan slaid | Belum disahkan | Encik Hilmi Ali bin Daus |
-| Aturcara Item 11 | Belum disahkan | Tuan Kamarul Ariffin Abdul Samad |
+| Muka depan slaid | ✓ Disahkan Selasa 1/12/2026 | Tuan Kamarul Ariffin Abdul Samad |
+| Aturcara Item 11 | ✓ Disahkan Selasa 1/12/2026 | Tuan Kamarul Ariffin Abdul Samad |
 
-**Nama yang digunakan dalam skrip:** `[SAHKAN NAMA PERASMI]`
+**Nama yang digunakan dalam skrip:** Tuan Kamarul Ariffin Abdul Samad
 
-**Tindakan:** Pihak pengurusan perlu menetapkan seorang perasmi dan memastikan nama yang sama digunakan dalam slaid, aturcara, skrip dan pengumuman.
+**Tindakan:** Semua paparan, aturcara, skrip dan pengumuman menggunakan nama yang sama. Tiada lagi percanggahan perasmi.
 
 ### F2. Senarai isu khusus daripada sumber
 
 | Isu | Ketetapan dalam skrip |
 | --- | --- |
 | Pengerusi Majlis tidak dinamakan | Kekalkan `[SAHKAN NAMA PENGERUSI MAJLIS]` |
-| Pengawas 1 dan 2 Mumtaz tiada dalam senarai | Tidak ditambah |
-| PSRA Mumtaz dan Jayyid Jiddan mempunyai penerima sama | Kedua-dua kategori dikekalkan |
-| Ejaan As-Syarif dan As-Syariff bercampur | Gunakan As-Syarif sementara menunggu pengesahan |
+| Pengawas hanya dilantik mulai Tahun 3; 1 dan 2 Mumtaz tiada pengawas | Dijangka, tiada nama ditambah |
+| PSRA Mumtaz dan Jayyid Jiddan | ✓ Disahkan berbeza: Mumtaz 2 penerima, Jayyid Jiddan 6 penerima |
+| Ejaan rasmi institusi | Gunakan As-Syariff (disahkan Selasa 1/12/2026) |
 | Nama pembaca Al-Quran mempunyai variasi ejaan | Gunakan Muhammad Sharill bin Saparang |
 | Slaid wakil murid mengandungi sisa templat sekolah lain dan tahun 2025 | Tidak dimasukkan dalam skrip |
 | Tiada item ucapan wakil murid dalam aturcara | Tidak ditambah sebagai segmen |
@@ -359,11 +359,11 @@ Bahagian ini merupakan senarai perkara yang memerlukan pengesahan sebelum skrip 
 
 ### F3. Status pengesahan akhir
 
-**Jumlah item pengesahan: 16** (kemajuan: 0/16)
+**Jumlah item pengesahan: 17** (kemajuan: 6/17 — MC1, MC2, perasmi, senarai PSRA, ejaan As-Syariff dan dasar pengawas Tahun 1/2 telah disahkan)
 
-- [ ] Nama MC1 dan MC2 telah disahkan.
+- [x] Nama MC1 dan MC2 telah disahkan.
 - [ ] Pengerusi Majlis telah dikenal pasti.
-- [ ] Nama perasmi telah dimuktamadkan.
+- [x] Nama perasmi telah dimuktamadkan: Tuan Kamarul Ariffin Abdul Samad.
 - [ ] Urutan lagu telah dipersetujui.
 - [ ] Teks doa telah diluluskan.
 - [ ] Surah dan ayat bacaan Al-Quran telah disahkan.
@@ -371,8 +371,8 @@ Bahagian ini merupakan senarai perkara yang memerlukan pengesahan sebelum skrip 
 - [ ] Fail slaid dan nombor slaid telah disemak.
 - [ ] Video dan persembahan telah disahkan.
 - [ ] Senarai nama semua penerima telah disemak.
-- [ ] Senarai PSRA telah disahkan.
-- [ ] Nama institusi dan ejaan rasmi telah disahkan.
+- [x] Senarai PSRA telah disahkan: Mumtaz 2, Jayyid Jiddan 6.
+- [x] Nama institusi dan ejaan rasmi telah disahkan: As-Syariff.
 - [ ] Urutan 22 graduan telah disahkan.
 - [ ] Pengganti jurugambar telah dilantik.
 - [ ] Masa dan durasi majlis telah dimuktamadkan.
@@ -382,7 +382,7 @@ Bahagian ini merupakan senarai perkara yang memerlukan pengesahan sebelum skrip 
 
 ### MAJLIS ANUGERAH KECEMERLANGAN & GRADUASI TAHUN 2026
 
-**KAFA Integrasi As-Syarif** · 2 Disember 2026 (Rabu) · Dewan Imtiyaz
+**KAFA Integrasi As-Syariff** · Rabu 2/12/2026 · Dewan Imtiyaz
 
 | Status penyediaan skrip | Keadaan |
 | --- | --- |

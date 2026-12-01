@@ -78,6 +78,34 @@ export const types = {
   </div>`
 };
 
+
+/* Peta slaid kepada rekod pengesahan. Badge dijana oleh js/pengesahan.js. */
+const SAH = {
+  'muka-depan': 'perasmi',
+  'maklumat': 'perasmi,ejaan-as-syarif',
+  'ucapan-ketua-guru': 'tajuk-ucapan',
+  'ucapan-wakil-murid': 'tajuk-ucapan',
+  'barisan': 'pengerusi-majlis',
+  'aturcara-1': 'masa-aturcara,teks-doa,ayat-surah,urutan-lagu',
+  'aturcara-2': 'masa-aturcara,tajuk-video,tajuk-persembahan',
+  'jawatankuasa-pelaksana': 'pengganti-jurugambar',
+  'pengawas-3-4': 'pengawas-1-2-mumtaz',
+  'khidmat-bakti': 'penyampai-hadiah',
+  'inspirasi': 'penyampai-hadiah',
+  'akademik-1-3': 'penyampai-hadiah',
+  'akademik-4-6': 'penyampai-hadiah',
+  'kehadiran': 'penyampai-hadiah',
+  'pbd': 'penyampai-hadiah',
+  'upkk': 'penyampai-hadiah',
+  'psra': 'senarai-mumtaz-jayyid,penyampai-hadiah',
+  'kokurikulum': 'penyampai-hadiah',
+  'tokoh-penerima': 'penyampai-hadiah',
+  'graduasi': 'urutan-panggilan',
+  'graduan-lelaki': 'urutan-panggilan',
+  'graduan-perempuan': 'urutan-panggilan',
+  'penutup': 'ejaan-as-syarif'
+};
+
 /* Panel butiran: data `butiran` = [{h, p:[...]}] */
 const more = (s, i, ui) => !s.butiran?.length ? '' : `<div class="more" data-r>
   <button class="more-toggle" data-more aria-expanded="false" aria-controls="more-${i}">${esc(ui.labels.more)}</button>
@@ -87,7 +115,8 @@ const more = (s, i, ui) => !s.butiran?.length ? '' : `<div class="more" data-r>
 export function render(slides, root, ui) {
   root.innerHTML = slides.map((s, i) => {
     const body = (types[s.type] || types.list)(s);
-    return `<section class="slide t-${esc(s.type)}" data-i="${i}" data-sesi="${esc(s.sesi)}" aria-label="Slaid ${i + 1}: ${esc(s.title || s.label || '')}">${body}${s.nota ? r('p', 'note', esc(s.nota)) : ''}${more(s, i, ui)}</section>`;
+    const sah = SAH[s.id] ? `<div class="slide-sah" data-sahkan="${esc(SAH[s.id])}"></div>` : '';
+    return `<section class="slide t-${esc(s.type)}" data-i="${i}" data-sesi="${esc(s.sesi)}" aria-label="Slaid ${i + 1}: ${esc(s.title || s.label || '')}">${body}${s.nota ? r('p', 'note', esc(s.nota)) : ''}${more(s, i, ui)}${sah}</section>`;
   }).join('');
   root.querySelectorAll('.slide').forEach(sl => {
     sl.querySelectorAll('[data-r]').forEach((e, i) => e.style.setProperty('--i', i));

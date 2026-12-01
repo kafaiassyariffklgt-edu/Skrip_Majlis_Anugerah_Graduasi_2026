@@ -62,7 +62,7 @@ CUE_RE = re.compile(r"^\*\*\[(GRADUAN|GAMBAR)", re.S)
 STAGE_RE = re.compile(r"^\*\*\[ARAHAN PENTAS", re.S)
 NOTE_RE = re.compile(r"^\*\*\[NOTA", re.S)
 END_RE = re.compile(r"^\*\*TAMAT\b", re.S)
-CHECK_RE = re.compile(r"^\[ \]\s+(.*)$", re.S)
+CHECK_RE = re.compile(r"^\[[ xX]\]\s+(.*)$", re.S)
 ORDERED_RE = re.compile(r"^(\d+)\.\s+(.*)$", re.S)
 BULLET_RE = re.compile(r"^[-*+]\s+(.*)$", re.S)
 ARABIC_RE = re.compile(r"[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]")
@@ -610,7 +610,7 @@ def main():
         "mc2_special": 1,
         "stage_1": 41,
         "stage_2": 16,
-        "stage_3": 26,
+        "stage_3": 22,
         "stage_4": 24,
         "stage_5": 12,
         "f_table_rows": 29,
@@ -673,7 +673,7 @@ def main():
         "meta": {
             "tajuk": "Teks Pengacara / Run of Show",
             "majlis": "Majlis Anugerah Kecemerlangan & Graduasi Tahun 2026",
-            "institusi": "KAFA Integrasi As-Syarif",
+            "institusi": "KAFA Integrasi As-Syariff",
             "sumber": [p.name for p in FILES],
             "sha256": {p.name: sha256(p) for p in FILES},
             "kiraan": actual,

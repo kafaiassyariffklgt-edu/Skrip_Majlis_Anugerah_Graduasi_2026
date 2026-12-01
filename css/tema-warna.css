@@ -1,0 +1,120 @@
+/* Token warna tema kongsi (salinan blok tema daripada css/style.css).
+   Digunakan oleh halaman yang tidak memuatkan css/style.css, contohnya Pembantu_AI_Majlis.html. */
+:root{
+  --bg:#061a14;--bg2:#0b2c22;--bg3:#123b2d;
+  --fg:#f6f0df;--dim:#b8c9bd;--muted:#8fa69a;
+  --gold:#d9b45f;--gold2:#f0d28a;--mint:#8fd3b6;
+  --line:color-mix(in srgb,var(--gold) 26%,transparent);--line-soft:rgba(255,255,255,.08);
+  --glass:rgba(255,255,255,.055);--glass2:rgba(255,255,255,.09);
+  --sans:'Bricolage Grotesque',system-ui,-apple-system,sans-serif;
+  --serif:'Fraunces',Georgia,'Times New Roman',serif;
+  --panel:#0b2c22;--panel2:#08241b;--table-head:#0b2c22;
+  --hud-bg:rgba(6,26,20,.55);--side-bg:rgba(4,20,15,.96);
+  --on-gold:#061a14;--scrim:rgba(0,0,0,.52);--dot:rgba(255,255,255,.25);
+  --glow1:#15503a;--glow2:#1b523c;--deep:#04110d;
+  --grid-dot:color-mix(in srgb,var(--gold) 11%,transparent);--ghost:color-mix(in srgb,var(--gold) 8%,transparent);
+  --dur:620ms;--ease:cubic-bezier(.22,1,.36,1);--stagger:70ms;
+  color-scheme:dark
+}
+html[data-theme="nilam"]{
+  --bg:#071426;--bg2:#0c2340;--bg3:#12305a;
+  --fg:#f4f0e4;--dim:#b9c6dc;--muted:#8fa2c0;
+  --gold:#d9b45f;--gold2:#f0d28a;--mint:#8fc7e8;
+  --line:color-mix(in srgb,var(--gold) 28%,transparent);--line-soft:rgba(255,255,255,.08);
+  --glass:rgba(255,255,255,.055);--glass2:rgba(255,255,255,.09);
+  --panel:#0c2340;--panel2:#081a30;--table-head:#0c2340;
+  --hud-bg:rgba(7,20,38,.62);--side-bg:rgba(5,15,29,.96);
+  --on-gold:#071426;--scrim:rgba(0,0,0,.55);--dot:rgba(255,255,255,.25);
+  --glow1:#12305a;--glow2:#1a3f70;--deep:#050f1d;
+  --grid-dot:color-mix(in srgb,var(--gold) 11%,transparent);--ghost:color-mix(in srgb,var(--gold) 8%,transparent)
+}
+html[data-theme="delima"]{
+  --bg:#1b0b10;--bg2:#3a121b;--bg3:#4a1522;
+  --fg:#f7efe3;--dim:#d3b9b5;--muted:#b08f8b;
+  --gold:#e0b86a;--gold2:#f3d79c;--mint:#d39a8f;
+  --line:color-mix(in srgb,var(--gold) 28%,transparent);--line-soft:rgba(255,255,255,.08);
+  --glass:rgba(255,255,255,.055);--glass2:rgba(255,255,255,.09);
+  --panel:#3a121b;--panel2:#2a0d14;--table-head:#3a121b;
+  --hud-bg:rgba(27,11,16,.62);--side-bg:rgba(20,7,11,.96);
+  --on-gold:#1b0b10;--scrim:rgba(0,0,0,.55);--dot:rgba(255,255,255,.25);
+  --glow1:#4a1522;--glow2:#5a1b2a;--deep:#14070b;
+  --grid-dot:color-mix(in srgb,var(--gold) 11%,transparent);--ghost:color-mix(in srgb,var(--gold) 8%,transparent)
+}
+html[data-theme="gading"]{
+  --bg:#f4efe3;--bg2:#fffaf0;--bg3:#e8dfcd;
+  --fg:#1b2a23;--dim:#52645a;--muted:#7a8b80;
+  --gold:#9a6b1f;--gold2:#7a4f12;--mint:#2f6b52;
+  --line:color-mix(in srgb,var(--gold) 30%,transparent);--line-soft:rgba(27,42,35,.12);
+  --glass:rgba(255,255,255,.55);--glass2:rgba(255,255,255,.72);
+  --panel:#fffaf0;--panel2:#fffdf7;--table-head:#efe6d4;
+  --hud-bg:rgba(255,250,240,.78);--side-bg:rgba(244,239,227,.97);
+  --on-gold:#fffaf0;--scrim:rgba(27,42,35,.35);--dot:rgba(27,42,35,.25);
+  --glow1:#e8dfcd;--glow2:#fffaf0;--deep:#f4efe3;
+  --grid-dot:color-mix(in srgb,var(--gold) 12%,transparent);--ghost:color-mix(in srgb,var(--gold) 10%,transparent);
+  color-scheme:light
+}
+html[data-theme="sutera"]{
+  --bg:#eef1f3;--bg2:#f9fbfc;--bg3:#e1e8ec;
+  --fg:#1d262c;--dim:#556670;--muted:#7d8c95;
+  --gold:#5d7285;--gold2:#3f5364;--mint:#536b76;
+  --line:rgba(93,114,133,.30);--line-soft:rgba(29,38,44,.12);
+  --glass:rgba(255,255,255,.58);--glass2:rgba(255,255,255,.76);
+  --panel:#f9fbfc;--panel2:#fdfefe;--table-head:#e7edf0;
+  --hud-bg:rgba(249,251,252,.82);--side-bg:rgba(238,241,243,.97);
+  --on-gold:#fbfdfe;--scrim:rgba(29,38,44,.34);--dot:rgba(29,38,44,.22);
+  --glow1:#e1e8ec;--glow2:#f0f5f7;--deep:#e6ecef;
+  --grid-dot:rgba(93,114,133,.12);--ghost:rgba(93,114,133,.10);
+  color-scheme:light
+}
+html[data-theme="kabut"]{
+  --bg:#edf1ec;--bg2:#f8fbf7;--bg3:#dfe8dd;
+  --fg:#1e2a23;--dim:#54655a;--muted:#7d8c82;
+  --gold:#54735f;--gold2:#3c5947;--mint:#4f6b58;
+  --line:rgba(84,115,95,.30);--line-soft:rgba(30,42,35,.12);
+  --glass:rgba(255,255,255,.58);--glass2:rgba(255,255,255,.76);
+  --panel:#f8fbf7;--panel2:#fcfefb;--table-head:#e6eee3;
+  --hud-bg:rgba(248,251,247,.82);--side-bg:rgba(237,241,236,.97);
+  --on-gold:#f8fbf7;--scrim:rgba(30,42,35,.34);--dot:rgba(30,42,35,.22);
+  --glow1:#dfe8dd;--glow2:#eef4ec;--deep:#e3eae1;
+  --grid-dot:rgba(84,115,95,.12);--ghost:rgba(84,115,95,.10);
+  color-scheme:light
+}
+html[data-theme="lupin"]{
+  --bg:#f0eef5;--bg2:#faf9fd;--bg3:#e4e0ee;
+  --fg:#241f2e;--dim:#5f5870;--muted:#897f9a;
+  --gold:#6a5f8c;--gold2:#514673;--mint:#635a7d;
+  --line:rgba(106,95,140,.30);--line-soft:rgba(36,31,46,.12);
+  --glass:rgba(255,255,255,.58);--glass2:rgba(255,255,255,.76);
+  --panel:#faf9fd;--panel2:#fdfcff;--table-head:#eae7f2;
+  --hud-bg:rgba(250,249,253,.82);--side-bg:rgba(240,238,245,.97);
+  --on-gold:#fbfaff;--scrim:rgba(36,31,46,.34);--dot:rgba(36,31,46,.22);
+  --glow1:#e4e0ee;--glow2:#f1eff7;--deep:#e8e5f0;
+  --grid-dot:rgba(106,95,140,.12);--ghost:rgba(106,95,140,.10);
+  color-scheme:light
+}
+html[data-theme="zaitun"]{
+  --bg:#f0eee2;--bg2:#fbf9f0;--bg3:#e5e2d0;
+  --fg:#26271c;--dim:#61624f;--muted:#8a8a76;
+  --gold:#6f7040;--gold2:#55562c;--mint:#5e6b44;
+  --line:rgba(111,112,64,.30);--line-soft:rgba(38,39,28,.12);
+  --glass:rgba(255,255,255,.58);--glass2:rgba(255,255,255,.76);
+  --panel:#fbf9f0;--panel2:#fefdfa;--table-head:#eae7d6;
+  --hud-bg:rgba(251,249,240,.82);--side-bg:rgba(240,238,226,.97);
+  --on-gold:#fbf9f0;--scrim:rgba(38,39,28,.34);--dot:rgba(38,39,28,.22);
+  --glow1:#e5e2d0;--glow2:#f2f0e4;--deep:#e9e6d7;
+  --grid-dot:rgba(111,112,64,.12);--ghost:rgba(111,112,64,.10);
+  color-scheme:light
+}
+html[data-theme="mutiara"]{
+  --bg:#f4eadc;--bg2:#fdf8f0;--bg3:#eadcc8;
+  --fg:#2e2419;--dim:#6c5b49;--muted:#948270;
+  --gold:#9a7448;--gold2:#7a5730;--mint:#7d6449;
+  --line:rgba(154,116,72,.30);--line-soft:rgba(46,36,25,.12);
+  --glass:rgba(255,255,255,.58);--glass2:rgba(255,255,255,.76);
+  --panel:#fdf8f0;--panel2:#fffdf9;--table-head:#f0e4d2;
+  --hud-bg:rgba(253,248,240,.82);--side-bg:rgba(244,234,220,.97);
+  --on-gold:#fdf8f0;--scrim:rgba(46,36,25,.34);--dot:rgba(46,36,25,.22);
+  --glow1:#eadcc8;--glow2:#f5ecdf;--deep:#eee1cf;
+  --grid-dot:rgba(154,116,72,.12);--ghost:rgba(154,116,72,.10);
+  color-scheme:light
+}

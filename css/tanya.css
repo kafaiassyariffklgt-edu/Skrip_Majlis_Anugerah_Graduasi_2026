@@ -232,7 +232,7 @@ button.tm-pill:hover{border-color:var(--gold);color:var(--fg)}
 
 /* ---------- Rail ---------- */
 .tm-rail{position:sticky;top:16px;display:flex;flex-direction:column;max-height:calc(100vh - 32px);border:1px solid var(--line);border-radius:20px;background:color-mix(in srgb,var(--panel) 88%,transparent);box-shadow:0 24px 70px rgba(0,0,0,.2);overflow:hidden}
-.tm-rail-tabs{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--line);background:var(--glass)}
+.tm-rail-tabs{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line);background:var(--glass)}
 .tm-rail-tab{position:relative;min-height:48px;padding:.5rem .3rem;border:0;border-right:1px solid var(--line-soft);background:transparent;color:var(--muted);font:inherit;font-size:.72rem;font-weight:800;letter-spacing:.03em}
 .tm-rail-tab:last-child{border-right:0}
 .tm-rail-tab:hover{color:var(--fg);background:var(--glass2)}
@@ -363,4 +363,19 @@ button.tm-pill:hover{border-color:var(--gold);color:var(--fg)}
 }
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
+
+
+/* Panel pengesahan berautoriti */
+.tm-sahbtns{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.tm-sah-list{display:grid;gap:7px}
+.tm-sah-row{display:flex;align-items:flex-start;gap:8px;padding:.55rem .65rem;border:1px solid var(--line-soft);border-radius:10px;background:var(--panel2)}
+.tm-sah-body{flex:1;min-width:0}
+.tm-sah-body b{display:block;font-size:.72rem;line-height:1.35}
+.tm-sah-body small{display:block;margin-top:.1rem;color:var(--muted);font-size:.58rem}
+.tm-sah-body p{margin:.2rem 0 0;color:var(--dim);font-size:.66rem;line-height:1.45}
+.tm-sah-row .tm-btn{flex:none}
+@media (max-width:520px){
+  .tm-rail-tab{font-size:.62rem;min-height:44px;padding:.4rem .15rem}
+  .tm-sah-row{flex-wrap:wrap}
 }

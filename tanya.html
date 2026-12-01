@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="ms" data-theme="zamrud">
+<html lang="ms" data-theme="nilam">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="Tanya Majlis — pembantu data setempat untuk menyemak fakta, aturcara, skrip pengacara dan isu terbuka Majlis Anugerah Kecemerlangan & Graduasi 2026.">
-<meta name="theme-color" content="#061a14">
+<meta name="theme-color" content="#071426">
 <meta name="color-scheme" content="dark light">
 <script src="js/tema.js"></script>
 <meta property="og:type" content="website">
@@ -25,8 +25,8 @@
   <a class="tm-brand" href="index.html" aria-label="Kembali ke slaid majlis">
     <img src="logo-kafai-as-syariff.svg" alt="Lencana KAFAI As-Syariff">
     <span class="tm-brand-txt">
-      <b>KAFA Integrasi As-Syarif</b>
-      <small>09 · Tanya Majlis · Data &amp; Audit · 2 Disember 2026</small>
+      <b>KAFA Integrasi As-Syariff</b>
+      <small>09 · Tanya Majlis · Data &amp; Audit · Rabu 2/12/2026</small>
     </span>
   </a>
   <nav class="tm-topnav" aria-label="Navigasi halaman">
@@ -58,7 +58,7 @@
       <ul>
         <li><b>Tiada rekaan.</b> Nama, masa dan penyampai mesti datang daripada alat data.</li>
         <li><b>Percanggahan dikekalkan.</b> Dua nilai berbeza ditunjuk bersama, bukan dipilih secara senyap.</li>
-        <li><b>Masa skrip = cadangan.</b> Hanya waktu mula 2.30 petang adalah rasmi.</li>
+        <li><b>Masa skrip = cadangan.</b> Hanya waktu mula 2:30 PM adalah rasmi.</li>
         <li><b>Baca sahaja.</b> Halaman ini tidak mengubah data atau fail sumber.</li>
       </ul>
     </aside>
@@ -110,6 +110,7 @@
         <button type="button" class="tm-rail-tab" role="tab" id="tm-tab-audit" aria-controls="tm-panel-audit" aria-selected="true" data-tab="audit">Audit <span class="tm-tabcount" id="tm-audit-count"></span></button>
         <button type="button" class="tm-rail-tab" role="tab" id="tm-tab-semakan" aria-controls="tm-panel-semakan" aria-selected="false" data-tab="semakan">Semakan</button>
         <button type="button" class="tm-rail-tab" role="tab" id="tm-tab-data" aria-controls="tm-panel-data" aria-selected="false" data-tab="data">Data</button>
+        <button type="button" class="tm-rail-tab" role="tab" id="tm-tab-sahkan" aria-controls="tm-panel-sahkan" aria-selected="false" data-tab="sahkan">Pengesahan <span class="tm-tabcount" id="tm-sah-count"></span></button>
       </div>
 
       <section class="tm-panel" id="tm-panel-audit" role="tabpanel" aria-labelledby="tm-tab-audit" data-panel="audit">
@@ -150,6 +151,20 @@
           <p class="tm-loading">Menyemak…</p>
         </div>
       </section>
+
+      <section class="tm-panel" id="tm-panel-sahkan" role="tabpanel" aria-labelledby="tm-tab-sahkan" data-panel="sahkan" hidden>
+        <div class="tm-rail-head">
+          <h2>Pengesahan data</h2>
+          <button type="button" class="tm-btn tm-btn-mini" id="tm-sah-refresh" title="Muat semula rekod pengesahan">Muat semula</button>
+        </div>
+        <p class="tm-rail-note">Rekod berautoriti daripada <code>data/pengesahan.json</code>. Hanya Pengerusi Majlis, Pengerusi JPS, Ketua Guru atau Pentadbir Sekolah boleh mengesahkan item menunggu melalui frasa <code>SAHKAN &lt;ID&gt;</code>. Data sumber tidak diubah.</p>
+        <div data-pengesahan-summary></div>
+        <div class="tm-sahbtns">
+          <button type="button" class="tm-btn tm-btn-gold" id="tm-sah-open-wait">Senarai menunggu</button>
+          <button type="button" class="tm-btn" id="tm-sah-open-all">Semua item</button>
+        </div>
+        <div id="tm-sah-list" class="tm-sah-list"><p class="tm-loading">Memuatkan rekod pengesahan.</p></div>
+      </section>
     </aside>
   </div>
 </main>
@@ -157,6 +172,10 @@
 <div class="tm-toast" id="tm-toast" role="status" aria-live="polite" hidden></div>
 
 <script src="js/tanya.js" defer></script>
+<script src="js/masa.js" defer></script>
+<script src="js/psm-store.js" defer></script>
+<script src="js/lampiran.js" defer></script>
+<script src="js/pengesahan.js" defer></script>
 <script src="js/pembantu.js" defer></script>
 </body>
 </html>
