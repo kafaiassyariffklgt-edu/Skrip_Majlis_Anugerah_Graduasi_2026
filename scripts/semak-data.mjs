@@ -61,7 +61,7 @@ if (slides.length !== 28) warn(`Jumlah slaid ${slides.length}; jangkaan susunan 
 const maklumat = need('maklumat');
 if (maklumat) {
   const text = JSON.stringify(maklumat);
-  for (const k of ['Rabu 2/12/2026', '2:30 PM', 'Dewan Imtiyaz', 'KAFA Integrasi As-Syariff', 'Tuan Kamarul Ariffin Abdul Samad', '22 murid']) {
+  for (const k of ['2 Disember 2026', '2.30 petang', 'Dewan Imtiyaz', 'KAFA Integrasi As-Syariff', 'Tuan Kamarul Ariffin Abdul Samad', '22 murid']) {
     if (!text.includes(k)) err(`Maklumat majlis: \`${k}\` tidak dijumpai.`);
   }
 }
@@ -159,7 +159,7 @@ for (const k of ['khatam', 'az-zalzalah', 'tadabbur', 'dalil', 'hadis', 'tafsir'
 
 /* ---- Masa ---- */
 const masa = new Set([...slides.map(s => s.masa).filter(Boolean), ...sessions.map(s => s.masa).filter(Boolean)]);
-for (const m of masa) if (m !== '2:30 PM') warn(`Masa \`${m}\`: paparan sistem menggunakan 2:30 PM.`);
+for (const m of masa) if (m !== '2.30 petang') warn(`Masa \`${m}\`: paparan sistem menggunakan 2.30 petang.`);
 
 /* ---- Dokumen ---- */
 if (!(dokumen.fakta || []).length) err('dokumen.json: `fakta` kosong.');

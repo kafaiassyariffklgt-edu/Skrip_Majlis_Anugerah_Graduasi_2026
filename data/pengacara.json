@@ -11,11 +11,11 @@
       "Skrip-Pengacara-Majlis-5.md"
     ],
     "sha256": {
-      "Skrip-Pengacara-Majlis-1.md": "cfe45d05f470d309d800a382d4bbf3855b5a928814cb813fd6693682314c8fc6",
+      "Skrip-Pengacara-Majlis-1.md": "7f13e964486a2bf99de6fdbb323acb957ead760a63229dd8bd509f997bb5f7c8",
       "Skrip-Pengacara-Majlis-2.md": "0b1113c616443a209094a79b081be2353dcfd0f346e46d75153a0f71df714732",
       "Skrip-Pengacara-Majlis-3.md": "049610470146b113dcc0f6f2b3fa75dbffd5a6d54903c6e6ecd1bff4d570c9d9",
       "Skrip-Pengacara-Majlis-4.md": "99098b30d42e95b7aeac094b341ddaea77f479fe05a09cdcfcdf13c2ef1f8f43",
-      "Skrip-Pengacara-Majlis-5.md": "c177b9a4fcb4fe3d1ba54ec6e5cfc67299c1f283b78954952f11f726703790c8"
+      "Skrip-Pengacara-Majlis-5.md": "079738699b21b3c4ce8344fa55f48bdb6ba66fd90fd3fa2546c323ec271a71df"
     },
     "kiraan": {
       "item_headings": 18,
@@ -183,8 +183,8 @@
           "ordered": false,
           "start": 1,
           "items": [
-            "**Tarikh:** Rabu 2/12/2026",
-            "**Masa:** 2:30 PM",
+            "**Tarikh:** Rabu, 2 Disember 2026",
+            "**Masa:** 2.30 petang",
             "**Tempat:** Dewan Imtiyaz"
           ]
         }
@@ -208,12 +208,12 @@
             {
               "t": "p",
               "mc": "NEUTRAL",
-              "text": "**Andaian tempoh:** 2 jam 30 minit, bermula 2:30 PM dan berakhir 5:00 PM. Masa pra-majlis T-30 ialah persediaan sebelum waktu mula rasmi dan tidak termasuk dalam 2 jam 30 minit tersebut."
+              "text": "**Andaian tempoh:** 2 jam 30 minit, bermula 2.30 petang dan berakhir 5.00 petang. Masa pra-majlis T-30 ialah persediaan sebelum waktu mula rasmi dan tidak termasuk dalam 2 jam 30 minit tersebut."
             },
             {
               "t": "p",
               "mc": "NEUTRAL",
-              "text": "**Nota slaid:** Nombor slaid merujuk deck PPTX 42 slaid (`Copy_of_BP_APRESIASI_EDISI_7.pptx`). Segmen yang tiada slaid khusus dalam deck (lagu, doa, bacaan Al-Quran, ucapan Pengerusi JPS, perasmian, video dan persembahan) ditulis \"Tiada slaid khusus\"; paparan yang dikekalkan ialah Slaid 1 (muka depan) `[SAHKAN]`."
+              "text": "**Nota slaid:** Semua nombor \"Slaid\" dalam lima fail skrip ini merujuk **muka PDF buku program `APRESIASI EDISI 20266.pdf` (42 m/s)**, bukan nombor slaid deck HTML. Deck HTML semasa mempunyai 28 slaid; jadual pemetaan penuh \"Muka PDF → Slaid HTML\" ada di bahagian G. Segmen yang tiada slaid khusus (lagu, doa, bacaan Al-Quran, ucapan Pengerusi JPS, perasmian, video dan persembahan) ditulis \"Tiada slaid khusus\"; paparan yang dikekalkan ialah Slaid HTML 1 (muka depan) `[SAHKAN]`."
             },
             {
               "t": "table",
@@ -224,7 +224,7 @@
                 "Durasi",
                 "Segmen",
                 "MC",
-                "Slaid",
+                "Slaid (Muka PDF → HTML)",
                 "AV/Cue",
                 "Catatan"
               ],
@@ -454,7 +454,7 @@
               "start": 1,
               "items": [
                 "Keseluruhan item 1 hingga 18: **150 minit**.",
-                "Masa mula rasmi: **2:30 PM**.",
+                "Masa mula rasmi: **2.30 petang**.",
                 "Masa tamat cadangan: **5:00 PM**.",
                 "Pra-majlis: **30 minit**, bermula 2:00 PM."
               ]
@@ -522,7 +522,7 @@
                 {
                   "t": "stage",
                   "mc": "MC1",
-                  "text": "**[ARAHAN PENTAS: Apabila tiba waktu 2:30 PM, muzik latar diperlahankan dan MC1 bersedia memulakan item pertama.]**",
+                  "text": "**[ARAHAN PENTAS: Apabila tiba waktu 2.30 petang, muzik latar diperlahankan dan MC1 bersedia memulakan item pertama.]**",
                   "keep": false
                 },
                 {
@@ -4951,7 +4951,7 @@
             {
               "t": "p",
               "mc": "NEUTRAL",
-              "text": "**KAFA Integrasi As-Syariff** · Rabu 2/12/2026 · Dewan Imtiyaz"
+              "text": "**KAFA Integrasi As-Syariff** · Rabu, 2 Disember 2026 · Dewan Imtiyaz"
             },
             {
               "t": "table",

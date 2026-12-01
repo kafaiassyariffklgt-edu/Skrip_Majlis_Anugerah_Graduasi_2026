@@ -10,8 +10,8 @@ majlis: "Majlis Anugerah Kecemerlangan & Graduasi Tahun 2026"
 
 **KAFA Integrasi As-Syariff**
 
-- **Tarikh:** Rabu 2/12/2026
-- **Masa:** 2:30 PM
+- **Tarikh:** Rabu, 2 Disember 2026
+- **Masa:** 2.30 petang
 - **Tempat:** Dewan Imtiyaz
 
 # BAHAGIAN 1/5
@@ -22,11 +22,11 @@ Semua masa, durasi dan pecahan segmen di bawah ialah cadangan kerja, bukan masa 
 
 `[CADANGAN: SAHKAN DURASI SEBENAR MAJLIS]`
 
-**Andaian tempoh:** 2 jam 30 minit, bermula 2:30 PM dan berakhir 5:00 PM. Masa pra-majlis T-30 ialah persediaan sebelum waktu mula rasmi dan tidak termasuk dalam 2 jam 30 minit tersebut.
+**Andaian tempoh:** 2 jam 30 minit, bermula 2.30 petang dan berakhir 5.00 petang. Masa pra-majlis T-30 ialah persediaan sebelum waktu mula rasmi dan tidak termasuk dalam 2 jam 30 minit tersebut.
 
-**Nota slaid:** Nombor slaid merujuk deck PPTX 42 slaid (`Copy_of_BP_APRESIASI_EDISI_7.pptx`). Segmen yang tiada slaid khusus dalam deck (lagu, doa, bacaan Al-Quran, ucapan Pengerusi JPS, perasmian, video dan persembahan) ditulis "Tiada slaid khusus"; paparan yang dikekalkan ialah Slaid 1 (muka depan) `[SAHKAN]`.
+**Nota slaid:** Semua nombor "Slaid" dalam lima fail skrip ini merujuk **muka PDF buku program `APRESIASI EDISI 20266.pdf` (42 m/s)**, bukan nombor slaid deck HTML. Deck HTML semasa mempunyai 28 slaid; jadual pemetaan penuh "Muka PDF → Slaid HTML" ada di bahagian G. Segmen yang tiada slaid khusus (lagu, doa, bacaan Al-Quran, ucapan Pengerusi JPS, perasmian, video dan persembahan) ditulis "Tiada slaid khusus"; paparan yang dikekalkan ialah Slaid HTML 1 (muka depan) `[SAHKAN]`.
 
-| Masa relatif | Jam cadangan | Durasi | Segmen | MC | Slaid | AV/Cue | Catatan |
+| Masa relatif | Jam cadangan | Durasi | Segmen | MC | Slaid (Muka PDF → HTML) | AV/Cue | Catatan |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | T-30 hingga T+0 | 2:00–2:30 PM | 30 minit | Pra-majlis dan persediaan tetamu | MC1 | 1 | Muzik latar, mikrofon, paparan muka depan | `[CADANGAN]` Semakan teknikal dan tempat duduk |
 | T+0 hingga T+5 | 2:30–2:35 PM | 5 minit | 1. Ketibaan tetamu jemputan khas | MC1 | 1 | Muzik sambutan, pengumuman ketibaan | Nama tetamu tidak diberikan |
@@ -51,7 +51,7 @@ Semua masa, durasi dan pecahan segmen di bawah ialah cadangan kerja, bukan masa 
 **Semakan jumlah durasi cadangan:**
 
 - Keseluruhan item 1 hingga 18: **150 minit**.
-- Masa mula rasmi: **2:30 PM**.
+- Masa mula rasmi: **2.30 petang**.
 - Masa tamat cadangan: **5:00 PM**.
 - Pra-majlis: **30 minit**, bermula 2:00 PM.
 
@@ -91,7 +91,7 @@ Majlis Anugerah Kecemerlangan dan Graduasi Tahun 2026 KAFA Integrasi As-Syariff 
 
 Dipersilakan para hadirin memberikan perhatian dan bersedia bagi mengikuti perjalanan majlis.
 
-**[ARAHAN PENTAS: Apabila tiba waktu 2:30 PM, muzik latar diperlahankan dan MC1 bersedia memulakan item pertama.]**
+**[ARAHAN PENTAS: Apabila tiba waktu 2.30 petang, muzik latar diperlahankan dan MC1 bersedia memulakan item pertama.]**
 
 **Peralihan:** MC1 akan meneruskan pengendalian majlis bagi **Item 1 — Ketibaan Tetamu Jemputan Khas**.
 

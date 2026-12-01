@@ -2,8 +2,8 @@
 
 Laman statik vanila (HTML/CSS/ES modules) untuk **Majlis Anugerah Kecemerlangan & Graduasi Tahun 2026**, KAFA Integrasi As-Syariff.
 
-- **Tarikh:** Rabu 2/12/2026
-- **Masa:** 2:30 PM
+- **Tarikh:** Rabu, 2 Disember 2026
+- **Masa:** 2.30 petang
 - **Tempat:** Dewan Imtiyaz
 - **Graduan:** 22 murid Tahun 6 (11 lelaki, 11 perempuan)
 - **Slaid:** 28 slaid dalam 4 sesi
@@ -181,7 +181,7 @@ Keputusan yang telah disahkan dan nota yang masih terbuka:
 - Perasmi rasmi: **Tuan Kamarul Ariffin Abdul Samad** (disahkan Selasa 1/12/2026).
 - Ejaan rasmi institusi: **As-Syariff** (dua F), disahkan Selasa 1/12/2026.
 - Pengawas hanya dilantik mulai Tahun 3; **1 & 2 Mumtaz tiada pengawas** (dasar sekolah).
-- Sumber hanya menyatakan waktu mula **2:30 PM**; tiada masa bagi setiap item aturcara.
+- Sumber hanya menyatakan waktu mula **2.30 petang**; tiada masa bagi setiap item aturcara.
 - Tajuk majlis dalam petikan ucapan masih berbeza daripada tajuk rasmi dan perlu keputusan penyelaras.
 
 Jangan “betulkan” perkara ini secara senyap; sahkan dengan penyelaras majlis terlebih dahulu.

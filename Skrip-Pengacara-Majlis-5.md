@@ -382,7 +382,7 @@ Bahagian ini merupakan senarai perkara yang memerlukan pengesahan sebelum skrip 
 
 ### MAJLIS ANUGERAH KECEMERLANGAN & GRADUASI TAHUN 2026
 
-**KAFA Integrasi As-Syariff** · Rabu 2/12/2026 · Dewan Imtiyaz
+**KAFA Integrasi As-Syariff** · Rabu, 2 Disember 2026 · Dewan Imtiyaz
 
 | Status penyediaan skrip | Keadaan |
 | --- | --- |
