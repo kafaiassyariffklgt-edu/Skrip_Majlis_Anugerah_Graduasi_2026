@@ -48,12 +48,18 @@
     {
       "slide": "5",
       "isu": "Aturcara rasmi hanya menyatakan waktu mula 2.30 petang; tiada anggaran masa setiap item, manakala skrip pengacara menggunakan masa cadangan.",
-      "tindakan": "Kekalkan aturcara tanpa masa rekaan; masa cadangan dalam skrip pengacara perlu disahkan penyelaras."
+      "tindakan": "Kekalkan aturcara tanpa masa rekaan; masa cadangan dalam skrip pengacara perlu disahkan penyelaras.",
+      "keputusan": "Dikekalkan. Aturcara rasmi tidak diberi masa rekaan; masa dalam skrip kekal berlabel CADANGAN dan perlu disahkan oleh penyelaras/pengurus pentas pada hari majlis.",
+      "status": "Dikekalkan, menunggu pengesahan penyelaras",
+      "tarikh_keputusan": "2026-12-01"
     },
     {
       "slide": "2, 3",
       "isu": "Tajuk majlis dalam petikan ucapan Ketua Guru dan wakil murid berbeza daripada tajuk rasmi.",
-      "tindakan": "Tajuk rasmi digunakan pada muka depan; petikan ucapan dikekalkan seperti sumber. Sahkan jika perlu diseragamkan."
+      "tindakan": "Tajuk rasmi digunakan pada muka depan; petikan ucapan dikekalkan seperti sumber. Sahkan jika perlu diseragamkan.",
+      "keputusan": "Tidak diseragamkan. Petikan ucapan ialah teks asal dalam PDF; tajuk rasmi kulit digunakan pada muka depan dan skrip pembuka.",
+      "status": "Selesai (dikekalkan mengikut PDF)",
+      "tarikh_keputusan": "2026-12-01"
     }
   ]
 }

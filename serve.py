@@ -1273,7 +1273,11 @@ def build_audit():
     ))
 
     # 7. Masa aturcara
-    nota_atur = ' '.join(str((by.get(x) or {}).get('nota') or '') for x in ('aturcara-1', 'aturcara-2'))
+    nota_atur = ' '.join(dict.fromkeys(
+        str((by.get(x) or {}).get('nota') or '').strip()
+        for x in ('aturcara-1', 'aturcara-2')
+        if str((by.get(x) or {}).get('nota') or '').strip()
+    ))
     script_times = []
     for f, sec, seg in script_segments():
         if re.fullmatch(r'item-\d+', str(seg.get('id') or '')):
